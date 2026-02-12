@@ -1,0 +1,798 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "products": "Products",
+    "services": "Services",
+    "inspiration": "Inspiration",
+    
+    "contact": "Contact",
+    "getQuote": "Get a Quote"
+  },
+ "productMegaMenu": {
+  "title": "Categories",
+  "subTitle": "Sub Categories",
+  "viewMore": "View More",
+  "categories": [
+    {
+      "id": "marble",
+      "name": "Marble",
+      "image": "/marble.jpg",
+      "subs": [
+        { "id": "marble-beige", "name": "Beige Marble", "desc": "Warm tones, elegant patterns, premium finishes.", "image": "/images/products/marble-beige.jpg", "link": "/products/marble/beige" },
+        { "id": "marble-black", "name": "Black Marble", "desc": "Bold and sophisticated stone for premium interiors.", "image": "/images/products/marble-white.jpg", "link": "/products/marble/black" },
+        { "id": "marble-blue", "name": "Blue Marble", "desc": "Striking hues with natural veining and character.", "image": "/images/products/marble-white.jpg", "link": "/products/marble/blue" },
+        { "id": "marble-brown", "name": "Brown Marble", "desc": "Earthy luxury with rich texture and depth.", "image": "/images/products/marble-white.jpg", "link": "/products/marble/brown" },
+        { "id": "marble-cream", "name": "Cream Marble", "desc": "Soft neutral elegance for timeless spaces.", "image": "/images/products/marble-white.jpg", "link": "/products/marble/cream" },
+        { "id": "marble-green", "name": "Green Marble", "desc": "Natural green veins for a standout finish.", "image": "/images/products/marble-white.jpg", "link": "/products/marble/green" },
+        { "id": "marble-gray", "name": "Gray Marble", "desc": "Modern tones with refined veining and durability.", "image": "/images/products/marble-white.jpg", "link": "/products/marble/gray" },
+        { "id": "marble-orange", "name": "Orange Marble", "desc": "Warm statement stone with bold personality.", "image": "/images/products/marble-white.jpg", "link": "/products/marble/orange" },
+        { "id": "marble-red", "name": "Red Marble", "desc": "Luxury red tones for dramatic interiors.", "image": "/images/products/marble-white.jpg", "link": "/products/marble/red" },
+        { "id": "marble-white", "name": "White Marble", "desc": "Clean & luxurious marble for timeless spaces.", "image": "/images/products/marble-white.jpg", "link": "/products/marble/white" },
+        { "id": "marble-yellow", "name": "Yellow Marble", "desc": "Golden warmth with premium natural patterns.", "image": "/images/products/marble-white.jpg", "link": "/products/marble/yellow" }
+      ]
+    },
+
+    {
+      "id": "travertine",
+      "name": "Travertine",
+      "image": "/travertine.jpg",
+      "subs": [
+        { "id": "travertine-beige", "name": "Beige Travertine", "desc": "Classic beige tones for warm architectural finishes.", "image": "/images/products/travertine-silver.jpg", "link": "/products/travertine/beige" },
+        { "id": "travertine-brown", "name": "Brown Travertine", "desc": "Natural depth with earthy luxury vibes.", "image": "/images/products/travertine-silver.jpg", "link": "/products/travertine/brown" },
+        { "id": "travertine-cream", "name": "Cream Travertine", "desc": "Soft cream tones for walls, floors, and cladding.", "image": "/images/products/travertine-silver.jpg", "link": "/products/travertine/cream" },
+        { "id": "travertine-red", "name": "Red Travertine", "desc": "Rich and bold tones for statement design projects.", "image": "/images/products/travertine-silver.jpg", "link": "/products/travertine/red" },
+        { "id": "travertine-silver", "name": "Silver Travertine", "desc": "Cool-toned travertine with premium selection.", "image": "/images/products/travertine-silver.jpg", "link": "/products/travertine/silver" },
+        { "id": "travertine-white", "name": "White Travertine", "desc": "Bright and elegant stone for minimal premium spaces.", "image": "/images/products/travertine-silver.jpg", "link": "/products/travertine/white" },
+        { "id": "travertine-yellow", "name": "Yellow Travertine", "desc": "Warm golden tones with natural porous texture.", "image": "/images/products/travertine-silver.jpg", "link": "/products/travertine/yellow" }
+      ]
+    },
+
+    {
+      "id": "onyx",
+      "name": "Onyx",
+      "image": "/onyx.jpg",
+      "subs": [
+        { "id": "onyx-blue", "name": "Blue Onyx", "desc": "Striking translucent beauty with cool blue tones.", "image": "/images/products/onyx-green.jpg", "link": "/products/onyx/blue" },
+        { "id": "onyx-brown", "name": "Brown Onyx", "desc": "Rich earthy tones with natural translucency.", "image": "/images/products/onyx-green.jpg", "link": "/products/onyx/brown" },
+        { "id": "onyx-green", "name": "Green Onyx", "desc": "Natural translucency with rich green veins.", "image": "/images/products/onyx-green.jpg", "link": "/products/onyx/green" },
+        { "id": "onyx-gray", "name": "Gray Onyx", "desc": "Modern neutral tones with premium veining.", "image": "/images/products/onyx-green.jpg", "link": "/products/onyx/gray" },
+        { "id": "onyx-honey", "name": "Honey Onyx", "desc": "Golden honey glow, perfect for backlit luxury walls.", "image": "/images/products/onyx-green.jpg", "link": "/products/onyx/honey" },
+        { "id": "onyx-multicolor", "name": "Multicolor Onyx", "desc": "A vibrant blend of natural colors and patterns.", "image": "/images/products/onyx-green.jpg", "link": "/products/onyx/multicolor" },
+        { "id": "onyx-orange", "name": "Orange Onyx", "desc": "Warm bold tones with a premium translucent finish.", "image": "/images/products/onyx-green.jpg", "link": "/products/onyx/orange" },
+        { "id": "onyx-pink", "name": "Pink Onyx", "desc": "Soft luxury tones for elegant interiors.", "image": "/images/products/onyx-green.jpg", "link": "/products/onyx/pink" },
+        { "id": "onyx-red", "name": "Red Onyx", "desc": "High-impact stone for dramatic statement projects.", "image": "/images/products/onyx-green.jpg", "link": "/products/onyx/red" },
+        { "id": "onyx-white", "name": "White Onyx", "desc": "Bright translucent stone for premium backlit designs.", "image": "/images/products/onyx-green.jpg", "link": "/products/onyx/white" }
+      ]
+    },
+
+    {
+      "id": "limestone",
+      "name": "Limestone",
+      "image": "/limestone.jpg",
+      "subs": [
+        { "id": "limestone-cream", "name": "Cream Limestone", "desc": "Soft and elegant stone for walls and floors.", "image": "/images/products/limestone-cream.jpg", "link": "/products/limestone/cream" },
+        { "id": "limestone-white", "name": "White Limestone", "desc": "Clean, bright finish for modern architecture.", "image": "/images/products/limestone-cream.jpg", "link": "/products/limestone/white" },
+        { "id": "limestone-grey", "name": "Grey Limestone", "desc": "Contemporary neutral tones with natural texture.", "image": "/images/products/limestone-cream.jpg", "link": "/products/limestone/grey" }
+      ]
+    },
+
+    {
+      "id": "granite",
+      "name": "Granite",
+      "image": "/granite.jpg",
+      "subs": [
+        { "id": "granite-black", "name": "Black Granite", "desc": "Strong, bold surface for premium kitchens and outdoors.", "image": "/images/products/granite-grey.jpg", "link": "/products/granite/black" },
+        { "id": "granite-blue", "name": "Blue Granite", "desc": "Distinct tone with high durability for heavy use.", "image": "/images/products/granite-grey.jpg", "link": "/products/granite/blue" },
+        { "id": "granite-chocolate", "name": "Chocolate Granite", "desc": "Deep warm tones with premium grain texture.", "image": "/images/products/granite-grey.jpg", "link": "/products/granite/chocolate" },
+        { "id": "granite-green", "name": "Green Granite", "desc": "Natural green texture with strong performance.", "image": "/images/products/granite-grey.jpg", "link": "/products/granite/green" },
+        { "id": "granite-grey", "name": "Grey Granite", "desc": "Durable surface with strong performance.", "image": "/images/products/granite-grey.jpg", "link": "/products/granite/grey" },
+        { "id": "granite-orange", "name": "Orange Granite", "desc": "Warm tones for bold and unique applications.", "image": "/images/products/granite-grey.jpg", "link": "/products/granite/orange" },
+        { "id": "granite-red", "name": "Red Granite", "desc": "High-impact stone for statement spaces.", "image": "/images/products/granite-grey.jpg", "link": "/products/granite/red" },
+        { "id": "granite-white", "name": "White Granite", "desc": "Bright premium finish with excellent durability.", "image": "/images/products/granite-grey.jpg", "link": "/products/granite/white" }
+      ]
+    }
+  ]
+}
+
+,
+ "hero": {
+  "slides": [
+    {
+      "id": "expert",
+      "title": "Premium Marble & Natural Stone Solutions in UAE",
+      "cta": "BOOK ON WHATSAPP",
+      "ctaLink": "https://wa.me/971566014047?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20marble%20services",
+      "image": "/assets/hero-1.jpg"
+    },
+    {
+      "id": "quality",
+      "title": "Italian, Spanish & Custom Marble Supply",
+      "cta": "BOOK ON WHATSAPP",
+      "ctaLink": "https://wa.me/971566014047?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20marble%20services",
+      "image": "/assets/hero-2.jpg"
+    },
+    {
+      "id": "support",
+      "title": "Marble Installation for Floors, Walls & Countertops",
+      "cta": "BOOK ON WHATSAPP",
+      "ctaLink": "https://wa.me/971566014047?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20marble%20services",
+      "image": "/assets/hero-3.jpg"
+    },
+    {
+      "id": "emergency",
+      "title": "Trusted Marble Experts for Residential & Commercial Projects",
+      "cta": "BOOK ON WHATSAPP",
+      "ctaLink": "https://wa.me/971566014047?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20marble%20services",
+      "image": "/assets/hero-4.jpg"
+    }
+  ]
+}
+,
+
+  "topCategories": {
+    "title": "Top Categories",
+    "subtitle": "Explore our most popular stone collections.",
+    "explore": "Explore",
+    "productsCount": "{{count}} products",
+    "productsCountShort": "{{count}}",
+    "items": [
+      {
+        "id": "marble",
+        "name": "Marble",
+        "count": 66,
+        "image": "/marble.jpg",
+        "link": "/categories/marble"
+      },
+      {
+        "id": "travertine",
+        "name": "Travertine",
+        "count": 19,
+        "image": "/travertine.jpg",
+        "link": "/categories/travertine"
+      },
+      {
+        "id": "onyx",
+        "name": "Onyx",
+        "count": 24,
+        "image": "/onyx.jpg",
+        "link": "/categories/onyx"
+      },
+      {
+        "id": "limestone",
+        "name": "Limestone",
+        "count": 3,
+        "image": "/limestone.jpg",
+        "link": "/categories/limestone"
+      },
+      {
+        "id": "granite",
+        "name": "Granite",
+        "count": 12,
+        "image": "/granite.jpg",
+        "link": "/categories/granite"
+      }
+    ]
+  },
+
+  "aboutWelcome": {
+    "kicker": "Welcome to",
+    "title": "ALSURIYA",
+    "badge": "Trusted Stone Experts",
+    "description": "We supply premium natural stones with modern processing standards and reliable delivery. From selection to finishing, our team supports architects, contractors, and homeowners with quality materials and professional service.",
+    "image": "/welcome.jpg",
+    "highlights": ["Marble", "Travertine", "Onyx", "Granite"],
+    "stats": [
+      { "value": "20+ Years", "label": "Industry Experience" },
+      { "value": "50+ Projects", "label": "Completed Works" }
+    ],
+    "primaryCta": "Read More",
+    "primaryLink": "/about",
+    "secondaryCta": "Get a Quote",
+    "secondaryLink": "/contact"
+  },
+
+  "stoneProducts": {
+    "title": "Products",
+    "loginToSeePrices": "Login to see prices",
+    "readMore": "Read more",
+    "tabs": {
+      "all": "Products",
+      "new": "New Products",
+      "top": "Top Products",
+      "best": "Best Selling"
+    },
+    "actions": {
+      "wishlist": "Add to wishlist",
+      "view": "Quick view",
+      "compare": "Compare"
+    },
+    "badges": {
+      "new": "NEW"
+    },
+    "items": [
+      {
+        "id": "p1",
+        "name": "Ivory Travertine",
+        "tags": ["Travertine", "Cream Travertine", "All Product"],
+        "badge": "new",
+        "image": "/ivory-travertine.jpg",
+        "description": "Discover Ivory Travertine — a refined cream-toned natural stone ideal for elegant interiors and facades.",
+        "link": "/products/ivory-travertine"
+      },
+      {
+        "id": "p2",
+        "name": "Tiffany White Onyx",
+        "tags": ["Onyx", "White Onyx", "All Product"],
+        "image": "/tiffany-white-onyx.jpg",
+        "description": "A luminous white onyx with soft movement and premium finish — perfect for feature walls and luxury spaces.",
+        "link": "/products/tiffany-white-onyx"
+      },
+      {
+        "id": "p3",
+        "name": "Super White Travertine",
+        "tags": ["Travertine", "White Travertine", "All Product"],
+        "image": "/super-white-travertine.jpg",
+        "description": "Super White Travertine offers bright tones with subtle texture — great for modern, clean design projects.",
+        "link": "/products/super-white-travertine"
+      }
+    ]
+  },
+
+  "inspiration": {
+    "title": "Inspiration",
+    "subtitle": "A world inspired by exceptional quality and design of our stone products.",
+    "viewMore": "View More",
+    "pageTitle": "Inspiration Gallery",
+    "pageSubtitle": "Browse our projects and interior ideas using premium natural stones.",
+    "filters": {
+      "all": "All"
+    },
+    "modal": {
+      "title": "Inspiration Preview",
+      "badge": "Natural Stone"
+    },
+
+    "items": [
+      {
+        "id": "i1",
+        "src": "/assets/inspiration1.jpg",
+        "label": "Warm Travertine Living",
+        "tags": ["Travertine", "Living Room"],
+        "caption": "Warm textures with clean modern furniture."
+      },
+      {
+        "id": "i2",
+        "src": "/assets/inspiration2.jpg",
+        "label": "Luxury Lobby Marble",
+        "tags": ["Marble", "Lobby"],
+        "caption": "A premium marble statement for entrances."
+      },
+      {
+        "id": "i3",
+        "src": "/assets/inspiration3.jpg",
+        "label": "Onyx Feature Wall",
+        "tags": ["Onyx", "Feature Wall"],
+        "caption": "Backlit onyx for high-end interiors."
+      },
+      {
+        "id": "i4",
+        "src": "/assets/inspiration4.jpg",
+        "label": "Bathroom Stone Concept",
+        "tags": ["Bathroom", "Limestone"],
+        "caption": "Soft tones for calm bathroom spaces."
+      },
+      {
+        "id": "i5",
+        "src": "/assets/inspiration5.jpg",
+        "label": "Green Stone Accent",
+        "tags": ["Onyx", "Kitchen"],
+        "caption": "A bold green tone for modern kitchens."
+      },
+      {
+        "id": "i6",
+        "src": "/assets/inspiration6.jpg",
+        "label": "Black Marble Classic",
+        "tags": ["Marble", "Classic"],
+        "caption": "High contrast black marble interior."
+      },
+      {
+        "id": "i7",
+        "src": "/assets/inspiration7.jpg",
+        "label": "Striped Stone Design",
+        "tags": ["Granite", "Feature Wall"],
+        "caption": "Striped patterns for premium design."
+      },
+      {
+        "id": "i8",
+        "src": "/assets/inspiration8.jpg",
+        "label": "Modern Staircase",
+        "tags": ["Marble", "Stairs"],
+        "caption": "Minimalist stairs with marble finish."
+      },
+      {
+        "id": "i7",
+        "src": "/assets/inspiration9.jpg",
+        "label": "Striped Stone Design",
+        "tags": ["Granite", "Feature Wall"],
+        "caption": "Striped patterns for premium design."
+      },
+      {
+        "id": "i8",
+        "src": "/assets/inspiration10.jpg",
+        "label": "Modern Staircase",
+        "tags": ["Marble", "Stairs"],
+        "caption": "Minimalist stairs with marble finish."
+      }
+    ]
+  },
+
+  "blog": {
+    "title": "Our Blog",
+    "readMore": "Read more",
+    "viewAll": "View All Blogs",
+    "share": "Share",
+    "copied": "Link copied!",
+    "prev": "Previous",
+    "next": "Next",
+    "items": [
+      {
+        "id": "b1",
+        "title": "Iran Travertine: A Brief Introduction to Its Main Types and Varieties",
+        "excerpt": "Discover the most popular Iranian travertine types, their characteristics, and where each one fits best in design projects.",
+        "image": "/assets/blog1.jpg",
+        "link": "/blog/iran-travertine-introduction",
+        "shareUrl": "https://example.com/blog/iran-travertine-introduction",
+        "date": { "day": "01", "month": "FEB" }
+      },
+      {
+        "id": "b2",
+        "title": "Cloud White Marble: Bringing PANTONE 11-4201 Cloud Dancer to Natural Stone",
+        "excerpt": "How Cloud White marble aligns with modern color trends and why it’s a top choice for contemporary interior design.",
+        "image": "/assets/blog2.jpg",
+        "link": "/blog/cloud-white-marble-pantone",
+        "shareUrl": "https://example.com/blog/cloud-white-marble-pantone",
+        "date": { "day": "28", "month": "DEC" }
+      },
+      {
+        "id": "b3",
+        "title": "Alsuriya in 2025: Growth, Lessons, and What’s Next",
+        "excerpt": "A quick look at our key milestones, client wins, and what we’re building next to serve the market even better.",
+        "image": "/assets/blog3.jpg",
+        "link": "/blog/Alsuriya-2025-growth-lessons",
+        "shareUrl": "https://example.com/blog/Alsuriya-2025-growth-lessons",
+        "date": { "day": "17", "month": "DEC" }
+      },
+      {
+        "id": "b4",
+        "title": "How to Choose the Right Stone Finish for Your Project",
+        "excerpt": "Polished, honed, brushed, or leathered? Here’s a simple guide to choose the right finish based on usage and style.",
+        "image": "/images/blog/b4.jpg",
+        "link": "/blog/choose-stone-finish",
+        "date": { "day": "06", "month": "JAN" }
+      }
+    ]
+  },
+
+ "footerSimple": {
+  "company": "Alsuriya Stone Co",
+  "tagline": "Premium Natural Stone Supplier",
+
+  "linksTitle": "Quick Links",
+  "links": {
+    "about": "About",
+    "products": "Products",
+    "inspiration": "Inspiration",
+    "contact": "Contact"
+  },
+
+  "contactTitle": "Contact",
+
+  "managementLabel": "Management",
+  "managementPhone": "+971 56 273 4445",
+
+  "salesLabel": "Sales",
+  "salesPhones": ["+971 52 487 0338", "+971 52 595 2675"],
+
+  "addressLabel": "Address",
+  "addressLines": [
+    "UAE - Ras Al Khimah - Al Qasidaat",
+    "S.S.Q Street - Next To Danube"
+  ],
+
+  "emailLabel": "Email",
+  "email": "aalsiraj@janasham.com",
+  "emailValue": "aalsiraj@janasham.com",
+
+  "cta": "Send Email →",
+  "copyright": "© 2025 Alsuriya Stone Co. All rights reserved.",
+  "made": "Designed with",
+  "brand": "Alsuriya"
+}
+,
+
+  "aboutIntroStats": {
+    "kicker": "Who we are",
+    "title": "Premium Natural Stone, Trusted Worldwide",
+    "description": "We supply and deliver high-quality marble, travertine, onyx and more — with consistent grading, precise cutting, and export-ready packaging.",
+    "tags": {
+      "quality": "Quality Control",
+      "export": "Global Export",
+      "custom": "Custom Sizes"
+    },
+    "stats": [
+      {
+        "value": "2004",
+        "label": "Founded",
+        "hint": "Years of industry experience"
+      },
+      {
+        "value": "60+",
+        "label": "Countries",
+        "hint": "Export destinations worldwide"
+      },
+      {
+        "value": "100+",
+        "label": "Stone Types",
+        "hint": "Unique selections & finishes"
+      },
+      {
+        "value": "24/7",
+        "label": "Support",
+        "hint": "Fast response & guidance"
+      }
+    ]
+  },
+  "missionVision": {
+    "title": "Mission & Vision",
+    "subtitle": "Clear values that guide our quality and service.",
+    "missionTitle": "Our Mission",
+    "missionText": "To deliver premium natural stone with transparent quality standards and reliable fulfillment for every project.",
+    "visionTitle": "Our Vision",
+    "visionText": "To become the most trusted global stone partner by combining modern technology with craftsmanship."
+  },
+  "whyChoose": {
+    "title": "Why Choose Us",
+    "subtitle": "Quality, reliability and a smooth export process.",
+    "items": [
+      {
+        "title": "Premium Selection",
+        "text": "Carefully selected stones with consistent grading."
+      },
+      {
+        "title": "Trusted Quality",
+        "text": "Inspection-first process to meet project standards."
+      },
+      {
+        "title": "Global Delivery",
+        "text": "Export-ready packaging and reliable shipping."
+      },
+      {
+        "title": "Custom Processing",
+        "text": "Cutting, finishing and sizing based on requirements."
+      }
+    ]
+  },
+  "aboutSplit": {
+    "kicker": "Welcome to",
+    "title": "A Natural Stone Company Built on Quality",
+    "text": "From quarry to finishing and distribution, our process ensures premium stone that performs beautifully in real projects.",
+    "image": "/assets/about-image.jpg",
+    "button": "Read More",
+    "buttonLink": "/about"
+  },
+  "aboutCta": {
+    "title": "Need a quote for your project?",
+    "text": "Send your requirements and we’ll respond with the best options and pricing.",
+    "primary": "Get a Quote",
+    "primaryLink": "/contact",
+    "secondary": "View Products",
+    "secondaryLink": "/products"
+  },
+  "servicesPage": {
+    "sectionLabel": "Service",
+    "intro": {
+      "title": "Alsuriya Services: What we can do?",
+      "description": "We deliver end-to-end support—from selecting the right stone to planning, logistics, and on-site coordination for smooth project delivery.",
+      "bullets": [
+        "Professional advisory on product selection",
+        "Architectural design and planning services",
+        "Providing the best optimal transportation solutions",
+        "Holding tours to visit Alsuriya quarries and factories"
+      ]
+    },
+    "sections": [
+      {
+        "id": "advisory",
+        "title": "Professional advisory on product selection",
+        "subtitle": "Consultation for product selection includes:",
+        "image": "/assets/service1.jpg",
+        "bullets": [
+          "Analyzing and managing customer budgets",
+          "Consultation on selecting the right product",
+          "Consultation on color and design selection",
+          "Consultation on selecting the proper sizes",
+          "Providing appropriate analysis for decision making"
+        ],
+        "ctaText": "Request Consultation",
+        "ctaLink": "/contact"
+      },
+      {
+        "id": "design-planning",
+        "title": "Architectural design and planning services",
+        "subtitle": "Design and drawing services include:",
+        "image": "/assets/service2.jpg",
+        "bullets": [
+          "Providing all kinds of maps of phase one and two",
+          "Providing 3D construction plans",
+          "Providing plans of classical and Roman facades",
+          "Providing maps of modern and combined facades",
+          "Presenting plans of modern and combined for all parts of the building",
+          "Provide cutting plans and size selection according to the project to reduce customers' costs"
+        ],
+        "ctaText": "Talk to Our Team",
+        "ctaLink": "/contact"
+      },
+      {
+        "id": "transport",
+        "title": "Providing the best optimal transportation solutions",
+        "subtitle": "Creating the best methods and routes of transportation includes:",
+        "image": "/assets/service3.jpg",
+        "bullets": [
+          "Select the best transportation method in terms of cost, time, and safety",
+          "Providing various methods of transporting goods",
+          "Shipping of goods to any part of the world without restrictions",
+          "Shipments from various ports of origin, including Iran, UAE, Turkey, and China",
+          "Providing all required documentation accurately"
+        ],
+        "ctaText": "Get a Shipping Plan",
+        "ctaLink": "/contact"
+      },
+      {
+        "id": "tours",
+        "title": "Holding tours to visit Alsuriya quarries and factories",
+        "subtitle": "Holding tours to visit our quarries and factories includes:",
+        "image": "/assets/service4.jpg",
+        "bullets": [
+          "Schedule planning",
+          "Hotel and accommodation reservation",
+          "Obtaining a plane ticket or assigning a car for transportation",
+          "Obtaining an entry visa",
+          "Airport transfer services"
+        ],
+        "ctaText": "Book a Visit",
+        "ctaLink": "/contact"
+      }
+    ]
+  }
+,
+
+
+  "contact": {
+  "hero": {
+    "kicker": "Contact",
+    "title": "Let’s Talk About Your",
+    "titleAccent": "Next Project",
+    "subtitle": "Share your requirements and our team will respond quickly with the right solution.",
+    "cardTitle": "Fast Response",
+    "badge": "24/7 Support",
+    "cardText": "We usually reply within a few hours during working days. For urgent requests, please call or WhatsApp us.",
+    "actions": [
+      {
+        "id": "a1",
+        "label": "Call Now",
+        "href": "tel:+971000000000",
+        "icon": "phone",
+        "variant": "primary"
+      },
+      {
+        "id": "a2",
+        "label": "Email Us",
+        "href": "mailto:info@example.com",
+        "icon": "email",
+        "variant": "outline"
+      },
+      {
+        "id": "a3",
+        "label": "Get Directions",
+        "href": "https://maps.google.com",
+        "icon": "map",
+        "variant": "outline",
+        "target": "_blank"
+      }
+    ]
+  },
+
+  "cards": [
+    {
+      "id": "c1",
+      "icon": "phone",
+      "title": "Phone",
+      "text": "+971 00 000 0000",
+      "cta": "Call now",
+      "href": "tel:+971000000000"
+    },
+    {
+      "id": "c2",
+      "icon": "email",
+      "title": "Email",
+      "text": "info@example.com",
+      "cta": "Send email",
+      "href": "mailto:info@example.com"
+    },
+    {
+      "id": "c3",
+      "icon": "location",
+      "title": "Office",
+      "text": "UAE – Ras Al Khaimah – Al Qasidaat, S.S.Q Street – Next to Danube",
+      "cta": "Open map"
+    },
+    {
+      "id": "c4",
+      "icon": "hours",
+      "title": "Working Hours",
+      "text": "Mon – Sat: 9:00 AM – 6:00 PM",
+      "cta": "Available today"
+    }
+  ],
+
+  
+  "products": {
+    "badge": "Products",
+    "title": "All Products",
+    "sidebarTitle": "Product Categories",
+    "sidebarHint": "Choose a category to filter.",
+    "all": "All Products",
+    "search": "Search products...",
+    "showing": "Showing",
+    "results": "results",
+    "empty": "No products found for this filter.",
+    "sort": {
+      "default": "Default sorting",
+      "az": "Name: A to Z",
+      "za": "Name: Z to A"
+    },
+    "items": [
+      
+     
+      {
+        "id": "marble-beige",
+        "name": "Beige Marble",
+        "category": "Marble",
+        "subcategory": "Beige Marble",
+        "image": "/images/products/marble-beige.jpg",
+        "shortDesc": "Warm tones, elegant patterns, premium finishes.",
+        "description": "Beige Marble offers warm natural tones with elegant veining. Ideal for flooring, walls, countertops and luxury interior applications."
+      },
+      {
+        "id": "marble-black",
+        "name": "Black Marble",
+        "category": "Marble",
+        "subcategory": "Black Marble",
+        "image": "/images/products/marble-white.jpg",
+        "shortDesc": "Bold and sophisticated stone for premium interiors.",
+        "description": "Black Marble delivers dramatic elegance with deep tones and striking veining, perfect for feature walls and upscale projects."
+      },
+      {
+        "id": "marble-white",
+        "name": "White Marble",
+        "category": "Marble",
+        "subcategory": "White Marble",
+        "image": "/images/products/marble-white.jpg",
+        "shortDesc": "Clean & luxurious marble for timeless spaces.",
+        "description": "White Marble provides a bright, timeless aesthetic suitable for classic and modern architectural designs."
+      },
+
+     
+
+      {
+        "id": "travertine-silver",
+        "name": "Silver Travertine",
+        "category": "Travertine",
+        "subcategory": "Silver Travertine",
+        "image": "/images/products/travertine-silver.jpg",
+        "shortDesc": "Cool-toned travertine with premium selection.",
+        "description": "Silver Travertine features refined linear textures and modern tones ideal for façades, cladding and contemporary interiors."
+      },
+      {
+        "id": "travertine-beige",
+        "name": "Beige Travertine",
+        "category": "Travertine",
+        "subcategory": "Beige Travertine",
+        "image": "/images/products/travertine-silver.jpg",
+        "shortDesc": "Classic beige tones for warm architectural finishes.",
+        "description": "Beige Travertine is a classic natural stone used in flooring, landscaping and architectural finishes."
+      },
+
+     
+
+      {
+        "id": "onyx-green",
+        "name": "Green Onyx",
+        "category": "Onyx",
+        "subcategory": "Green Onyx",
+        "image": "/images/products/onyx-green.jpg",
+        "shortDesc": "Natural translucency with rich green veins.",
+        "description": "Green Onyx is a translucent premium stone ideal for backlit luxury walls and statement interior elements."
+      },
+      {
+        "id": "onyx-honey",
+        "name": "Honey Onyx",
+        "category": "Onyx",
+        "subcategory": "Honey Onyx",
+        "image": "/images/products/onyx-green.jpg",
+        "shortDesc": "Golden honey glow for luxury interiors.",
+        "description": "Honey Onyx offers warm golden translucency and is perfect for reception counters and premium backlit designs."
+      },
+
+      
+      {
+        "id": "limestone-cream",
+        "name": "Cream Limestone",
+        "category": "Limestone",
+        "subcategory": "Cream Limestone",
+        "image": "/images/products/limestone-cream.jpg",
+        "shortDesc": "Soft and elegant stone for walls and floors.",
+        "description": "Cream Limestone provides soft neutral tones and smooth finishes ideal for walls, floors and exterior cladding."
+      },
+
+      
+      {
+        "id": "granite-black",
+        "name": "Black Granite",
+        "category": "Granite",
+        "subcategory": "Black Granite",
+        "image": "/images/products/granite-grey.jpg",
+        "shortDesc": "Strong, bold surface for premium kitchens.",
+        "description": "Black Granite is highly durable and resistant to heat, ideal for countertops, kitchens and outdoor applications."
+      },
+      {
+        "id": "granite-grey",
+        "name": "Grey Granite",
+        "category": "Granite",
+        "subcategory": "Grey Granite",
+        "image": "/images/products/granite-grey.jpg",
+        "shortDesc": "Durable surface with strong performance.",
+        "description": "Grey Granite combines durability with refined grain texture, suitable for high-traffic areas."
+      }
+    ]
+  }
+
+
+,
+
+  "form": {
+    "kicker": "Send a message",
+    "title": "Request a Quote",
+    "subtitle": "Fill out the form and we’ll get back to you with full details.",
+    "note": "Tip: Add your project location, stone type, and quantity to get a faster quote.",
+    "fields": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "company": "Company",
+      "region": "Region",
+      "message": "Message"
+    },
+    "placeholders": {
+      "name": "Your full name",
+      "email": "you@example.com",
+      "company": "Company name",
+      "region": "Ras Al Khaimah / Dubai / Abu Dhabi...",
+      "message": "Tell us about your project requirements..."
+    },
+    "submit": "Send Message",
+    "sending": "Sending...",
+    "success": "Message sent successfully!"
+  },
+
+  "map": {
+    "kicker": "Location",
+    "title": "Find Us on Map",
+    "address": "UAE – Ras Al Khaimah – Al Qasidaat, S.S.Q Street – Next to Danube",
+    "directions": "Get Directions",
+    "embedUrl": "https://www.google.com/maps?q=Ras+Al+Khaimah+Al+Qasidaat&output=embed",
+    "directionsUrl": "https://www.google.com/maps?q=Ras+Al+Khaimah+Al+Qasidaat"
+  }
+}
+
+}
