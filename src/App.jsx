@@ -88,24 +88,23 @@ export default function App() {
       {/* Handles scroll + hash on every route change */}
       {/* <ScrollManager /> */}
 
-      <Routes>
-        <Route path="/" element={<HomePage />} />
-        <Route path="/inspiration" element={<InspirationPage/>} />
-        <Route path="/products/:category/:product" element={ <ProductsPage/>} />
-        <Route path="/products/:id" element={<ProductDetailsPage />} />
-        <Route path="/about" element={<AboutPage/>} />
-        <Route path="/services" element={<ServicePage/>} />
-        <Route path="/contact" element={<ContactPage />} />
-        {/* 
-       
-        
-        <Route path="/contact" element={<ContactPage/>} />
-        <Route path="/privacy" element={<PrivacyPolicyPage />} /> */}
+     <Routes>
+  <Route path="/" element={<HomePage />} />
+  <Route path="/inspiration" element={<InspirationPage />} />
 
-        {/* <Route path="/services" element={<ServicesPage />} /> */}
-        
-       
-      </Routes>
+  {/* ✅ LISTING */}
+  <Route path="/products" element={<ProductsPage />} />
+  <Route path="/products/:category" element={<ProductsPage />} />
+  <Route path="/products/:category/:subcategory" element={<ProductsPage />} />
+
+  {/* ✅ DETAILS */}
+  <Route path="/product/:id" element={<ProductDetailsPage />} />
+
+  <Route path="/about" element={<AboutPage />} />
+  <Route path="/services" element={<ServicePage />} />
+  <Route path="/contact" element={<ContactPage />} />
+</Routes>
+
 
       <WhatsAppFloat />
     <FooterSimple/>

@@ -5,131 +5,401 @@
     "products": "Products",
     "services": "Services",
     "inspiration": "Inspiration",
-    
+
     "contact": "Contact",
     "getQuote": "Get a Quote"
   },
- "productMegaMenu": {
-  "title": "Categories",
-  "subTitle": "Sub Categories",
-  "viewMore": "View More",
-  "categories": [
-    {
-      "id": "marble",
-      "name": "Marble",
-      "image": "/marble.jpg",
-      "subs": [
-        { "id": "marble-beige", "name": "Beige Marble", "desc": "Warm tones, elegant patterns, premium finishes.", "image": "/images/products/marble-beige.jpg", "link": "/products/marble/beige" },
-        { "id": "marble-black", "name": "Black Marble", "desc": "Bold and sophisticated stone for premium interiors.", "image": "/images/products/marble-white.jpg", "link": "/products/marble/black" },
-        { "id": "marble-blue", "name": "Blue Marble", "desc": "Striking hues with natural veining and character.", "image": "/images/products/marble-white.jpg", "link": "/products/marble/blue" },
-        { "id": "marble-brown", "name": "Brown Marble", "desc": "Earthy luxury with rich texture and depth.", "image": "/images/products/marble-white.jpg", "link": "/products/marble/brown" },
-        { "id": "marble-cream", "name": "Cream Marble", "desc": "Soft neutral elegance for timeless spaces.", "image": "/images/products/marble-white.jpg", "link": "/products/marble/cream" },
-        { "id": "marble-green", "name": "Green Marble", "desc": "Natural green veins for a standout finish.", "image": "/images/products/marble-white.jpg", "link": "/products/marble/green" },
-        { "id": "marble-gray", "name": "Gray Marble", "desc": "Modern tones with refined veining and durability.", "image": "/images/products/marble-white.jpg", "link": "/products/marble/gray" },
-        { "id": "marble-orange", "name": "Orange Marble", "desc": "Warm statement stone with bold personality.", "image": "/images/products/marble-white.jpg", "link": "/products/marble/orange" },
-        { "id": "marble-red", "name": "Red Marble", "desc": "Luxury red tones for dramatic interiors.", "image": "/images/products/marble-white.jpg", "link": "/products/marble/red" },
-        { "id": "marble-white", "name": "White Marble", "desc": "Clean & luxurious marble for timeless spaces.", "image": "/images/products/marble-white.jpg", "link": "/products/marble/white" },
-        { "id": "marble-yellow", "name": "Yellow Marble", "desc": "Golden warmth with premium natural patterns.", "image": "/images/products/marble-white.jpg", "link": "/products/marble/yellow" }
-      ]
-    },
+  "productMegaMenu": {
+    "title": "Categories",
+    "subTitle": "Sub Categories",
+    "viewMore": "View More",
+    "categories": [
+      {
+        "id": "marble",
+        "name": "Marble",
+        "count": 66,
+        "image": "/marble.jpg",
+        "subs": [
+          {
+            "id": "marble-beige",
+            "name": "Beige Marble",
+            "count": 3,
+            "desc": "Warm tones, elegant patterns, premium finishes.",
+            "image": "/products/marble-beige.jpg",
+            "link": "/products/marble/beige-marble"
+          },
+          {
+            "id": "marble-black",
+            "name": "Black Marble",
+            "count": 10,
+            "desc": "Bold and sophisticated stone for premium interiors.",
+            "image": "/products/marble-black.jpg",
+            "link": "/products/marble/black-marble"
+          },
+          {
+            "id": "marble-blue",
+            "name": "Blue Marble",
+            "count": 5,
+            "desc": "Striking hues with natural veining and character.",
+            "image": "/products/marble-blue.jpg",
+            "link": "/products/marble/blue-marble"
+          },
+          {
+            "id": "marble-brown",
+            "name": "Brown Marble",
+            "count": 3,
+            "desc": "Earthy luxury with rich texture and depth.",
+            "image": "/products/marble-brown.jpg",
+            "link": "/products/marble/brown-marble"
+          },
+          {
+            "id": "marble-cream-collection",
+            "name": "Cream Marble Collection",
+            "count": 9,
+            "desc": "Soft neutral elegance for timeless spaces.",
+            "image": "/products/marble-cream.jpg",
+            "link": "/products/marble/cream-marble-collection"
+          },
+          {
+            "id": "marble-green",
+            "name": "Green Marble",
+            "count": 2,
+            "desc": "Natural green veins for a standout finish.",
+            "image": "/products/marble-green.jpg",
+            "link": "/products/marble/green-marble"
+          },
+          {
+            "id": "marble-grey",
+            "name": "Grey Marble",
+            "count": 11,
+            "desc": "Modern tones with refined veining and durability.",
+            "image": "/products/marble-grey.jpg",
+            "link": "/products/marble/grey-marble"
+          },
+          {
+            "id": "marble-orange",
+            "name": "Orange Marble",
+            "count": 1,
+            "desc": "Warm statement stone with bold personality.",
+            "image": "/products/marble-orange.jpg",
+            "link": "/products/marble/orange-marble"
+          },
+          {
+            "id": "marble-pink",
+            "name": "Pink Marble",
+            "count": 1,
+            "desc": "Soft pink tones with elegant natural veining.",
+            "image": "/products/marble-pink.jpg",
+            "link": "/products/marble/pink-marble"
+          },
+          {
+            "id": "marble-red",
+            "name": "Red Marble",
+            "count": 4,
+            "desc": "Luxury red tones for dramatic interiors.",
+            "image": "/products/marble-red.jpg",
+            "link": "/products/marble/red-marble"
+          },
+          {
+            "id": "marble-white",
+            "name": "White Marble",
+            "count": 16,
+            "desc": "Clean & luxurious marble for timeless spaces.",
+            "image": "/products/marble-white.jpg",
+            "link": "/products/marble/white-marble"
+          },
+          {
+            "id": "marble-yellow",
+            "name": "Yellow Marble",
+            "count": 1,
+            "desc": "Golden warmth with premium natural patterns.",
+            "image": "/products/marble-yellow.jpg",
+            "link": "/products/marble/yellow-marble"
+          }
+        ]
+      },
 
-    {
-      "id": "travertine",
-      "name": "Travertine",
-      "image": "/travertine.jpg",
-      "subs": [
-        { "id": "travertine-beige", "name": "Beige Travertine", "desc": "Classic beige tones for warm architectural finishes.", "image": "/images/products/travertine-silver.jpg", "link": "/products/travertine/beige" },
-        { "id": "travertine-brown", "name": "Brown Travertine", "desc": "Natural depth with earthy luxury vibes.", "image": "/images/products/travertine-silver.jpg", "link": "/products/travertine/brown" },
-        { "id": "travertine-cream", "name": "Cream Travertine", "desc": "Soft cream tones for walls, floors, and cladding.", "image": "/images/products/travertine-silver.jpg", "link": "/products/travertine/cream" },
-        { "id": "travertine-red", "name": "Red Travertine", "desc": "Rich and bold tones for statement design projects.", "image": "/images/products/travertine-silver.jpg", "link": "/products/travertine/red" },
-        { "id": "travertine-silver", "name": "Silver Travertine", "desc": "Cool-toned travertine with premium selection.", "image": "/images/products/travertine-silver.jpg", "link": "/products/travertine/silver" },
-        { "id": "travertine-white", "name": "White Travertine", "desc": "Bright and elegant stone for minimal premium spaces.", "image": "/images/products/travertine-silver.jpg", "link": "/products/travertine/white" },
-        { "id": "travertine-yellow", "name": "Yellow Travertine", "desc": "Warm golden tones with natural porous texture.", "image": "/images/products/travertine-silver.jpg", "link": "/products/travertine/yellow" }
-      ]
-    },
+      {
+        "id": "travertine",
+        "name": "Travertine",
+        "count": 19,
+        "image": "/travertine.jpg",
+        "subs": [
+          {
+            "id": "travertine-beige",
+            "name": "Beige Travertine",
+            "count": 2,
+            "desc": "Classic beige tones for warm architectural finishes.",
+            "image": "/images/products/travertine-beige.jpg",
+            "link": "/products/travertine/beige-travertine"
+          },
+          {
+            "id": "travertine-brown",
+            "name": "Brown Travertine",
+            "count": 4,
+            "desc": "Natural depth with earthy luxury vibes.",
+            "image": "/images/products/travertine-brown.jpg",
+            "link": "/products/travertine/brown-travertine"
+          },
+          {
+            "id": "travertine-cream",
+            "name": "Cream Travertine",
+            "count": 2,
+            "desc": "Soft cream tones for walls, floors, and cladding.",
+            "image": "/images/products/travertine-cream.jpg",
+            "link": "/products/travertine/cream-travertine"
+          },
+          {
+            "id": "travertine-red",
+            "name": "Red Travertine",
+            "count": 2,
+            "desc": "Rich and bold tones for statement design projects.",
+            "image": "/images/products/travertine-red.jpg",
+            "link": "/products/travertine/red-travertine"
+          },
+          {
+            "id": "travertine-silver",
+            "name": "Silver Travertine",
+            "count": 6,
+            "desc": "Cool-toned travertine with premium selection.",
+            "image": "/images/products/travertine-silver.jpg",
+            "link": "/products/travertine/silver-travertine"
+          },
+          
+          {
+            "id": "travertine-white",
+            "name": "White Travertine",
+            "count": 2,
+            "desc": "Bright and elegant stone for minimal premium spaces.",
+            "image": "/images/products/travertine-white.jpg",
+            "link": "/products/travertine/white-travertine"
+          },
+          {
+            "id": "travertine-yellow",
+            "name": "Yellow Travertine",
+            "count": 1,
+            "desc": "Warm golden tones with natural porous texture.",
+            "image": "/images/products/travertine-yellow.jpg",
+            "link": "/products/travertine/yellow-travertine"
+          }
+        ]
+      },
 
-    {
-      "id": "onyx",
-      "name": "Onyx",
-      "image": "/onyx.jpg",
-      "subs": [
-        { "id": "onyx-blue", "name": "Blue Onyx", "desc": "Striking translucent beauty with cool blue tones.", "image": "/images/products/onyx-green.jpg", "link": "/products/onyx/blue" },
-        { "id": "onyx-brown", "name": "Brown Onyx", "desc": "Rich earthy tones with natural translucency.", "image": "/images/products/onyx-green.jpg", "link": "/products/onyx/brown" },
-        { "id": "onyx-green", "name": "Green Onyx", "desc": "Natural translucency with rich green veins.", "image": "/images/products/onyx-green.jpg", "link": "/products/onyx/green" },
-        { "id": "onyx-gray", "name": "Gray Onyx", "desc": "Modern neutral tones with premium veining.", "image": "/images/products/onyx-green.jpg", "link": "/products/onyx/gray" },
-        { "id": "onyx-honey", "name": "Honey Onyx", "desc": "Golden honey glow, perfect for backlit luxury walls.", "image": "/images/products/onyx-green.jpg", "link": "/products/onyx/honey" },
-        { "id": "onyx-multicolor", "name": "Multicolor Onyx", "desc": "A vibrant blend of natural colors and patterns.", "image": "/images/products/onyx-green.jpg", "link": "/products/onyx/multicolor" },
-        { "id": "onyx-orange", "name": "Orange Onyx", "desc": "Warm bold tones with a premium translucent finish.", "image": "/images/products/onyx-green.jpg", "link": "/products/onyx/orange" },
-        { "id": "onyx-pink", "name": "Pink Onyx", "desc": "Soft luxury tones for elegant interiors.", "image": "/images/products/onyx-green.jpg", "link": "/products/onyx/pink" },
-        { "id": "onyx-red", "name": "Red Onyx", "desc": "High-impact stone for dramatic statement projects.", "image": "/images/products/onyx-green.jpg", "link": "/products/onyx/red" },
-        { "id": "onyx-white", "name": "White Onyx", "desc": "Bright translucent stone for premium backlit designs.", "image": "/images/products/onyx-green.jpg", "link": "/products/onyx/white" }
-      ]
-    },
+      {
+        "id": "onyx",
+        "name": "Onyx",
+        "image": "/onyx.jpg",
+        "subs": [
+          {
+            "id": "onyx-blue",
+            "name": "Blue Onyx",
+            "count": 3,
+            "desc": "Striking translucent beauty with cool blue tones.",
+            "image": "/images/products/onyx-green.jpg",
+            "link": "/products/onyx/blue-onyx"
+          },
+          {
+            "id": "onyx-brown",
+            "name": "Brown Onyx",
+            "count": 2,
+            "desc": "Rich earthy tones with natural translucency.",
+            "image": "/images/products/onyx-green.jpg",
+            "link": "/products/onyx/brown-onyx"
+          },
+          {
+            "id": "onyx-green",
+            "name": "Green Onyx",
+            "count": 4,
+            "desc": "Natural translucency with rich green veins.",
+            "image": "/images/products/onyx-green.jpg",
+            "link": "/products/onyx/green-onyx"
+          },
+          {
+            "id": "onyx-gray",
+            "name": "Gray Onyx",
+            "count": 1,
+            "desc": "Modern neutral tones with premium veining.",
+            "image": "/images/products/onyx-green.jpg",
+            "link": "/products/onyx/gray-onyx"
+          },
+          {
+            "id": "onyx-honey",
+            "name": "Honey Onyx",
+            "count": 2,
+            "desc": "Golden honey glow, perfect for backlit luxury walls.",
+            "image": "/images/products/onyx-green.jpg",
+            "link": "/products/onyx/honey-onyx"
+          },
+          {
+            "id": "onyx-multicolor",
+            "name": "Multicolor Onyx",
+            "count": 1,
+            "desc": "A vibrant blend of natural colors and patterns.",
+            "image": "/images/products/onyx-green.jpg",
+            "link": "/products/onyx/multicolor-onyx"
+          },
+          {
+            "id": "onyx-orange",
+            "name": "Orange Onyx",
+            "count": 3,
+            "desc": "Warm bold tones with a premium translucent finish.",
+            "image": "/images/products/onyx-green.jpg",
+            "link": "/products/onyx/orange-onyx"
+          },
+          {
+            "id": "onyx-pink",
+            "name": "Pink Onyx",
+            "count": 1,
+            "desc": "Soft luxury tones for elegant interiors.",
+            "image": "/images/products/onyx-green.jpg",
+            "link": "/products/onyx/pink-onyx"
+          },
+          {
+            "id": "onyx-red",
+            "name": "Red Onyx",
+            "count": 2,
+            "desc": "High-impact stone for dramatic statement projects.",
+            "image": "/images/products/onyx-green.jpg",
+            "link": "/products/onyx/red-onyx"
+          },
+          {
+            "id": "onyx-white",
+            "name": "White Onyx",
+            "count": 5,
+            "desc": "Bright translucent stone for premium backlit designs.",
+            "image": "/images/products/onyx-green.jpg",
+            "link": "/products/onyx/white-onyx"
+          }
+        ]
+      },
 
-    {
-      "id": "limestone",
-      "name": "Limestone",
-      "image": "/limestone.jpg",
-      "subs": [
-        { "id": "limestone-cream", "name": "Cream Limestone", "desc": "Soft and elegant stone for walls and floors.", "image": "/images/products/limestone-cream.jpg", "link": "/products/limestone/cream" },
-        { "id": "limestone-white", "name": "White Limestone", "desc": "Clean, bright finish for modern architecture.", "image": "/images/products/limestone-cream.jpg", "link": "/products/limestone/white" },
-        { "id": "limestone-grey", "name": "Grey Limestone", "desc": "Contemporary neutral tones with natural texture.", "image": "/images/products/limestone-cream.jpg", "link": "/products/limestone/grey" }
-      ]
-    },
+      {
+        "id": "limestone",
+        "name": "Limestone",
+        "image": "/limestone.jpg",
+        "subs": [
+          {
+            "id": "limestone-cream",
+            "name": "Cream Limestone",
+            "desc": "Soft and elegant stone for walls and floors.",
+            "image": "/images/products/limestone-cream.jpg",
+            "link": "/products/limestone/cream-limestone"
+          },
+          {
+            "id": "limestone-white",
+            "name": "White Limestone",
+            "desc": "Clean, bright finish for modern architecture.",
+            "image": "/images/products/limestone-cream.jpg",
+            "link": "/products/limestone/white-limestone"
+          },
+          {
+            "id": "limestone-grey",
+            "name": "Grey Limestone",
+            "desc": "Contemporary neutral tones with natural texture.",
+            "image": "/images/products/limestone-cream.jpg",
+            "link": "/products/limestone/grey-limestone"
+          }
+        ]
+      },
 
-    {
-      "id": "granite",
-      "name": "Granite",
-      "image": "/granite.jpg",
-      "subs": [
-        { "id": "granite-black", "name": "Black Granite", "desc": "Strong, bold surface for premium kitchens and outdoors.", "image": "/images/products/granite-grey.jpg", "link": "/products/granite/black" },
-        { "id": "granite-blue", "name": "Blue Granite", "desc": "Distinct tone with high durability for heavy use.", "image": "/images/products/granite-grey.jpg", "link": "/products/granite/blue" },
-        { "id": "granite-chocolate", "name": "Chocolate Granite", "desc": "Deep warm tones with premium grain texture.", "image": "/images/products/granite-grey.jpg", "link": "/products/granite/chocolate" },
-        { "id": "granite-green", "name": "Green Granite", "desc": "Natural green texture with strong performance.", "image": "/images/products/granite-grey.jpg", "link": "/products/granite/green" },
-        { "id": "granite-grey", "name": "Grey Granite", "desc": "Durable surface with strong performance.", "image": "/images/products/granite-grey.jpg", "link": "/products/granite/grey" },
-        { "id": "granite-orange", "name": "Orange Granite", "desc": "Warm tones for bold and unique applications.", "image": "/images/products/granite-grey.jpg", "link": "/products/granite/orange" },
-        { "id": "granite-red", "name": "Red Granite", "desc": "High-impact stone for statement spaces.", "image": "/images/products/granite-grey.jpg", "link": "/products/granite/red" },
-        { "id": "granite-white", "name": "White Granite", "desc": "Bright premium finish with excellent durability.", "image": "/images/products/granite-grey.jpg", "link": "/products/granite/white" }
-      ]
-    }
-  ]
-}
+      {
+        "id": "granite",
+        "name": "Granite",
+        "image": "/granite.jpg",
+        "subs": [
+          {
+            "id": "granite-black",
+            "name": "Black Granite",
+            "desc": "Strong, bold surface for premium kitchens and outdoors.",
+            "image": "/images/products/granite-grey.jpg",
+            "link": "/products/granite/black-granite"
+          },
+          {
+            "id": "granite-blue",
+            "name": "Blue Granite",
+            "desc": "Distinct tone with high durability for heavy use.",
+            "image": "/images/products/granite-grey.jpg",
+            "link": "/products/granite/blue-granite"
+          },
+          {
+            "id": "granite-chocolate",
+            "name": "Chocolate Granite",
+            "desc": "Deep warm tones with premium grain texture.",
+            "image": "/images/products/granite-grey.jpg",
+            "link": "/products/granite/chocolate-granite"
+          },
+          {
+            "id": "granite-green",
+            "name": "Green Granite",
+            "desc": "Natural green texture with strong performance.",
+            "image": "/images/products/granite-grey.jpg",
+            "link": "/products/granite/green-granite"
+          },
+          {
+            "id": "granite-grey",
+            "name": "Grey Granite",
+            "desc": "Durable surface with strong performance.",
+            "image": "/images/products/granite-grey.jpg",
+            "link": "/products/granite/grey-granite"
+          },
+          {
+            "id": "granite-orange",
+            "name": "Orange Granite",
+            "desc": "Warm tones for bold and unique applications.",
+            "image": "/images/products/granite-grey.jpg",
+            "link": "/products/granite/orange-granite"
+          },
+          {
+            "id": "granite-red",
+            "name": "Red Granite",
+            "desc": "High-impact stone for statement spaces.",
+            "image": "/images/products/granite-grey.jpg",
+            "link": "/products/granite/red-granite"
+          },
+          {
+            "id": "granite-white",
+            "name": "White Granite",
+            "desc": "Bright premium finish with excellent durability.",
+            "image": "/images/products/granite-grey.jpg",
+            "link": "/products/granite/white-granite"
+          }
+        ]
+      }
+    ]
+  },
 
-,
- "hero": {
-  "slides": [
-    {
-      "id": "expert",
-      "title": "Premium Marble & Natural Stone Solutions in UAE",
-      "cta": "BOOK ON WHATSAPP",
-      "ctaLink": "https://wa.me/971566014047?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20marble%20services",
-      "image": "/assets/hero-1.jpg"
-    },
-    {
-      "id": "quality",
-      "title": "Italian, Spanish & Custom Marble Supply",
-      "cta": "BOOK ON WHATSAPP",
-      "ctaLink": "https://wa.me/971566014047?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20marble%20services",
-      "image": "/assets/hero-2.jpg"
-    },
-    {
-      "id": "support",
-      "title": "Marble Installation for Floors, Walls & Countertops",
-      "cta": "BOOK ON WHATSAPP",
-      "ctaLink": "https://wa.me/971566014047?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20marble%20services",
-      "image": "/assets/hero-3.jpg"
-    },
-    {
-      "id": "emergency",
-      "title": "Trusted Marble Experts for Residential & Commercial Projects",
-      "cta": "BOOK ON WHATSAPP",
-      "ctaLink": "https://wa.me/971566014047?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20marble%20services",
-      "image": "/assets/hero-4.jpg"
-    }
-  ]
-}
-,
-
+  "hero": {
+    "slides": [
+      {
+        "id": "expert",
+        "title": "Premium Marble & Natural Stone Solutions in UAE",
+        "cta": "BOOK ON WHATSAPP",
+        "ctaLink": "https://wa.me/971566014047?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20marble%20services",
+        "image": "/assets/hero-1.jpg"
+      },
+      {
+        "id": "quality",
+        "title": "Italian, Spanish & Custom Marble Supply",
+        "cta": "BOOK ON WHATSAPP",
+        "ctaLink": "https://wa.me/971566014047?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20marble%20services",
+        "image": "/assets/hero-2.jpg"
+      },
+      {
+        "id": "support",
+        "title": "Marble Installation for Floors, Walls & Countertops",
+        "cta": "BOOK ON WHATSAPP",
+        "ctaLink": "https://wa.me/971566014047?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20marble%20services",
+        "image": "/assets/hero-3.jpg"
+      },
+      {
+        "id": "emergency",
+        "title": "Trusted Marble Experts for Residential & Commercial Projects",
+        "cta": "BOOK ON WHATSAPP",
+        "ctaLink": "https://wa.me/971566014047?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20marble%20services",
+        "image": "/assets/hero-4.jpg"
+      }
+    ]
+  },
   "topCategories": {
     "title": "Top Categories",
     "subtitle": "Explore our most popular stone collections.",
@@ -142,35 +412,35 @@
         "name": "Marble",
         "count": 66,
         "image": "/marble.jpg",
-        "link": "/categories/marble"
+        "link": "/products/marble"
       },
       {
         "id": "travertine",
         "name": "Travertine",
         "count": 19,
         "image": "/travertine.jpg",
-        "link": "/categories/travertine"
+        "link": "/products/travertine"
       },
       {
         "id": "onyx",
         "name": "Onyx",
         "count": 24,
         "image": "/onyx.jpg",
-        "link": "/categories/onyx"
+        "link": "/products/onyx"
       },
       {
         "id": "limestone",
         "name": "Limestone",
         "count": 3,
         "image": "/limestone.jpg",
-        "link": "/categories/limestone"
+        "link": "/products/limestone"
       },
       {
         "id": "granite",
         "name": "Granite",
         "count": 12,
         "image": "/granite.jpg",
-        "link": "/categories/granite"
+        "link": "/products/granite"
       }
     ]
   },
@@ -374,43 +644,41 @@
     ]
   },
 
- "footerSimple": {
-  "company": "Alsuriya Stone Co",
-  "tagline": "Premium Natural Stone Supplier",
+  "footerSimple": {
+    "company": "Alsuriya Stone Co",
+    "tagline": "Premium Natural Stone Supplier",
 
-  "linksTitle": "Quick Links",
-  "links": {
-    "about": "About",
-    "products": "Products",
-    "inspiration": "Inspiration",
-    "contact": "Contact"
+    "linksTitle": "Quick Links",
+    "links": {
+      "about": "About",
+      "products": "Products",
+      "inspiration": "Inspiration",
+      "contact": "Contact"
+    },
+
+    "contactTitle": "Contact",
+
+    "managementLabel": "Management",
+    "managementPhone": "+971 56 273 4445",
+
+    "salesLabel": "Sales",
+    "salesPhones": ["+971 52 487 0338", "+971 52 595 2675"],
+
+    "addressLabel": "Address",
+    "addressLines": [
+      "UAE - Ras Al Khimah - Al Qasidaat",
+      "S.S.Q Street - Next To Danube"
+    ],
+
+    "emailLabel": "Email",
+    "email": "aalsiraj@janasham.com",
+    "emailValue": "aalsiraj@janasham.com",
+
+    "cta": "Send Email →",
+    "copyright": "© 2025 Alsuriya Stone Co. All rights reserved.",
+    "made": "Designed with",
+    "brand": "Alsuriya"
   },
-
-  "contactTitle": "Contact",
-
-  "managementLabel": "Management",
-  "managementPhone": "+971 56 273 4445",
-
-  "salesLabel": "Sales",
-  "salesPhones": ["+971 52 487 0338", "+971 52 595 2675"],
-
-  "addressLabel": "Address",
-  "addressLines": [
-    "UAE - Ras Al Khimah - Al Qasidaat",
-    "S.S.Q Street - Next To Danube"
-  ],
-
-  "emailLabel": "Email",
-  "email": "aalsiraj@janasham.com",
-  "emailValue": "aalsiraj@janasham.com",
-
-  "cta": "Send Email →",
-  "copyright": "© 2025 Alsuriya Stone Co. All rights reserved.",
-  "made": "Designed with",
-  "brand": "Alsuriya"
-}
-,
-
   "aboutIntroStats": {
     "kicker": "Who we are",
     "title": "Premium Natural Stone, Trusted Worldwide",
@@ -564,235 +832,2781 @@
         "ctaLink": "/contact"
       }
     ]
-  }
-,
-
-
+  },
   "contact": {
-  "hero": {
-    "kicker": "Contact",
-    "title": "Let’s Talk About Your",
-    "titleAccent": "Next Project",
-    "subtitle": "Share your requirements and our team will respond quickly with the right solution.",
-    "cardTitle": "Fast Response",
-    "badge": "24/7 Support",
-    "cardText": "We usually reply within a few hours during working days. For urgent requests, please call or WhatsApp us.",
-    "actions": [
+    "hero": {
+      "kicker": "Contact",
+      "title": "Let’s Talk About Your",
+      "titleAccent": "Next Project",
+      "subtitle": "Share your requirements and our team will respond quickly with the right solution.",
+      "cardTitle": "Fast Response",
+      "badge": "24/7 Support",
+      "cardText": "We usually reply within a few hours during working days. For urgent requests, please call or WhatsApp us.",
+      "actions": [
+        {
+          "id": "a1",
+          "label": "Call Now",
+          "href": "tel:+971000000000",
+          "icon": "phone",
+          "variant": "primary"
+        },
+        {
+          "id": "a2",
+          "label": "Email Us",
+          "href": "mailto:info@example.com",
+          "icon": "email",
+          "variant": "outline"
+        },
+        {
+          "id": "a3",
+          "label": "Get Directions",
+          "href": "https://maps.google.com",
+          "icon": "map",
+          "variant": "outline",
+          "target": "_blank"
+        }
+      ]
+    },
+
+    "cards": [
       {
-        "id": "a1",
-        "label": "Call Now",
-        "href": "tel:+971000000000",
+        "id": "c1",
         "icon": "phone",
-        "variant": "primary"
+        "title": "Phone",
+        "text": "+971 00 000 0000",
+        "cta": "Call now",
+        "href": "tel:+971000000000"
       },
       {
-        "id": "a2",
-        "label": "Email Us",
-        "href": "mailto:info@example.com",
+        "id": "c2",
         "icon": "email",
-        "variant": "outline"
+        "title": "Email",
+        "text": "info@example.com",
+        "cta": "Send email",
+        "href": "mailto:info@example.com"
       },
       {
-        "id": "a3",
-        "label": "Get Directions",
-        "href": "https://maps.google.com",
-        "icon": "map",
-        "variant": "outline",
-        "target": "_blank"
+        "id": "c3",
+        "icon": "location",
+        "title": "Office",
+        "text": "UAE – Ras Al Khaimah – Al Qasidaat, S.S.Q Street – Next to Danube",
+        "cta": "Open map"
+      },
+      {
+        "id": "c4",
+        "icon": "hours",
+        "title": "Working Hours",
+        "text": "Mon – Sat: 9:00 AM – 6:00 PM",
+        "cta": "Available today"
       }
-    ]
+    ],
+
+    "products": {
+      "badge": "Products",
+      "title": "All Products",
+      "sidebarTitle": "Product Categories",
+      "sidebarHint": "Choose a category to filter.",
+      "all": "All Products",
+      "search": "Search products...",
+      "showing": "Showing",
+      "results": "results",
+      "empty": "No products found for this filter.",
+      "sort": {
+        "default": "Default sorting",
+        "az": "Name: A to Z",
+        "za": "Name: Z to A"
+      },
+      "sidebarCategories": [
+        { "id": "all-product", "name": "All Product", "count": 128 },
+
+        {
+          "id": "marble",
+          "name": "Marble",
+          "count": 66,
+          "children": [
+            { "id": "marble-beige", "name": "Beige Marble", "count": 3 },
+            { "id": "marble-black", "name": "Black Marble", "count": 10 },
+            { "id": "marble-blue", "name": "Blue Marble", "count": 5 },
+            { "id": "marble-brown", "name": "Brown Marble", "count": 3 },
+            {
+              "id": "marble-cream-collection",
+              "name": "Cream Marble Collection",
+              "count": 9
+            },
+            { "id": "marble-green", "name": "Green Marble", "count": 2 },
+            { "id": "marble-grey", "name": "Grey Marble", "count": 11 },
+            { "id": "marble-orange", "name": "Orange Marble", "count": 1 },
+            { "id": "marble-pink", "name": "Pink Marble", "count": 1 },
+            { "id": "marble-red", "name": "Red Marble", "count": 4 },
+            { "id": "marble-white", "name": "White Marble", "count": 16 },
+            { "id": "marble-yellow", "name": "Yellow Marble", "count": 1 }
+          ]
+        },
+
+        {
+          "id": "travertine",
+          "name": "Travertine",
+          "count": 19,
+          "children": [
+            {
+              "id": "travertine-beige",
+              "name": "Beige Travertine",
+              "count": 2
+            },
+            {
+              "id": "travertine-brown",
+              "name": "Brown Travertine",
+              "count": 4
+            },
+            {
+              "id": "travertine-cream",
+              "name": "Cream Travertine",
+              "count": 2
+            },
+            { "id": "travertine-red", "name": "Red Travertine", "count": 2 },
+            {
+              "id": "travertine-silver",
+              "name": "Silver Travertine",
+              "count": 6
+            },
+            {
+              "id": "travertine-white",
+              "name": "White Travertine",
+              "count": 2
+            },
+            {
+              "id": "travertine-yellow",
+              "name": "Yellow Travertine",
+              "count": 1
+            }
+          ]
+        },
+
+       {
+  "id": "onyx",
+  "name": "Onyx",
+  "count": 24,
+  "children": [
+    { "id": "onyx-blue", "name": "Blue Onyx", "count": 3 },
+    { "id": "onyx-brown", "name": "Brown Onyx", "count": 2 },
+    { "id": "onyx-green", "name": "Green Onyx", "count": 4 },
+    { "id": "onyx-gray", "name": "Gray Onyx", "count": 1 },
+    { "id": "onyx-honey", "name": "Honey Onyx", "count": 2 },
+    { "id": "onyx-multicolor", "name": "Multicolor Onyx", "count": 1 },
+    { "id": "onyx-orange", "name": "Orange Onyx", "count": 3 },
+    { "id": "onyx-pink", "name": "Pink Onyx", "count": 1 },
+    { "id": "onyx-red", "name": "Red Onyx", "count": 2 },
+    { "id": "onyx-white", "name": "White Onyx", "count": 5 }
+  ]
+},
+
+        {
+          "id": "limestone",
+          "name": "Limestone",
+          "count": 3,
+          "children": [
+            { "id": "limestone-cream", "name": "Cream Limestone", "count": 1 },
+            { "id": "limestone-white", "name": "White Limestone", "count": 1 },
+            { "id": "limestone-grey", "name": "Grey Limestone", "count": 1 }
+          ]
+        },
+
+        {
+          "id": "granite",
+          "name": "Granite",
+          "count": 12,
+          "children": [
+            { "id": "granite-black", "name": "Black Granite", "count": 1 },
+            { "id": "granite-blue", "name": "Blue Granite", "count": 2 },
+            {
+              "id": "granite-chocolate",
+              "name": "Chocolate Granite",
+              "count": 1
+            },
+            { "id": "granite-green", "name": "Green Granite", "count": 3 },
+            { "id": "granite-grey", "name": "Grey Granite", "count": 2 },
+            { "id": "granite-orange", "name": "Orange Granite", "count":  1},
+            { "id": "granite-red", "name": "Red Granite", "count": 1 },
+            { "id": "granite-white", "name": "White Granite", "count": 1}
+          ]
+        },
+
+        {
+  "id": "additional-products",
+  "name": "Additional Products",
+  "count": 29,
+  "children": [
+    {
+      "id": "mosaic-tile",
+      "name": "Mosaic Tile",
+      "count": 3
+    },
+    {
+      "id": "tumbled",
+      "name": "Tumbled",
+      "count": 3
+    },
+    {
+      "id": "boulder-stone",
+      "name": "Boulder Stone",
+      "count": 1
+    },
+    {
+      "id": "textured-stone",
+      "name": "Textured Stone",
+      "count": 5
+    },
+    {
+      "id": "carved-stone",
+      "name": "Carved Stone",
+      "count": 3
+    },
+    {
+      "id": "countertop",
+      "name": "Countertop",
+      "count": 3
+    },
+    {
+      "id": "cubic-stone",
+      "name": "Cubic Stone",
+      "count": 2
+    },
+    {
+      "id": "curb-stone",
+      "name": "Curb Stone",
+      "count": 1
+    },
+    {
+      "id": "sink-basin",
+      "name": "Sink & Basin",
+      "count": 4
+    },
+    {
+      "id": "slate",
+      "name": "Slate",
+      "count": 1
+    },
+    {
+      "id": "split-face",
+      "name": "Split Face",
+      "count": 1
+    },
+    {
+      "id": "waterjet",
+      "name": "Waterjet",
+      "count": 2
+    }
+  ]
+}
+      ],
+      "items": [
+        {
+          "id": "pietra-grey-marble",
+          "name": "Pietra Grey Marble",
+          "category": "Marble",
+          "subcategory": "Grey Marble",
+          "image": "/products/pietra-grey-marble.webp",
+          "images": [
+            "/products/pietra-grey-marble1.webp",
+            "/products/pietra-grey-marble2.webp",
+            "/products/pietra-grey-marble3.webp",
+            "/products/pietra-grey-marble4.webp"
+          ],
+          "shortDesc": "Deep grey tone with crisp veining.",
+          "description": "Pietra Grey Marble, a distinctive and eye-catching Iranian marble, features a greyish-black background adorned with both thick and thin white veins, creating a gentle and elegant appearance. This marble is one of the oldest building stones in Iran, with its quarry discovered around 50 years ago in the Lashator district of Isfahan Province. The globally recognized name, Pietra Grey Marble, has Italian origins, inspired by Italy’s renowned Pietra stone."
+        },
+        {
+          "id": "royal-black-marble",
+          "name": "Royal Black Marble",
+          "category": "Marble",
+          "subcategory": "Black Marble",
+          "image": "/products/royal-black-marble.webp",
+          "images": [
+            "/products/royal-black-marble1.webp",
+            "/products/royal-black-marble2.webp",
+            "/products/royal-black-marble3.webp",
+            "/products/royal-black-marble4.webp"
+          ],
+          "shortDesc": "Bold black stone with dramatic contrast.",
+          "description": "Royal Black Marble, sourced exclusively from MGT Stone Co.’s own quarry in Iran, boasts an intensely dark black background adorned with irregular white veins, resembling scattered stars. These unique white spots create a stunning visual effect that evokes the image of a starry night sky, reminding us that even in the depths of a royal black sky, the stars shine brightest!"
+        },
+        {
+          "id": "cloud-pure-white-marble",
+          "name": "Cloud Pure White Marble",
+          "category": "Marble",
+          "subcategory": "White Marble",
+          "image": "/products/cloud-white-marble.webp",
+          "images": [
+            "/products/cloud-white-marble1.jpg",
+            "/products/cloud-white-marble2.jpg",
+            "/products/cloud-white-marble3.jpg",
+            "/products/cloud-white-marble4.webp"
+          ],
+          "shortDesc": "Soft white look for timeless spaces.",
+          "description": "Where Purity Meets Perfection: Cloud Pure White Marble is a top-tier, veinless marble celebrated for its pure white color and delicate, cloud-like gray shadows. Exclusively sourced from MGT Stone Co.’s quarry in Iran, it brings timeless elegance and versatility to any architectural and design project."
+        },
+        {
+          "id": "venus-white-marble",
+          "name": "Venus White Marble",
+          "category": "Marble",
+          "subcategory": "White Marble",
+          "image": "/products/venus-white-marble.webp",
+          "images": [
+            "/products/venus-white-marble1.webp",
+            "/products/venus-white-marble2.webp",
+            "/products/venus-white-marble3.webp",
+            "/products/venus-white-marble4.webp"
+          ],
+          "shortDesc": "Bright white surface with gentle texture.",
+          "description": "Thassos White Marble, Mugla White Marble and Vietnam White Marble are all reputed names in pure white marble category. Beside our other great white marbles like Cloud White Marble, Persian Carrara Marble and Ice White Marble, we would like to introduce a Persian Pure White Marble for the first time called Venus White Marble."
+        },
+        {
+          "id": "glory-white-marble",
+          "name": "Glory White Marble",
+          "category": "Marble",
+          "subcategory": "White Marble",
+          "image": "/products/glory-white-marble.webp",
+          "images": [
+            "/products/glory-white-marble1.webp",
+            "/products/glory-white-marble2.webp",
+            "/products/glory-white-marble3.webp",
+            "/products/glory-white-marble4.webp"
+          ],
+          "shortDesc": "Pristine white with striking linear veining.",
+          "description": "Glory White Marble, known for its pristine white background and striking dark veining, offers a translucent quality similar to white onyx. This high-quality marble, sourced from the rich quarries of Fars, Iran, is ideal for creating elegant, serene spaces both indoors and outdoors."
+        },
+        {
+          "id": "carrara-marble",
+          "name": "Carrara Marble",
+          "category": "Marble",
+          "subcategory": "White Marble",
+          "image": "/products/carrara-white-marble.webp",
+          "images": [
+            "/products/carrara-white-marble.jpg",
+            "/products/carrara-white-marble2.jpg",
+            "/products/carrara-white-marble3.jpg",
+            "/products/carrara-white-marble4.webp"
+          ],
+          "shortDesc": "Iconic Italian-style elegance for interiors.",
+          "description": "Carrara Marble has been celebrated for centuries as one of the pinnacle choices in fine stone. Its beauty and durability have made it a favorite for architects and designers, extensively used in iconic sculptures, opulent buildings, and luxurious interiors around the world. The elegance of Persian Carrara Marble makes it a timeless selection for everything from grand entryways to stylish modern kitchens, embodying a blend of artistry and natural splendor that is unmatched."
+        },
+        {
+          "id": "deniz-white-marble",
+          "name": "Deniz White Marble",
+          "category": "Marble",
+          "subcategory": "White Marble",
+          "image": "/products/deniz-white-marble.webp",
+          "images": [
+            "/products/deniz-white-marble.webp",
+            "/products/deniz-white-marble2.webp",
+            "/products/deniz-white-marble3.webp",
+            "/products/deniz-white-marble2.webp"
+          ],
+          "shortDesc": "Flowing grey veining on a white base.",
+          "description": "MGT stone company exclusively presents its white and black Marble with the name Deniz white. Deniz white is a pure white colour with beautiful black veins and dots.The name Deniz is a gender-neutral name of Turkish origin that means SEA. The first time we saw Deniz White Marble as a polished slab, we recalled our memories! The gentle, beautiful veins on the pure and bright white background are a reminder of the beautiful roaring waves of the sea."
+        },
+        {
+          "id": "absolute-black-marble",
+          "name": "Absolute Black Marble",
+          "category": "Marble",
+          "subcategory": "Black Marble",
+          "image": "/products/absolute-black-marble.webp",
+          "images": [
+            "/products/absolute-black-marble1.webp",
+            "/products/absolute-black-marble2.webp",
+            "/products/absolute-black-marble3.webp",
+            "/products/absolute-black-marble4.webp"
+          ],
+          "shortDesc": "Minimal black stone for modern luxury.",
+          "description": "Absolute Black Marble features an exceptionally dark and clear background, distinguished by its narrow, consistent white veining. Its fine and dense texture gives the stone a polished, glossy appearance that enhances its luxurious look."
+        },
+        {
+          "id": "amazon-marble",
+          "name": "Amazon Marble",
+          "category": "Marble",
+          "subcategory": "Grey Marble",
+          "image": "/products/amazon-marble.webp",
+          "images": [
+            "/products/amazon-marble1.webp",
+            "/products/amazon-marble2.webp",
+            "/products/amazon-marble3.webp",
+            "/products/amazon-marble4.webp"
+          ],
+          "shortDesc": "Dynamic grey movement with bold texture.",
+          "description": "Amazon Marble is one of MGT’s exclusive products available in shapes of blocks, slabs, and tiles."
+        },
+        {
+          "id": "arabescato-marble",
+          "name": "Arabescato Marble",
+          "category": "Marble",
+          "subcategory": "White Marble",
+          "image": "/products/persian-arabescato-marble.webp",
+          "images": [
+            "/products/persian-arabescato-marble1.webp",
+            "/products/persian-arabescato-marble2.webp",
+            "/products/persian-arabescato-marble3.webp",
+            "/products/persian-arabescato-marble4.webp"
+          ],
+          "shortDesc": "Artistic veining for statement interiors.",
+          "description": "Discover the global elegance of Arabescato Marble with MGT Stone Co. Offering premium blocks, slabs, and tiles of this stunning Persian natural stone, we invite you to explore our extensive range for your bulk orders. Visit our website today and see how Arabescato Marble can transform your space!"
+        },
+        {
+          "id": "armani-bronze-marble",
+          "name": "Armani Bronze Marble",
+          "category": "Marble",
+          "subcategory": "Brown Marble",
+          "image": "/products/armany-bronze-marble.webp",
+          "images": [
+            "/products/armany-bronze-marble1.webp",
+            "/products/armany-bronze-marble2.webp",
+            "/products/armany-bronze-marble3.webp",
+            "/products/armany-bronze-marble4.webp"
+          ],
+          "shortDesc": "Warm bronze tone with refined patterns.",
+          "description": "Brown or chocolate is one of the basic colors in the stone industry. There is a wide range of brown marbles in Iran as well as the rest of the world, some of which, like the Armani Bronze Marble, are world-famous and are considered among the luxury and precious stones in stone industry."
+        },
+        {
+          "id": "bela-marble",
+          "name": "Bela Marble",
+          "category": "Marble",
+          "subcategory": "Cream Marble Collection",
+          "image": "/products/bela-marble.webp",
+          "images": [
+            "/products/bela-marble1.webp",
+            "/products/bela-marble2.webp",
+            "/products/bela-marble3.webp",
+            "/products/bela-marble1.webp"
+          ],
+          "shortDesc": "Creamy neutral marble for soft luxury.",
+          "description": "This Iranian cream beige marble with a lovely wave background gives a rich and inviting feel. MGT Natural stone company selects the best and highest quality of cream beige marble blocks from the quarry and make it ready-to-ship in different size of slabs, blocks and tiles from its warehouse to all countries."
+        },
+
+        {
+          "id": "bianco-coral-marble",
+          "name": "Bianco Coral Marble",
+          "category": "Marble",
+          "subcategory": "White Marble",
+          "image": "/products/maran-white-travertine.webp",
+          "images": [
+            "/products/maran-white-travertine1.webp",
+            "/products/maran-white-travertine2.webp",
+            "/products/maran-white-travertine3.webp",
+            "/products/maran-white-travertine1.webp"
+          ],
+          "shortDesc": "Light tone with a soft, sandy feel.",
+          "description": "Bianco Coral marble is a white marble originated from Iran is now one the best white stones in Iran. MGT first starts its business with Bianco marble quarry. Bianco Coral marble has unique features that makes this marble useful for both indoor and outdoor, even for cold-weather countries such as Russia and Ukraine. It is because having porosity on its surface."
+        },
+        {
+          "id": "black-and-grey-marble",
+          "name": "Black and Grey Marble",
+          "category": "Marble",
+          "subcategory": "Black Marble",
+          "image": "/products/black-wave-marble.webp",
+          "images": [
+            "/products/black-wave-marble1.webp",
+            "/products/black-wave-marble2.webp",
+            "/products/black-wave-marble3.webp",
+            "/products/black-wave-marble4.webp"
+          ],
+          "shortDesc": "High-contrast layers for bold design.",
+          "description": "Black and Grey Marble, with its bold patterns of black, silver, and grey, transforms any space into a work of art. Whether in slabs or tiles, this captivating stone offers striking contrasts and endless design possibilities, making it a favorite for modern and luxurious projects. Discover what sets it apart."
+        },
+        {
+          "id": "black-mamba-marble",
+          "name": "Black Mamba Marble",
+          "category": "Marble",
+          "subcategory": "Black Marble",
+          "image": "/products/black-mamba-marble.webp",
+          "images": [
+            "/products/black-mamba-marble1.webp",
+            "/products/black-mamba-marble2.webp",
+            "/products/black-mamba-marble3.webp",
+            "/products/black-mamba-marble4.webp"
+          ],
+          "shortDesc": "Deep black with subtle natural webbing.",
+          "description": "Make a bold statement with Black Mamba Marble, where dramatic black tones meet delicate, golden veins for a look that captivates. Its smooth texture and striking design are perfect for creating unforgettable walls, backsplashes, and floors in both residential and commercial spaces. Ready to elevate your project? Bring timeless beauty and unmatched style to your space with Mamba Black Marble!"
+        },
+        {
+          "id": "blue-jeans-marble",
+          "name": "Blue Jeans Marble",
+          "category": "Marble",
+          "subcategory": "Blue Marble",
+          "image": "/products/blue-jeans-marble.webp",
+          "images": [
+            "/products/blue-jeans-marble1.webp",
+            "/products/blue-jeans-marble2.webp",
+            "/products/blue-jeans-marble3.webp",
+            "/products/blue-jeans-marble1.webp"
+          ],
+          "shortDesc": "Bold blue-grey drama with character.",
+          "description": "Blue Marble is regarded as a natural stone which unconsciously reminds you of the blue sky or endless ocean. In other words, the blue color associates with natural elements and nature mostly. Because of its association with loyalty and scarcity, blue is regarded as precious and unique feature of every stone classification."
+        },
+        {
+          "id": "blue-lagoon-marble",
+          "name": "Blue Lagoon Marble",
+          "category": "Marble",
+          "subcategory": "Blue Marble",
+          "image": "/products/blue-lagoon-marble.webp",
+          "images": [
+            "/products/blue-lagoon-marble1.webp",
+            "/products/blue-lagoon-marble2.webp",
+            "/products/blue-lagoon-marble3.webp",
+            "/products/blue-lagoon-marble4.webp"
+          ],
+          "shortDesc": "Cool linear textures in blue-grey tones.",
+          "description": "The Blue Lagoon Marble is a Blue Fusion Marble comes in many patterns and waves of blue and white color. The bold wavy pattern of Blue Lagoon Marble has caused so many customers to call it White Storm marble. This Blue Fusion Marble features a white background in modern grey tones accent with thick darkest blue veining."
+        },
+        {
+          "id": "blue-wood-crystal",
+          "name": "Blue Wood Crystal",
+          "category": "Marble",
+          "subcategory": "Blue Marble",
+          "image": "/products/blue-wood-marble.webp",
+          "images": [
+            "/products/blue-wood-marble1.webp",
+            "/products/blue-wood-marble2.webp",
+            "/products/blue-wood-marble3.webp",
+            "/products/blue-wood-marble1.webp"
+          ],
+          "shortDesc": "Wood-like structure with blue undertones.",
+          "description": "Elegant with a modern flare, Blue Wood Marble with its crystal components feature a white background accented with fine blue stripes. Its fine crystalline accents bring that WOW factor to any project. Most Designers that are interested in our Blue Wood Marble are also very interested in our Blue Fusion Marble."
+        },
+        {
+          "id": "botticino-marble",
+          "name": "Botticino Marble",
+          "category": "Marble",
+          "subcategory": "Cream Marble Collection",
+          "image": "/products/royal-botticino-marble.webp",
+          "images": [
+            "/products/royal-botticino-marble1.webp",
+            "/products/royal-botticino-marble2.webp",
+            "/products/royal-botticino-marble3.webp",
+            "/products/royal-botticino-marble4.webp"
+          ],
+          "shortDesc": "Classic cream marble for warm spaces.",
+          "description": "The cream color of Botticino Marble is very different with other Cream Marbles. The beauty and Transparency of this stone product has beautified many luxuries hotels and buildings in the world. The most important clients for Iran’s Botticino Marble are special factories and Companies from china who are in demand of this stone all the time."
+        },
+        {
+          "id": "cappuccino-marble",
+          "name": "Cappuccino Marble",
+          "category": "Marble",
+          "subcategory": "Brown Marble",
+          "image": "/products/cappoccino-marble.webp",
+          "images": [
+            "/products/cappoccino-marble1.jpg",
+            "/products/cappoccino-marble2.jpg",
+            "/products/cappoccino-marble3.jpg",
+            "/products/cappoccino-marble4.jpg"
+          ],
+          "shortDesc": "Coffee-toned marble with natural depth.",
+          "description": "This beige colored marbled which is called “Cappuccino Marble” has a perfectly fine texture along with medium darkness in color that is the result of the composition of light chocolate brown and the background with the same color."
+        },
+        {
+          "id": "cream-marble",
+          "name": "Cream Marble",
+          "category": "Marble",
+          "subcategory": "Cream Marble Collection",
+          "image": "/products/persian-latte-marble.webp",
+          "images": [
+            "/products/persian-latte-marble1.webp",
+            "/products/persian-latte-marble2.webp",
+            "/products/persian-latte-marble3.webp",
+            "/products/persian-latte-marble1.webp"
+          ],
+          "shortDesc": "Neutral cream base for versatile design.",
+          "description": "Cream Marble is considered one of high demanded marbles typically. Cream Marble is one of the most demanded marbles among all natural stone groups because of the stability in background color plus unique design, including the warm color of this product."
+        },
+        {
+          "id": "desert-marble",
+          "name": "Desert Marble",
+          "category": "Marble",
+          "subcategory": "Beige Marble",
+          "image": "/products/desert-marble.webp",
+          "images": [
+            "/products/desert-marble1.webp",
+            "/products/desert-marble2.webp",
+            "/products/desert-marble3.webp",
+            "/products/desert-marble4.webp"
+          ],
+          "shortDesc": "Sandy beige warmth with subtle movement.",
+          "description": "Desert Marble is a solid and compressive stone that increase the level of polishing in this stone. Like many other marble stones, the cutting method would be cross cut in this stone. The beautiful slabs with uniform color is very eye catching in Desert Marble stone. Design and color of Desert Marble is suitable for both modern and classic projects."
+        },
+        {
+          "id": "ella-cream-marble",
+          "name": "Ella Cream Marble",
+          "category": "Marble",
+          "subcategory": "Cream Marble Collection",
+          "image": "/products/ella-cream-marble.webp",
+          "images": [
+            "/products/ella-cream-marble1.webp",
+            "/products/ella-cream-marble2.webp",
+            "/products/ella-cream-marble3.webp",
+            "/products/ella-cream-marble4.webp"
+          ],
+          "shortDesc": "Smooth cream finish with calm texture.",
+          "description": "Ella Cream Marble Slabs may have different thicknesses depending on requirements. The most usual ones are 2 and 3 centimetres, but particular slab thicknesses can be produced. Our production plants can manufacture large-size slabs. The advantage of this type of piece is that we obtain greater emphasis on the natural stone."
+        },
+        {
+          "id": "emperador-gold-marble",
+          "name": "Emperador Gold Marble",
+          "category": "Marble",
+          "subcategory": "Black Marble",
+          "image": "/products/emperador-gold-marble.webp",
+          "images": [
+            "/products/emperador-gold-marble1.webp",
+            "/products/emperador-gold-marble2.webp",
+            "/products/emperador-gold-marble3.webp",
+            "/products/emperador-gold-marble4.webp"
+          ],
+          "shortDesc": "Dark base with golden dramatic accents.",
+          "description": "Experience the luxury of Persian Dark Emperador Marble, also renowned as Emperador Gold Marble. This esteemed stone, celebrated for its significant value, perfectly combines the richness of gold with the strength of black, transforming any space into a regal empire of your own design. Ideal for those who seek to infuse their environments with opulence and power, Emperador Gold Marble ensures that every design element resonates with sophistication and grandeur. Elevate your space with this exquisite marble and create the luxurious ambiance you desire."
+        },
+
+        {
+          "id": "eramosa-wood-marble",
+          "name": "Eramosa Wood Marble",
+          "category": "Marble",
+          "subcategory": "Brown Marble",
+          "image": "/products/eramosa-wood-marble.webp",
+          "images": [
+            "/products/eramosa-wood-marble1.webp",
+            "/products/eramosa-wood-marble2.webp",
+            "/products/eramosa-wood-marble3.webp",
+            "/products/eramosa-wood-marble2.webp"
+          ],
+          "shortDesc": "Wood-grain look with stone durability.",
+          "description": "Eramosa Marble is one of the fantastic MGT’s products with lovely wooden brown pattern. Sleek and sophisticated Eramosa Marble, also known as, Idyllwild Marble and Tobacco Brown feature a dark brown background with multiple darker brown bands. Its modern aesthetic and contemporary feel compliments today’s home."
+        },
+        {
+          "id": "escato-marble",
+          "name": "Escato Marble",
+          "category": "Marble",
+          "subcategory": "White Marble",
+          "image": "/products/escato-marble.webp",
+          "images": [
+            "/products/escato-marble1.webp",
+            "/products/escato-marble2.webp",
+            "/products/escato-marble3.webp",
+            "/products/escato-marble4.webp"
+          ],
+          "shortDesc": "Clean white tone with gentle veining.",
+          "description": "Escato Marble has a white background with black veins on its surface. The excellent combination of black and white represents the energy of power, protection, and masculinity while the white color is the symbol of softness, gentleness, and femininity. When paired together, they create overall balance and harmony within the space."
+        },
+        {
+          "id": "forest-green-marble",
+          "name": "Forest Green Marble",
+          "category": "Marble",
+          "subcategory": "Green Marble",
+          "image": "/products/forest-green-marble.webp",
+          "images": [
+            "/products/forest-green-marble1.webp",
+            "/products/forest-green-marble2.webp",
+            "/products/forest-green-marble3.webp",
+            "/products/forest-green-marble2.webp"
+          ],
+          "shortDesc": "Deep green movement for premium accents.",
+          "description": "Forest Green marble (Verde Marble) also known as Bidasar Green marble stone is a widely used marble. The green colored veins offer a very natural forest appearance to this stone. This lovely Green marble stone is available in forms of tiles, slabs, and blocks at MGT stockyard."
+        },
+        {
+          "id": "fossil-marble",
+          "name": "Fossil Marble",
+          "category": "Marble",
+          "subcategory": "Beige Marble",
+          "image": "/products/fossil-marble.webp",
+          "images": [
+            "/products/fossil-marble1.webp",
+            "/products/fossil-marble2.webp",
+            "/products/fossil-marble3.webp",
+            "/products/fossil-marble4.webp"
+          ],
+          "shortDesc": "Textured beige with natural fossil-like detail.",
+          "description": "Our offered Fossil Marble is originated from Iran. Morocco as one of the origin for marbles has many marbles with a similar color. Black fossil marble and brown fossil marble are from Morocco. China flower gray marble and seashell beige marble are some other similar marbles. Italy’s similar marble is fossil marron marble."
+        },
+        {
+          "id": "frozen-blue-vein-marble",
+          "name": "Frozen Blue Vein Marble",
+          "category": "Marble",
+          "subcategory": "White Marble",
+          "image": "/products/frozen-blue-vein-marble.webp",
+          "images": [
+            "/products/frozen-blue-vein-marble1.webp",
+            "/products/frozen-blue-vein-marble2.webp",
+            "/products/frozen-blue-vein-marble3.webp",
+            "/products/frozen-blue-vein-marble4.webp"
+          ],
+          "shortDesc": "Icy white surface with blue-grey veins.",
+          "description": "Frozen Blue Vein Marble has different types depends on the background color and the amount of veins. The first type has a white background with thick fusion blue veins. Now, this type of crystal marble is very popular and trendy for architectural projects in Iran. Another sort of marble has a gray background with very dark veins."
+        },
+        {
+          "id": "golden-black-marble",
+          "name": "Golden Black Marble",
+          "category": "Marble",
+          "subcategory": "Black Marble",
+          "image": "/products/golden-black-marble.webp",
+          "images": [
+            "/products/golden-black-marble1.webp",
+            "/products/golden-black-marble2.webp",
+            "/products/golden-black-marble3.webp",
+            "/products/golden-black-marble4.webp"
+          ],
+          "shortDesc": "Black marble with gold-toned veining.",
+          "description": "Discover the exquisite allure of Black Gold Marble, also known as Golden Black Marble, a standout in the stone industry! This luxurious stone boasts a deep, dark black background, dramatically enhanced by striking white veins and sparkling flakes, interspersed with dazzling golden accents in mesmerizing, random patterns. Each slab of Golden Black Marble is a masterpiece, transforming any space into a stunning display of natural artistry. Elevate your environment with this breathtaking marble, where elegance meets timeless beauty."
+        },
+        {
+          "id": "golden-galaxy-marble",
+          "name": "Golden Galaxy Marble",
+          "category": "Marble",
+          "subcategory": "Black Marble",
+          "image": "/products/golden-galaxy-marble.webp",
+          "images": [
+            "/products/golden-galaxy-marble1.webp",
+            "/products/golden-galaxy-marble2.webp",
+            "/products/golden-galaxy-marble3.webp",
+            "/products/golden-galaxy-marble4.webp"
+          ],
+          "shortDesc": "Dark base with bold golden streaks.",
+          "description": "Golden Galaxy Marble is a luxurious black marble with striking golden and white veins, sourced from Iran’s Markazi Province. Supplied by MGT Stone Co., it is available in blocks, slabs, and tiles, making it perfect for modern designs, including flooring, wall cladding, countertops, and facades. Its flawless surface enhances sophistication, and book-matched options create breathtaking artistic visuals."
+        },
+        {
+          "id": "golden-rose-marble",
+          "name": "Golden Rose Marble",
+          "category": "Marble",
+          "subcategory": "Red Marble",
+          "image": "/products/golden-rose-marble.webp",
+          "images": [
+            "/products/golden-rose-marble1.webp",
+            "/products/golden-rose-marble2.webp",
+            "/products/golden-rose-marble3.webp",
+            "/products/golden-rose-marble2.webp"
+          ],
+          "shortDesc": "Rich rose tones with warm highlights.",
+          "description": "Golden Rose Marble or Ross Impero Marble is a Persian rose marble with soft rose background and lovely thin gold line. Moreover, Golden rose marble does not have any thick white line compared with Rojo Coral marble and this specific point leads to make your design fantastic and warm. This Persian rose marble has the most demands in Iran."
+        },
+        {
+          "id": "graphite-marble",
+          "name": "Graphite Marble",
+          "category": "Marble",
+          "subcategory": "Grey Marble",
+          "image": "/products/Graphite-Marble.webp",
+          "images": [
+            "/products/Graphite-Marble1.webp",
+            "/products/Graphite-Marble2.webp",
+            "/products/Graphite-Marble3.webp",
+            "/products/Graphite-Marble4.webp"
+          ],
+          "shortDesc": "Dark grey stone with fine veining.",
+          "description": "Graphite Marble is a distinguished natural stone celebrated for its deep, dark grey to black base and striking white or grey veining, offering a dramatic and sophisticated aesthetic. Predominantly found in Iran, this marble is valued for its durability, versatility, and the luxurious touch it brings to interiors and exteriors alike. Its unique texture and coloration make it a popular choice for high-end architectural projects, luxurious flooring, elegant countertops, and statement pieces, blending seamlessly with both contemporary and traditional designs."
+        },
+        {
+          "id": "grey-emperador-marble",
+          "name": "Grey Emperador Marble",
+          "category": "Marble",
+          "subcategory": "Grey Marble",
+          "image": "/products/dark-persian-silk-marble.webp",
+          "images": [
+            "/products/dark-persian-silk-marble1.webp",
+            "/products/dark-persian-silk-marble2.webp",
+            "/products/dark-persian-silk-marble3.webp",
+            "/products/dark-persian-silk-marble4.webp"
+          ],
+          "shortDesc": "Classic grey marble with soft movement.",
+          "description": "Grey Emperador Marble is a Persian grey marble from Fars Province in Iran, also known as Silk Emperador thanks to its fine light veins and spider-web patterns. With strong monthly quarry capacity, it is ideal for large projects and is available in blocks, slabs, tiles, and countertops—perfect for luxury floors, walls, and interiors."
+        },
+        {
+          "id": "grey-palladium-marble",
+          "name": "Grey Palladium Marble",
+          "category": "Marble",
+          "subcategory": "Grey Marble",
+          "image": "/products/grey-palladium-marble.webp",
+          "images": [
+            "/products/grey-palladium-marble1.webp",
+            "/products/grey-palladium-marble2.webp",
+            "/products/grey-palladium-marble3.webp",
+            "/products/grey-palladium-marble4.webp"
+          ],
+          "shortDesc": "Refined grey texture for premium interiors.",
+          "description": "The Neutral future of Grey Marble Causes compilation of Grey Marble with other colors like white, black, cream to be very attractive. On the other hand Iran’s position in having such strategic product is notable. Many countries including Turkey have just a few types of Greymarble available but like other type of stones, Iran have many types with vast variety in Grey Marble available normally."
+        },
+        {
+          "id": "harsin-marble",
+          "name": "Harsin Marble",
+          "category": "Marble",
+          "subcategory": "Grey Marble",
+          "image": "/products/harsin-marble.webp",
+          "images": [
+            "/products/harsin-marble1.webp",
+            "/products/harsin-marble2.webp",
+            "/products/harsin-marble3.webp",
+            "/products/harsin-marble4.webp"
+          ],
+          "shortDesc": "Soft grey look with calm, natural texture.",
+          "description": "Harsin marble tiles feature the unique mixture of white, gray and vanilla beige colors. The visually appealing combination of shades is sure to convey the sense of calmness and the spirit of freedom to the interior. This makes the Harsin Beige Marble polished tiles the perfect decoration material suitable for different surfaces from walls and floors to kitchen countertops and windowsills."
+        },
+
+        {
+          "id": "ice-white-marble",
+          "name": "Ice White Marble",
+          "category": "Marble",
+          "subcategory": "White Marble",
+          "image": "/products/ice-white-marble.webp",
+          "images": [
+            "/products/amazon-marble.webp",
+            "/products/amazon-marble-2.webp",
+            "/products/amazon-marble-3.webp",
+            "/products/amazon-marble-4.webp"
+          ],
+          "shortDesc": "Clean white marble with gentle warmth.",
+          "description": "Ice White Marble offers a bright surface and soft detailing, ideal for bathrooms, kitchens and light-filled spaces."
+        },
+        {
+          "id": "jurassic-marble",
+          "name": "Jurassic Marble",
+          "category": "Marble",
+          "subcategory": "Grey Marble",
+          "image": "/products/jurassic-marble.webp",
+          "images": [
+            "/products/jurassic-marble1.webp",
+            "/products/jurassic-marble2.webp",
+            "/products/jurassic-marble3.webp",
+            "/products/jurassic-marble4.webp"
+          ],
+          "shortDesc": "Bold layered movement in grey tones.",
+          "description": "The water color-like lines on its surface illustrate unique and outstanding patterns among other products. Different methods of cutting in various directions can lead to creating an artistic, painting-like piece of art which can be a great feature to produce fantastic book-matched slabs and tiles."
+        },
+        {
+          "id": "lilac-marble",
+          "name": "Lilac Marble",
+          "category": "Marble",
+          "subcategory": "White Marble",
+          "image": "/products/lilac-marble.webp",
+          "images": [
+            "/products/lilac-marble1.webp",
+            "/products/lilac-marble2.webp",
+            "/products/lilac-marble3.webp",
+            "/products/lilac-marble4.webp"
+          ],
+          "shortDesc": "White base with lilac-grey fine lines.",
+          "description": "Lilac marble tile is suitable for internal use: floor, wall, vanity tops and stair covering in both private housing and in public buildings with moderate and intensive collective use. The stone material and the stone finish should be selected to suit the area it is being applied to."
+        },
+        {
+          "id": "majestic-rose-marble",
+          "name": "Majestic Rose Marble",
+          "category": "Marble",
+          "subcategory": "Red Marble",
+          "image": "/products/majestic-rose-marble.webp",
+          "images": [
+            "/products/majestic-rose-marble1.webp",
+            "/products/majestic-rose-marble2.webp",
+            "/products/majestic-rose-marble3.webp",
+            "/products/majestic-rose-marble4.webp"
+          ],
+          "shortDesc": "Deep rose marble with strong visual character.",
+          "description": "The quality and structure of this red Marble allows MGT Company production line to produce a product with leather surface and also with high strength and hardness. This should be noted that this leather form of this product is very popular. Moreover, the production of Rose Marble contains certain complexities that have made the production of this simple product to a specialized process."
+        },
+        {
+          "id": "marjan-cream-marble",
+          "name": "Marjan Cream Marble",
+          "category": "Marble",
+          "subcategory": "Cream Marble Collection",
+          "image": "/products/marjan-cream-marble.webp",
+          "images": [
+            "/products/marjan-cream-marble1.webp",
+            "/products/marjan-cream-marble2.webp",
+            "/products/marjan-cream-marble3.webp",
+            "/products/marjan-cream-marble1.webp"
+          ],
+          "shortDesc": "Warm cream marble for calm interiors.",
+          "description": "Quarried in Iran, Marjan Cream Marble is one of the most popular and classic marbles in building industry, featuring unique cream color with variable veining. There are several grades for Marjan Cream marble: Commercial and Selective."
+        },
+        {
+          "id": "marshal-marble",
+          "name": "Marshal Marble",
+          "category": "Marble",
+          "subcategory": "Black Marble",
+          "image": "/products/marshal-marble.webp",
+          "images": [
+            "/products/marshal-marble1.webp",
+            "/products/marshal-marble2.webp",
+            "/products/marshal-marble3.webp",
+            "/products/marshal-marble4.webp"
+          ],
+          "shortDesc": "Black marble with premium golden detailing.",
+          "description": "Experience the timeless elegance and durability of Marshal Marble, a premium Iranian black and gold natural stone. Sourced from Isfahan Province and crafted by MGT Stone Co., it’s the perfect choice for interior projects, offering unmatched beauty with its striking golden veins and polished finish."
+        },
+        {
+          "id": "moon-cream-marble",
+          "name": "Moon Cream Marble",
+          "category": "Marble",
+          "subcategory": "Cream Marble Collection",
+          "image": "/products/moon-cream-marble.webp",
+          "images": [
+            "/products/moon-cream-marble1.webp",
+            "/products/moon-cream-marble2.webp",
+            "/products/moon-cream-marble3.webp",
+            "/products/moon-cream-marble4.webp"
+          ],
+          "shortDesc": "Light cream texture with gentle variation.",
+          "description": "Moon Cream Marble is an ivory cream beige marble with light shades of colors quarried in Iran. This stone is especially good for Exterior – Interior wall and floor applications, countertops, fountains, and any other design project. It is also called Moonstone Cream Marble. Moon Cream Marble can be quickly processed into high-quality polished slabs or tiles. This marble is an exquisite natural stone that can turn your home into heaven!"
+        },
+        {
+          "id": "oceano-marble",
+          "name": "Oceano Marble",
+          "category": "Marble",
+          "subcategory": "Blue Marble",
+          "image": "/products/oceano-marble.webp",
+          "images": [
+            "/products/oceano-marble1.webp",
+            "/products/oceano-marble2.webp",
+            "/products/oceano-marble1.webp",
+            "/products/oceano-marble2.webp"
+          ],
+          "shortDesc": "Cool-toned marble with subtle oceanic flow.",
+          "description": "Oceano marble which illustrates the lovely combination of color in nature and would be popular for using in luxury place of buildings. It can be seen brown, Blue and cream colors. MGT Stone Co would be able to supply this Crema Blue marble with high quality of slabs and having selected blocks from best quarries of Iran."
+        },
+        {
+          "id": "paradise-marble",
+          "name": "Paradise Marble",
+          "category": "Marble",
+          "subcategory": "Beige Marble",
+          "image": "/products/paradise-marble.webp",
+          "images": [
+            "/products/paradise-marble1.webp",
+            "/products/paradise-marble2.webp",
+            "/products/paradise-marble3.webp",
+            "/products/paradise-marble4.webp"
+          ],
+          "shortDesc": "Warm beige marble for timeless spaces.",
+          "description": "Paradise Marble is a classy and stylish cream marble, a luxurious choice for walls and floors in residential and commercial properties. Whether for the perfect walking surface for your floors or the answer to a blank wall, let Paradise Marble envelop you."
+        },
+        {
+          "id": "persian-green-marble",
+          "name": "Persian Green Marble",
+          "category": "Marble",
+          "subcategory": "Green Marble",
+          "image": "/products/persian-green-marble.webp",
+          "images": [
+            "/products/persian-green-marble1.webp",
+            "/products/persian-green-marble2.webp",
+            "/products/persian-green-marble3.webp",
+            "/products/persian-green-marble4.webp"
+          ],
+          "shortDesc": "Green marble with expressive natural patterning.",
+          "description": "This lovely green marble with white cloudy shapes on it is used in monuments, buildings, sculptures, paving and other projects and would be available in blocks, slabs, and tiles at MGT’s stockyard with the highest quality. The charm of Iran where this precious marble originates makes it one of the world’s most unique and extraordinary materials."
+        },
+        {
+          "id": "persian-nero-marquina-marble",
+          "name": "Persian Nero Marquina Marble",
+          "category": "Marble",
+          "subcategory": "Black Marble",
+          "image": "/products/persian-nero-marble.webp",
+          "images": [
+            "/products/persian-nero-marble1.webp",
+            "/products/persian-nero-marble2.webp",
+            "/products/persian-nero-marble3.webp",
+            "/products/persian-nero-marble4.webp"
+          ],
+          "shortDesc": "Classic black with crisp white veining.",
+          "description": "Persian Nero Marquina marble stands out as one of the finest Persian black marbles, notable for its striking white veins. Known for its robustness and profound depth, Persian Black Nero Marble exudes a regal and aristocratic aura, embodying a sense of royalty. This classic natural stone features a finely balanced pattern, enhancing the dramatic contrast between black and white, which allows its elegant beauty to truly stand out."
+        },
+        {
+          "id": "persian-red-marble",
+          "name": "Persian Red Marble",
+          "category": "Marble",
+          "subcategory": "Red Marble",
+          "image": "/products/persian-red-marble.webp",
+          "images": [
+            "/products/persian-red-marble1.webp",
+            "/products/persian-red-marble2.webp",
+            "/products/persian-red-marble3.webp",
+            "/products/persian-red-marble1.webp"
+          ],
+          "shortDesc": "Bold red marble for striking interiors.",
+          "description": "Persian Red Marble is a classic marble in the world of decoration. Red Marble from Iran is a dramatic brownish red marble with white veins. It is available in tiles, slabs, and blocks and recommended for all interior projects. The Persian Red Marble is today on demand mostly for use on interior and exterior flooring, diverse cladding, stonework, and some decoration."
+        },
+
+        {
+          "id": "persian-tiger-marble",
+          "name": "Persian Tiger Marble",
+          "category": "Marble",
+          "subcategory": "Orange Marble",
+          "image": "/products/persian-tiger-marble.webp",
+          "images": [
+            "/products/persian-tiger-marble1.webp",
+            "/products/persian-tiger-marble2.webp",
+            "/products/persian-tiger-marble3.webp",
+            "/products/persian-tiger-marble4.webp"
+          ],
+          "shortDesc": "Orange-brown striping with bold character.",
+          "description": "Persian Tiger Marble is an Orange Marble with dark gray patterns. Persian Tiger Marble is a translucent marble. Persian tiger marble Tiles, Slabs, and Blocks are available in MGT warehouse. One of the special features of this marble is that these marbles are transparent."
+        },
+        {
+          "id": "persian-volakas-marble",
+          "name": "Persian Volakas Marble",
+          "category": "Marble",
+          "subcategory": "White Marble",
+          "image": "/products/persian-volakas-marble.webp",
+          "images": [
+            "/products/persian-volakas-marble1.webp",
+            "/products/persian-volakas-marble2.webp",
+            "/products/persian-volakas-marble3.webp",
+            "/products/persian-volakas-marble1.webp"
+          ],
+          "shortDesc": "Elegant grey veining over a white base.",
+          "description": "Volakas Marble’s mine is known as one of the biggest open-pit mines that is quarried under the ground through tunnel excavation and has the ability to be quarried several times a year. Therefore, it is obviously a luxurious and highly demanded product with huge annual production."
+        },
+        {
+          "id": "portoro-marble",
+          "name": "Portoro Marble",
+          "category": "Marble",
+          "subcategory": "Black Marble",
+          "image": "/products/persian-portoro-marble.webp",
+          "images": [
+            "/products/persian-portoro-marble1.webp",
+            "/products/persian-portoro-marble2.webp",
+            "/products/persian-portoro-marble3.webp",
+            "/products/persian-portoro-marble1.webp"
+          ],
+          "shortDesc": "Luxury black marble with golden webbing.",
+          "description": "Portoro Marble is a premium black marble with striking golden veins, perfect for creating bold and luxurious designs. Ideal for various applications, it combines unmatched beauty with exceptional quality. Choose Iranian Portoro Marble for a high-end look at a competitive price."
+        },
+        {
+          "id": "red-conglomerate",
+          "name": "Red Conglomerate",
+          "category": "Marble",
+          "subcategory": "Red Marble",
+          "image": "/products/red-conglomerate.webp",
+          "images": [
+            "/products/red-conglomerate1.webp",
+            "/products/red-conglomerate2.webp",
+            "/products/red-conglomerate3.webp",
+            "/products/red-conglomerate4.webp"
+          ],
+          "shortDesc": "Textured red stone with bold patterning.",
+          "description": "Conglomerate is a clastic sedimentary rock that contains large (greater than two millimeters in diameter) rounded clasts. Iran red conglomerate is a famous stone which usually is used in construction industry."
+        },
+        {
+          "id": "sea-marble",
+          "name": "Sea Marble",
+          "category": "Marble",
+          "subcategory": "Blue Marble",
+          "image": "/products/sea-marble.webp",
+          "images": [
+            "/products/sea-marble1.webp",
+            "/products/sea-marble2.webp",
+            "/products/sea-marble1.webp",
+            "/products/sea-marble2.webp"
+          ],
+          "shortDesc": "Cool blue-grey texture with natural movement.",
+          "description": "Ever since the early civilization, marble was used to make statues. Marble flooring has been one of the most common stone flooring materials on the market today. We offer you the best blue marble tile that money can buy. Blue Marble Tiles for Sale are ready in our showroom."
+        },
+        {
+          "id": "seta-marmo",
+          "name": "Seta Marmo",
+          "category": "Marble",
+          "subcategory": "Grey Marble",
+          "image": "/products/light-persian-silk-marble.webp",
+          "images": [
+            "/products/light-persian-silk-marble1.webp",
+            "/products/light-persian-silk-marble2.webp",
+            "/products/light-persian-silk-marble3.webp",
+            "/products/light-persian-silk-marble4.webp"
+          ],
+          "shortDesc": "Soft grey finish for minimalist interiors.",
+          "description": "Brown Dark Emperador Marble and Brown Light Emperador Marble are always a great combination in a modern design featuring stunning natural Emperador marble in a blend of shades from cream to brown. When it comes to Grey color Marble, this combination can be created with Dark Grey Emperador Marble and Persian Silk Marble as the Light Emperador Marble."
+        },
+        {
+          "id": "shayan-marble",
+          "name": "Shayan Marble",
+          "category": "Marble",
+          "subcategory": "Cream Marble Collection",
+          "image": "/products/shayan-botticino-marble.webp",
+          "images": [
+            "/products/shayan-botticino-marble1.webp",
+            "/products/shayan-botticino-marble2.webp",
+            "/products/shayan-botticino-marble3.webp",
+            "/products/shayan-botticino-marble4.webp"
+          ],
+          "shortDesc": "Warm creamy base with subtle elegance.",
+          "description": "Shayan is a Persian name meaning DESERVED, WORTHY and QUALIFIED. How could we find a better word to describe our botticino marble?! Shayan Marble has always been among the most demanded products because of its unique cream color background. The plain beautiful warm color of Shayan Marble is designed with a very subtle wavy pattern. Cream is a traditionally loved color, and it shouldn’t be mentioned that you will never go wrong with a classic!"
+        },
+        {
+          "id": "silver-emperador-marble",
+          "name": "Silver Emperador Marble",
+          "category": "Marble",
+          "subcategory": "Grey Marble",
+          "image": "/products/silver-emperador-marble.webp",
+          "images": [
+            "/products/silver-emperador-marble1webp",
+            "/products/silver-emperador-marble2.webp",
+            "/products/silver-emperador-marble3.webp",
+            "/products/silver-emperador-marble4.webp"
+          ],
+          "shortDesc": "Grey marble with layered silver movement.",
+          "description": "Since it is a natural stone, its vein patterns may be different in each piece, concentrated areas of color may occur, and there may be light and dark patches within the same slab. This Silver Emperador marble best expresses its beauty with a polished finish."
+        },
+        {
+          "id": "silver-wave-marble",
+          "name": "Silver Wave Marble",
+          "category": "Marble",
+          "subcategory": "Grey Marble",
+          "image": "/products/silver-wave-marble.webp",
+          "images": [
+            "/products/silver-wave-marble1.webp",
+            "/products/silver-wave-marble2.webp",
+            "/products/silver-wave-marble3.webp",
+            "/products/silver-wave-marble4.webp"
+          ],
+          "shortDesc": "Wave-like striations for dynamic surfaces.",
+          "description": "MGT stone company studied the market and customers’ needs accurately according to today’s trending items and selected and presented its Silver Wave marble material as the most beautiful and unique in the world. Among the wide range of MGT stone company products, Silver marble is a highly decorative and complementary item that goes with other types of unique stones."
+        },
+        {
+          "id": "sofita-marble",
+          "name": "Sofita Marble",
+          "category": "Marble",
+          "subcategory": "Cream Marble Collection",
+          "image": "/products/sofita-marble.webp",
+          "images": [
+            "/products/sofita-marble1.webp",
+            "/products/sofita-marble2.webp",
+            "/products/sofita-marble3.webp",
+            "/products/sofita-marble4.webp"
+          ],
+          "shortDesc": "Cream marble with fine golden character.",
+          "description": "Sofita Beige Marble is decorated with brown veins on the cream ground. Sofita beige marble has a homogenous structure, which is generally preferred for large floor applications. MGT is able to produce Sofita beige marble in different sizes and polishing according to your projects."
+        },
+        {
+          "id": "spider-pink-marble",
+          "name": "Spider Pink Marble",
+          "category": "Marble",
+          "subcategory": "Pink Marble",
+          "image": "/products/pink-spider-marble.webp",
+          "images": [
+            "/products/amazon-marble.webp",
+            "/products/amazon-marble-2.webp",
+            "/products/amazon-marble-3.webp",
+            "/products/amazon-marble-4.webp"
+          ],
+          "shortDesc": "Pink stone with web-like natural lines.",
+          "description": "Spider Pink Marble features soft pink tones and intricate veining, ideal for boutique interiors and statement surfaces."
+        },
+        {
+          "id": "statuario-white-marble",
+          "name": "Statuario White Marble",
+          "category": "Marble",
+          "subcategory": "White Marble",
+          "image": "/products/statuario-fancy-white-marble.webp",
+          "images": [
+            "/products/amazon-marble.webp",
+            "/products/amazon-marble-2.webp",
+            "/products/amazon-marble-3.webp",
+            "/products/amazon-marble-4.webp"
+          ],
+          "shortDesc": "Premium white marble with elegant veining.",
+          "description": "Statuario White Marble delivers a high-end white base with refined veining, perfect for luxury kitchens and bathrooms."
+        },
+
+        {
+          "id": "tundra-gray-marble",
+          "name": "Tundra Gray Marble",
+          "category": "Marble",
+          "subcategory": "Grey Marble",
+          "image": "/products/tundra-grey-marble.webp",
+          "images": [
+            "/products/tundra-grey-marble1.webp",
+            "/products/tundra-grey-marble2.webp",
+            "/products/tundra-grey-marble3.webp",
+            "/products/tundra-grey-marble4.webp"
+          ],
+          "shortDesc": "Neutral grey marble for versatile design.",
+          "description": "Gray Marble is very capable in matching with other stones in designing. The Neutral color sense of Gray Marble makes it proper for both modern and classic themes. In addition it can be assumed that Gray Marble is highly admitted all around the world so a good variety of high quality Gray Marbles is provided in MGT Stone Products."
+        },
+        {
+          "id": "vanilla-marfil-marble",
+          "name": "Vanilla Marfil Marble",
+          "category": "Marble",
+          "subcategory": "Cream Marble Collection",
+          "image": "/products/vanila-marfil-marble.webp",
+          "images": [
+            "/products/vanila-marfil-marble1.webp",
+            "/products/vanila-marfil-marble2.webp",
+            "/products/vanila-marfil-marble3.webp",
+            "/products/vanila-marfil-marble1.webp"
+          ],
+          "shortDesc": "Soft vanilla-cream marble with minimal movement.",
+          "description": "This light cream marble is a sensational choice for your design project. Vanilla Marfil Marble is proper for kitchen, living spaces, bathroom floors, and walls. It brings a lovely, calming, and natural look to the environment."
+        },
+        {
+          "id": "white-fusion-marble",
+          "name": "White Fusion Marble",
+          "category": "Marble",
+          "subcategory": "White Marble",
+          "image": "/products/white-fusion-marble.webp",
+          "images": [
+            "/products/white-fusion-marble1.webp",
+            "/products/white-fusion-marble2.webp",
+            "/products/white-fusion-marble3.webp",
+            "/products/white-fusion-marble4.webp"
+          ],
+          "shortDesc": "White marble with flowing grey fusion lines.",
+          "description": "White Fusion marble is ideal for kitchen countertops, bathroom counters, and many more indoor applications. MGT Stone Co has set up a new marble factory. The goal of this factory is exporting high-quality stone slabs. Besides this, MGT owns more than five white marble quarries. These two factors made us the strongest company among white marble floor tiles exporters from Iran."
+        },
+        {
+          "id": "white-gold-marble",
+          "name": "White Gold Marble",
+          "category": "Marble",
+          "subcategory": "White Marble",
+          "image": "/products/white-gold-marble.webp",
+          "images": [
+            "/products/amazon-marble.webp",
+            "/products/amazon-marble-2.webp",
+            "/products/amazon-marble-3.webp",
+            "/products/amazon-marble-4.webp"
+          ],
+          "shortDesc": "White base with subtle golden accents.",
+          "description": "White Gold Marble offers a bright background with refined warm highlights, ideal for premium interiors and statement areas."
+        },
+        {
+          "id": "winter-sweet-marble",
+          "name": "Winter Sweet Marble",
+          "category": "Marble",
+          "subcategory": "White Marble",
+          "image": "/products/winter-sweet-marble.webp",
+          "images": [
+            "/products/amazon-marble.webp",
+            "/products/amazon-marble-2.webp",
+            "/products/amazon-marble-3.webp",
+            "/products/amazon-marble-4.webp"
+          ],
+          "shortDesc": "Cool white marble with soft grey texture.",
+          "description": "Winter Sweet Marble presents a light, airy look with gentle movement, perfect for clean contemporary design."
+        },
+        {
+          "id": "wood-sandstone",
+          "name": "Wood Sandstone",
+          "category": "Marble",
+          "subcategory": "Yellow Marble",
+          "image": "/products/wood-sandstone.webp",
+          "images": [
+            "/products/wood-sandstone1.webp",
+            "/products/wood-sandstone4.webp",
+            "/products/wood-sandstone3.webp",
+            "/products/wood-sandstone4.webp"
+          ],
+          "shortDesc": "Warm yellow tone with wood-like lines.",
+          "description": "Teakwood Sandstone or Khatu Teak Sandstone is smooth light yellow veined sandstone. Teak Wood Sandstone is fine grained dense sandstone with awesome variation whilst maintaining a blended appearance. Teak Wood Sandstone is very durable and perfect for outdoors especially pool surrounds."
+        },
+
+
+  {
+    "id": "marjan-silver-travertine",
+    "name": "Marjan Silver Travertine",
+    "category": "Travertine",
+    "subcategory": "Silver Travertine",
+    "image": "/products/marjan-silver-travertine.webp",
+    "images": [
+      "/products/marjan-silver-travertine1.webp",
+      "/products/marjan-silver-travertine2.webp",
+      "/products/marjan-silver-travertine3.webp",
+      "/products/marjan-silver-travertine4.webp"
+    ],
+    "shortDesc": "Silver-grey layers with natural depth.",
+    "description": "Modern architecture continues to embrace grey and silver tones as a defining element of contemporary design. Among Iran’s natural stones, Silver Travertine stands out as the most exported variety, reflecting its strong global demand. In this feature, we focus on Marjan Silver Travertine—a premium light grey stone recognized worldwide as the leading choice in its category."
+  },
+  {
+    "id": "hesar-titanium-travertine",
+    "name": "Hesar Titanium Travertine",
+    "category": "Travertine",
+    "subcategory": "Silver Travertine",
+    "image": "/products/hesar-titanium-travertine.webp",
+    "images": [
+      "/products/hesar-titanium-travertine1.webp",
+      "/products/hesar-titanium-travertine2.webp",
+      "/products/hesar-titanium-travertine3.webp",
+      "/products/hesar-titanium-travertine4.webp"
+    ],
+    "shortDesc": "Deep titanium-brown with strong banding.",
+    "description": "Iran is renowned as the world’s most abundant source of travertine. Hesar Titanium Travertine which is found exclusively in this region, stands out as one of the most unique varieties of Persian silver travertine stones."
   },
 
-  "cards": [
-    {
-      "id": "c1",
-      "icon": "phone",
-      "title": "Phone",
-      "text": "+971 00 000 0000",
-      "cta": "Call now",
-      "href": "tel:+971000000000"
-    },
-    {
-      "id": "c2",
-      "icon": "email",
-      "title": "Email",
-      "text": "info@example.com",
-      "cta": "Send email",
-      "href": "mailto:info@example.com"
-    },
-    {
-      "id": "c3",
-      "icon": "location",
-      "title": "Office",
-      "text": "UAE – Ras Al Khaimah – Al Qasidaat, S.S.Q Street – Next to Danube",
-      "cta": "Open map"
-    },
-    {
-      "id": "c4",
-      "icon": "hours",
-      "title": "Working Hours",
-      "text": "Mon – Sat: 9:00 AM – 6:00 PM",
-      "cta": "Available today"
-    }
+  {
+    "id": "hesar-black-travertine",
+    "name": "Hesar Black Travertine",
+    "category": "Travertine",
+    "subcategory": "Silver Travertine",
+    "tags": ["Travertine", "Silver Travertine", "All Product"],
+    "badge": "hot",
+    "image": "/products/hesar-black-travertine.webp",
+    "images": [
+      "/products/hesar-black-travertine1.webp",
+      "/products/hesar-black-travertine2.webp",
+      "/products/hesar-black-travertine3.webp",
+      "/products/hesar-black-travertine4.webp"
+    ],
+    "shortDesc": "Deep dark bands with premium silver-black tone.",
+    "description": "Black Travertine is among the most sought-after Iranian Travertine stones, favored for its use in decorative and architectural projects. In response to customer demand, Marjan Stone Company inaugurated its exclusive Black Travertine quarry in Tekab city in 2020. This development has made mass production of this remarkable Travertine stone fully feasible."
+  },
+  {
+    "id": "dark-silver-travertine",
+    "name": "Dark Silver Travertine",
+    "category": "Travertine",
+    "subcategory": "Silver Travertine",
+    "tags": ["Travertine", "Silver Travertine", "All Product"],
+    "image": "/products/dark-silver-travertine.webp",
+    "images": [
+      "/products/dark-silver-travertine1.webp",
+      "/products/dark-silver-travertine2.webp",
+      "/products/dark-silver-travertine3.webp",
+      "/products/dark-silver-travertine4.webp"
+    ],
+    "shortDesc": "Dark silver layers with natural horizontal movement.",
+    "description": "Dark Silver travertine, a stylish shade within the travertine family, features a porous texture and is widely employed in construction as a building material for various structures, including homes, offices, hospitals, temples, shrines, swimming pools, and bath complexes. Predominantly utilized for indoor applications such as wall coverings, countertops, backsplashes, and flooring, silver travertine is also suitable for outdoor use due to its excellent durability in harsh weather conditions."
+  },
+  {
+    "id": "grey-travertine",
+    "name": "Grey Travertine",
+    "category": "Travertine",
+    "subcategory": "Silver Travertine",
+    "tags": ["Travertine", "Silver Travertine", "All Product"],
+    "image": "/products/grey-travertine.webp",
+    "images": [
+      "/products/grey-travertine1.webp",
+      "/products/grey-travertine2.webp",
+      "/products/grey-travertine3.webp",
+      "/products/grey-travertine4.webp"
+    ],
+    "shortDesc": "Clean grey tone with soft layered texture.",
+    "description": "Grey Travertine is renowned for its unique blend of silver, grey, and white tones that bring sophistication and elegance to any space. Sourced from the famous travertine quarries of Kashan in central Iran, this stone is particularly noted for its clean appearance, free of gold or brown veins, making it a popular choice for modern design schemes. It is available in various finishes including polished, honed, brushed, and tumbled, and is ideal for slabs, tiles and pavers."
+  },
+  {
+    "id": "silver-gold-travertine",
+    "name": "Silver Gold Travertine",
+    "category": "Travertine",
+    "subcategory": "Silver Travertine",
+    "tags": ["Travertine", "Silver Travertine", "All Product"],
+    "image": "/products/silver-gold-travertine.webp",
+    "images": [
+      "/products/silver-gold-travertine1.webp",
+      "/products/silver-gold-travertine2.webp",
+      "/products/silver-gold-travertine3.webp",
+      "/products/silver-gold-travertine4.webp"
+    ],
+    "shortDesc": "Silver base with warm gold-brown natural banding.",
+    "description": "Silver Gold Travertine is a distinctive natural stone known for its unique blend of silver and gold hues, creating a visually striking appearance. Quarried in Iran and also known as Azarshahr Silver Travertine, it offers a range of silver shades in wave-like patterns that seamlessly integrate with various design settings in both interior and exterior projects."
+  },
+
+
+
+
+  {
+    "id": "maran-white-travertine",
+    "name": "Maran White Travertine",
+    "category": "Travertine",
+    "subcategory": "White Travertine",
+    "image": "/products/maran-white-travertine.webp",
+    "images": [
+      "/products/maran-white-travertine1.webp",
+      "/products/maran-white-travertine2.webp",
+      "/products/maran-white-travertine3.webp",
+      "/products/maran-white-travertine4.webp"
+    ],
+    "shortDesc": "Soft white tone with clean texture.",
+    "description": "Maran White Travertine, renowned for its beautiful plain white color and compact structure, features very few surface holes, enhancing its durability. This premium natural stone, exclusively provided by MGT Stone Co., is ideal for both interior and exterior applications, making it suitable for various weather conditions and perfect for luxury architectural projects."
+  },
+
+  {
+  "id": "gold-travertine",
+  "name": "Gold Travertine",
+  "category": "Travertine",
+  "subcategory": "Yellow Travertine",
+  "tags": ["Travertine", "Yellow Travertine", "All Product"],
+  "image": "/products/gold-travertine.webp",
+  "images": [
+    "/products/gold-travertine1.webp",
+    "/products/gold-travertine2.webp",
+    "/products/gold-travertine3.webp",
+    "/products/gold-travertine4.webp"
   ],
+  "shortDesc": "Golden-yellow tone with soft natural layers.",
+  "description": "Yellow Travertine Tile is mostly used for façade, walkways, and driveways, pool steps, outside stairs, outdoor fireplace, pool decks, and bathroom. Giallo Travertine is one of those travertines, which is very popular for pools and Park walkways as well as universities and big buildings because of its fiery yellow color that spread euphoria to the environment."
+},
+  {
+    "id": "light-beige-travertine",
+    "name": "Light Beige Travertine",
+    "category": "Travertine",
+    "subcategory": "Beige Travertine",
+    "image": "/products/light-beige-travertine.webp",
+    "images": [
+      "/products/light-beige-travertine1.webp",
+      "/products/light-beige-travertine2.webp",
+      "/products/light-beige-travertine3.webp",
+      "/products/light-beige-travertine4.webp"
+    ],
+    "shortDesc": "Warm beige bands for timeless spaces.",
+    "description": "The most eminent color among stone categories being widely used in projects worldwide is Beige Travertine. Believe it or not, Beige Travertine application is beyond trends! It has been a long time that this stone has retained a top selection for any classic or modern architectural design."
+  },
 
-  
-  "products": {
-    "badge": "Products",
-    "title": "All Products",
-    "sidebarTitle": "Product Categories",
-    "sidebarHint": "Choose a category to filter.",
-    "all": "All Products",
-    "search": "Search products...",
-    "showing": "Showing",
-    "results": "results",
-    "empty": "No products found for this filter.",
-    "sort": {
-      "default": "Default sorting",
-      "az": "Name: A to Z",
-      "za": "Name: Z to A"
-    },
-    "items": [
-      
-     
-      {
-        "id": "marble-beige",
-        "name": "Beige Marble",
-        "category": "Marble",
-        "subcategory": "Beige Marble",
-        "image": "/images/products/marble-beige.jpg",
-        "shortDesc": "Warm tones, elegant patterns, premium finishes.",
-        "description": "Beige Marble offers warm natural tones with elegant veining. Ideal for flooring, walls, countertops and luxury interior applications."
-      },
-      {
-        "id": "marble-black",
-        "name": "Black Marble",
-        "category": "Marble",
-        "subcategory": "Black Marble",
-        "image": "/images/products/marble-white.jpg",
-        "shortDesc": "Bold and sophisticated stone for premium interiors.",
-        "description": "Black Marble delivers dramatic elegance with deep tones and striking veining, perfect for feature walls and upscale projects."
-      },
-      {
-        "id": "marble-white",
-        "name": "White Marble",
-        "category": "Marble",
-        "subcategory": "White Marble",
-        "image": "/images/products/marble-white.jpg",
-        "shortDesc": "Clean & luxurious marble for timeless spaces.",
-        "description": "White Marble provides a bright, timeless aesthetic suitable for classic and modern architectural designs."
-      },
-
-     
-
-      {
-        "id": "travertine-silver",
-        "name": "Silver Travertine",
-        "category": "Travertine",
-        "subcategory": "Silver Travertine",
-        "image": "/images/products/travertine-silver.jpg",
-        "shortDesc": "Cool-toned travertine with premium selection.",
-        "description": "Silver Travertine features refined linear textures and modern tones ideal for façades, cladding and contemporary interiors."
-      },
-      {
-        "id": "travertine-beige",
-        "name": "Beige Travertine",
-        "category": "Travertine",
-        "subcategory": "Beige Travertine",
-        "image": "/images/products/travertine-silver.jpg",
-        "shortDesc": "Classic beige tones for warm architectural finishes.",
-        "description": "Beige Travertine is a classic natural stone used in flooring, landscaping and architectural finishes."
-      },
-
-     
-
-      {
-        "id": "onyx-green",
-        "name": "Green Onyx",
-        "category": "Onyx",
-        "subcategory": "Green Onyx",
-        "image": "/images/products/onyx-green.jpg",
-        "shortDesc": "Natural translucency with rich green veins.",
-        "description": "Green Onyx is a translucent premium stone ideal for backlit luxury walls and statement interior elements."
-      },
-      {
-        "id": "onyx-honey",
-        "name": "Honey Onyx",
-        "category": "Onyx",
-        "subcategory": "Honey Onyx",
-        "image": "/images/products/onyx-green.jpg",
-        "shortDesc": "Golden honey glow for luxury interiors.",
-        "description": "Honey Onyx offers warm golden translucency and is perfect for reception counters and premium backlit designs."
-      },
-
-      
-      {
-        "id": "limestone-cream",
-        "name": "Cream Limestone",
-        "category": "Limestone",
-        "subcategory": "Cream Limestone",
-        "image": "/images/products/limestone-cream.jpg",
-        "shortDesc": "Soft and elegant stone for walls and floors.",
-        "description": "Cream Limestone provides soft neutral tones and smooth finishes ideal for walls, floors and exterior cladding."
-      },
-
-      
-      {
-        "id": "granite-black",
-        "name": "Black Granite",
-        "category": "Granite",
-        "subcategory": "Black Granite",
-        "image": "/images/products/granite-grey.jpg",
-        "shortDesc": "Strong, bold surface for premium kitchens.",
-        "description": "Black Granite is highly durable and resistant to heat, ideal for countertops, kitchens and outdoor applications."
-      },
-      {
-        "id": "granite-grey",
-        "name": "Grey Granite",
-        "category": "Granite",
-        "subcategory": "Grey Granite",
-        "image": "/images/products/granite-grey.jpg",
-        "shortDesc": "Durable surface with strong performance.",
-        "description": "Grey Granite combines durability with refined grain texture, suitable for high-traffic areas."
-      }
-    ]
+  {
+    "id": "noce-travertine",
+    "name": "Noce travertine",
+    "category": "Travertine",
+    "subcategory": "Beige Travertine",
+    "image": "/products/noce-travertine.webp",
+    "images": [
+      "/products/noce-travertine1.webp",
+      "/products/noce-travertine2.webp",
+      "/products/noce-travertine3.webp",
+      "/products/noce-travertine4.webp"
+    ],
+    "shortDesc": "Noce Travertine is an elegant medium to deep chocolate color, blending well with colors of nature and more vivid accent hues like beige",
+    "description": "Noce Travertine is an elegant medium to deep chocolate color, blending well with colors of nature and more vivid accent hues like beige. Noce is an Italian word that means walnut. Turkish Noce Travertine is very famous worldwide. This is while Iran has many Cream, Beige, Chocolate, and Noce Travertine Quarries."
+  },
+  {
+    "id": "chocolate-travertine-cc",
+    "name": "Chocolate Travertine (CC)",
+    "category": "Travertine",
+    "subcategory": "Brown Travertine",
+    "tags": ["Travertine", "Brown Travertine", "All Product"],
+    "image": "/products/chocolate-travertine-cc.webp",
+    "images": [
+      "/products/chocolate-travertine-cc1.webp",
+      "/products/chocolate-travertine-cc2.webp",
+      "/products/chocolate-travertine-cc1.webp",
+      "/products/chocolate-travertine-cc4.webp"
+    ],
+    "shortDesc": "Pure brown tone with consistent texture.",
+    "description": "Chocolate travertine is unique travertine because of beautiful brown color without any spot or color change. Moreover, it has a higher quality and better price compared with Turkish Tan Travertine. This Chocolate Travertine is produced in crosscut. Chocolate travertine is one of the best commercial Travertines, which is producing in MGT’s stone factory at a suitable price."
+  },
+  {
+    "id": "wood-travertine",
+    "name": "Wood Travertine",
+    "category": "Travertine",
+    "subcategory": "Brown Travertine",
+    "tags": ["Travertine", "Brown Travertine", "All Product"],
+    "image": "/products/wood-travertine.webp",
+    "images": [
+      "/products/wood-travertine1.webp",
+      "/products/wood-travertine2.webp",
+      "/products/wood-travertine3.webp",
+      "/products/wood-travertine4.webp"
+    ],
+    "shortDesc": "Wood-like banding with natural stone durability.",
+    "description": "Old wood travertine tile is a pure decorative material so we interior designers use them in living rooms, TV lounges and sometimes even outdoors. These travertine tiles give the perfect dark brown look and suitable for areas where you want calmness and silence."
   }
+,
+
+
+{
+  "id": "ivory-travertine",
+  "name": "Ivory Travertine",
+  "category": "Travertine",
+  "subcategory": "Cream Travertine",
+  "tags": ["Travertine", "Cream Travertine", "All Product"],
+  "image": "/products/ivory-travertine.webp",
+  "images": [
+    "/products/ivory-travertine1.webp",
+    "/products/ivory-travertine2.webp",
+    "/products/ivory-travertine3.webp",
+    "/products/ivory-travertine4.webp"
+  ],
+  "shortDesc": "Refined cream tone with soft natural movement.",
+  "description": "Discover Ivory Travertine — a refined cream-toned natural stone from Iran. Belonging to the cream travertine family, it brings a warm, bright ambiance to both interior and exterior projects. Offered in vein-cut format, Ivory Travertine suits modern and classic settings alike. Crafted into tiles, slabs, or blocks, it’s an ideal choice for floors, walls, countertops, and architectural accents.Want to see pricing, finishes, or get a sample? Send us an enquiry today."
+},
+
+
+{
+  "id": "rosso-travertine-cc",
+  "name": "Rosso Travertine (CC)",
+  "category": "Travertine",
+  "subcategory": "Red Travertine",
+  "tags": ["Travertine", "Red Travertine", "All Product"],
+  "image": "/products/rosso-travertine-cc.webp",
+  "images": [
+    "/products/rosso-travertine-cc1.webp",
+    "/products/rosso-travertine-cc2.webp",
+    "/products/rosso-travertine-cc3.webp",
+    "/products/rosso-travertine-cc4.webp"
+  ],
+  "shortDesc": "Rich red tone with natural character.",
+  "description": "MGT Stone Co. supplies Rosso Travertine slabs sourced from Iranian quarries, offering distinct structural characteristics. These travertine blocks have less linear patterns and are better suited for cross-cut slabs, which highlight the stone’s natural textures and cloud-like formations."
+},
+  {
+    "id": "classic-cream-travertine",
+    "name": "Classic Cream Travertine",
+    "category": "Travertine",
+    "subcategory": "Cream Travertine",
+    "image": "/products/classic-cream-travertine.webp",
+    "images": [
+      "/products/classic-cream-travertine1.webp",
+      "/products/classic-cream-travertine2.webp",
+      "/products/classic-cream-travertine3.webp",
+      "/products/classic-cream-travertine4.webp"
+    ],
+    "shortDesc": "Classic cream tone with gentle movement.",
+    "description": "Alive with a swirl of tans and creams, this gorgeous travertine is equally lovely for travertine flooring, travertine wall tile, and travertine countertop applications. Achieve high style and natural good looks with this stunning collection of travertine. The price of this travertine stone is very affordable despite the presence of white-tinted colors and the regular and fine veins that make this stone worthwhile."
+  },
+  {
+    "id": "dark-brown-travertine",
+    "name": "Dark Brown Travertine",
+    "category": "Travertine",
+    "subcategory": "Brown Travertine",
+    "image": "/products/dark-brown-travertine.webp",
+    "images": [
+      "/products/dark-brown-travertine1.webp",
+      "/products/dark-brown-travertine2.webp",
+      "/products/dark-brown-travertine3.webp",
+      "/products/dark-brown-travertine4.webp"
+    ],
+    "shortDesc": "Rich brown tone with layered texture.",
+    "description": "Admired for its natural distinctive qualities as well as its sense of play, Brown Travertine is well worth your consideration. Iran is one of the biggest natural stone exporters. Beige, Cream, Chocolate and Brown travertines are existing in all parts of Iran. Because of these mentioned points, brown travertine would be available in high variety and best quality at MGT Stone Company."
+  },
+  {
+    "id": "dark-red-travertine",
+    "name": "Dark Red Travertine",
+    "category": "Travertine",
+    "subcategory": "Red Travertine",
+    "image": "/products/dark-red-travertine.webp",
+    "images": [
+      "/products/dark-red-travertine1.webp",
+      "/products/dark-red-travertine2.webp",
+      "/products/dark-red-travertine3.webp",
+      "/products/dark-red-travertine4.webp"
+    ],
+    "shortDesc": "Bold red texture for statement designs.",
+    "description": "Dark Red Travertine is a distinctive Persian natural stone recognized for its deep red tones, natural veining, and strong visual character. Quarried in Iran, this rare travertine combines unique color consistency with reliable performance, making it suitable for a wide range of architectural and interior applications. Available in blocks, slabs, and tiles, and offered in multiple finishes and textures, Dark Red Travertine provides both design flexibility and dependable quality. With professional processing and export-ready supply, MGT Stone Co. delivers this material as a practical and eye-catching choice for projects seeking warmth, contrast, and natural appeal."
+  },
+  {
+    "id": "super-white-travertine",
+    "name": "Super White Travertine",
+    "category": "Travertine",
+    "subcategory": "White Travertine",
+    "image": "/products/super-white-travertine.webp",
+    "images": [
+      "/products/super-white-travertine1.webp",
+      "/products/super-white-travertine2.webp",
+      "/products/super-white-travertine3.webp",
+      "/products/super-white-travertine4.webp"
+    ],
+    "shortDesc": "Bright white travertine with clean lines.",
+    "description": "Super White Travertine, sourced from Iran’s Mahalat region, is renowned for its bright white color, low porosity, and high density. This premium stone, available in both vein cut and crosscut formats, features smooth, thin veins and a pristine appearance, making it an ideal choice for luxurious architectural projects. Perfect for facades, flooring, and high-end interior spaces, Super White Travertine brings a touch of elegance and sophistication to any design."
+  },
+  {
+    "id": "walnut-travertine",
+    "name": "Walnut Travertine",
+    "category": "Travertine",
+    "subcategory": "Brown Travertine",
+    "image": "/products/walnut-travertine.webp",
+    "images": [
+      "/products/walnut-travertine1.webp",
+      "/products/walnut-travertine2.webp",
+      "/products/walnut-travertine3.webp",
+      "/products/walnut-travertine4.webp"
+    ],
+    "shortDesc": "Walnut-brown tones with strong movement.",
+    "description": "Walnut Travertine is a calm and earthy stone, known for its rich shades of gold, deep mocha, and creamy ivory veins. These colors and tones play within the stone, creating a look reminiscent of impressionist art. The quarries of Walnut Travertine and Wood Travertine are located near each other, so it won’t take much time to visit them both."
+  },
+
+
+
+  {
+    "id": "blue-marsh-onyx",
+    "name": "Blue Marsh Onyx",
+    "category": "Onyx",
+    "subcategory": "Blue Onyx",
+   
+    "image": "/products/blue-marsh-onyx.webp",
+    "images": [
+      "/products/blue-marsh-onyx1.webp",
+      "/products/blue-marsh-onyx2.webp",
+      "/products/blue-marsh-onyx3.webp",
+      "/products/blue-marsh-onyx4.webp"
+    ],
+    "shortDesc": "Blue-green bands with warm amber accents.",
+    "description": "The best unique multi-color of Onyx Stone is named Blue marsh Onyx which is including magnificent colors such as, Blue, green, Gold, yellow. In addition, this type of blue onyx known as a Blue Rainbow in Iran. Due to the combination of lovely colors, cross cut and vein cut both is applied on it and acceptable as a great and suitable cut."
+  },
+  {
+    "id": "blue-onyx",
+    "name": "Blue Onyx",
+    "category": "Onyx",
+    "subcategory": "Blue Onyx",
+    "tags": ["Onyx", "Blue Onyx", "All Product"],
+    "image": "/products/blue-onyx.webp",
+    "images": [
+      "/products/blue-onyx1.webp",
+      "/products/blue-onyx2.webp",
+      "/products/blue-onyx3.webp",
+      "/products/blue-onyx2.webp"
+    ],
+    "shortDesc": "Smoky blue with dramatic natural movement.",
+    "description": "Golden spots of Blue Onyx are like islands that stand out among an ocean. It seams that the island is covered with pretty golden pansy flower while the eye-catching wavy ocean is gleaming under the cloudy sky. What a view of nature is imprinted on Blue Onyx! Beautiful rich colors in a Blue Onyx Slab is just insane when the light passes through!"
+  },
+  {
+    "id": "golden-blue-onyx",
+    "name": "Golden Blue Onyx",
+    "category": "Onyx",
+    "subcategory": "Blue Onyx",
+    "tags": ["Onyx", "Blue Onyx", "All Product"],
+    "image": "/products/golden-blue-onyx.webp",
+    "images": [
+      "/products/golden-blue-onyx1.webp",
+      "/products/golden-blue-onyx2.webp",
+      "/products/golden-blue-onyx3.webp",
+      "/products/golden-blue-onyx1.webp"
+    ],
+    "shortDesc": "Blue-grey base with rich golden veining.",
+    "description": "Golden blue onyx or Aqua blue onyx stone (which is combining two color of golden and blue) has best quarry with high quality. Moreover, block of this onyx is big and suitable to produce big slabs."
+  },
+
+  {
+    "id": "karmania-traonyx",
+    "name": "Karmania Traonyx",
+    "category": "Onyx",
+    "subcategory": "Brown Onyx",
+    "tags": ["Onyx", "Brown Onyx", "All Product"],
+    "image": "/products/karmania-traonyx.webp",
+    "images": [
+      "/products/karmania-traonyx1.webp",
+      "/products/karmania-traonyx2.webp",
+      "/products/karmania-traonyx3.webp",
+      "/products/karmania-traonyx4.webp"
+    ],
+    "shortDesc": "Bold brown layers with high-contrast bands.",
+    "description": "Traonyx is a type of natural onyx, which is a combination of travertine, and onyx due to this awesome combination. Traonyx has a special and unique property from both type of stone that is passing light from part of onyx material but the other part would not and illustrate travertine material."
+  },
+  {
+    "id": "pure-brown-onyx",
+    "name": "Pure Brown Onyx",
+    "category": "Onyx",
+    "subcategory": "Brown Onyx",
+    "tags": ["Onyx", "Brown Onyx", "All Product"],
+    "image": "/products/pure-brown-onyx.webp",
+    "images": [
+      "/products/pure-brown-onyx1.webp",
+      "/products/pure-brown-onyx2.webp",
+      "/products/pure-brown-onyx3.webp",
+      "/products/pure-brown-onyx4.webp"
+    ],
+    "shortDesc": "Warm caramel-brown waves with soft depth.",
+    "description": "Deeply, mysterious onyx is a rather complex stone with an interesting history. MGT Stone Company is supplying this type of brown onyx in blocks and slabs. Onyx stone is available at various color and size. Brown Onyx is a rare onyx in the world. MGT divided this lovely brown onyx to two sorts of dark brown onyx and light brown onyx."
+  },
+
+  {
+    "id": "esmeralda-onyx",
+    "name": "Esmeralda Onyx",
+    "category": "Onyx",
+    "subcategory": "Green Onyx",
+    "tags": ["Onyx", "Green Onyx", "All Product"],
+    "image": "/products/esmeralda-onyx.webp",
+    "images": [
+      "/products/esmeralda-onyx1.webp",
+      "/products/esmeralda-onyx2.webp",
+      "/products/esmeralda-onyx3.webp",
+      "/products/esmeralda-onyx4.webp"
+    ],
+    "shortDesc": "Emerald-green bands with copper-like accents.",
+    "description": "Esmeralda Onyx has a lovely bright dark green color with a brown line. The contrast of these two colors would make it unique. The Esmeralda onyx is a semi-precious natural stone, which combines deep greens with warm beige grains. This vein-cut onyx is partially translucent in nature allowing light to transmit along with certain points."
+  },
+  {
+    "id": "light-jade-onyx",
+    "name": "Light Jade Onyx",
+    "category": "Onyx",
+    "subcategory": "Green Onyx",
+    "tags": ["Onyx", "Green Onyx", "All Product"],
+    "image": "/products/light-jade-onyx.webp",
+    "images": [
+      "/products/light-jade-onyx1.webp",
+      "/products/light-jade-onyx2.webp",
+      "/products/light-jade-onyx3.webp",
+      "/products/light-jade-onyx2.webp"
+    ],
+    "shortDesc": "Soft jade tone with clean, calm texture.",
+    "description": "Prized for its exotic and translucent qualities, Onyx Jade Green is a beautiful natural stone that brings a sense of elegance and sophistication to any project. Featuring rich green hues. Most of the green onyx stone quarries are placed in east of Iran. MGT Stone Company is divided its green onyx into two categories, which are, light and dark."
+  },
+  {
+    "id": "pure-dark-green-onyx",
+    "name": "Pure Dark Green Onyx",
+    "category": "Onyx",
+    "subcategory": "Green Onyx",
+    "tags": ["Onyx", "Green Onyx", "All Product"],
+    "image": "/products/pure-dark-green-onyx.webp",
+    "images": [
+      "/products/pure-dark-green-onyx1.webp",
+      "/products/pure-dark-green-onyx2.webp",
+      "/products/pure-dark-green-onyx3.webp",
+      "/products/pure-dark-green-onyx4.webp"
+    ],
+    "shortDesc": "Deep green body with smooth natural layers.",
+    "description": "Each Green Onyx slab can vary dramatically in color and veining, making them true individual works of art, an attribute that makes the best Green Onyx slabs both rare and costly. Green Onyx slab is a natural stone originally found in the region of Damqan in Iran, country that quarries and its material exported worldwide."
+  },
+  {
+    "id": "verde-giada-onice",
+    "name": "Verde Giada Onice",
+    "category": "Onyx",
+    "subcategory": "Green Onyx",
+    "tags": ["Onyx", "Green Onyx", "All Product"],
+    "image": "/products/verde-giada-onice.webp",
+    "images": [
+      "/products/verde-giada-onice1.webp",
+      "/products/verde-giada-onice2.webp",
+      "/products/verde-giada-onice3.webp",
+      "/products/verde-giada-onice2.webp"
+    ],
+    "shortDesc": "Natural green crystal feel with rich depth.",
+    "description": "The Onice Verde Giada is available in Slabs and Blocks. It is a popular choice for facades, walls, floors, countertops, stairs, foyers, windowsills, doorframes, cabinets, bathrooms and columns. Onice Verde Giada is a very precious intense green onyx quarried in Persia. Is able to create fascinating designs and shades, especially when polished book-matched like the Honey Onyx and Orange Onyx."
+  },
+
+  {
+    "id": "diana-smoky-onyx",
+    "name": "Diana Smoky Onyx",
+    "category": "Onyx",
+    "subcategory": "Grey Onyx",
+    "tags": ["Onyx", "Grey Onyx", "All Product"],
+    "image": "/products/diana-smoky-onyx.webp",
+    "images": [
+      "/products/diana-smoky-onyx1.webp",
+      "/products/diana-smoky-onyx2.webp",
+      "/products/diana-smoky-onyx3.webp",
+      "/products/diana-smoky-onyx4.webp"
+    ],
+    "shortDesc": "Grey-white bands with smoky linear contrast.",
+    "description": "Diana Smokey Onyx is a beautiful combination of white, grey and black colors. Different colors can appear like waves on this stone. In cross cut slabs, these colors appear in circles and that’s pluperfect, isn’t it?! Being translucent like any other onyx stone, this marvelous product slabs perform a dance show of the light rays when those are applied with a backlight. Definitely, Diana Smokey Onyx is for luxury lovers!"
+  },
+
+  {
+    "id": "caramel-onyx",
+    "name": "Caramel Onyx",
+    "category": "Onyx",
+    "subcategory": "Honey Onyx",
+    "tags": ["Onyx", "Honey Onyx", "All Product"],
+    "image": "/products/caramel-onyx.webp",
+    "images": [
+      "/products/caramel-onyx1.webp",
+      "/products/caramel-onyx2.webp",
+      "/products/caramel-onyx3.webp",
+      "/products/caramel-onyx2.webp"
+    ],
+    "shortDesc": "Warm caramel waves with creamy highlights.",
+    "description": "Honey Onyx Slab Prices are unreliable comparing to the beauty of this natural stone. Because MGT Stone Co has of the biggest stone factories in Iran for mass production, prices are extremely competitive. The prices may defer based on the quality and purity of the Stone. We humbly urge you to contact us if you have any inquiries for the Honey Onyx."
+  },
+  {
+    "id": "honey-traonyx",
+    "name": "Honey Traonyx",
+    "category": "Onyx",
+    "subcategory": "Honey Onyx",
+    "tags": ["Onyx", "Honey Onyx", "All Product"],
+    "image": "/products/honey-traonyx.webp",
+    "images": [
+      "/products/honey-traonyx1.webp",
+      "/products/honey-traonyx2.webp",
+      "/products/honey-traonyx3.webp",
+      "/products/honey-traonyx4.webp"
+    ],
+    "shortDesc": "Soft honey tones with cloud-like texture.",
+    "description": "Honey Traonyx is an orange – brown color based stone with dark grey, brown and golden veins which is quarried in Iran. This stone is especially good for Wall and floor applications, countertops, fountains, stairs, window sills, etc. This stone is translucent in onyx parts and it is very beautiful when it is used with backlight."
+  },
+
+  {
+    "id": "fantastico-onyx",
+    "name": "Fantastico Onyx",
+    "category": "Onyx",
+    "subcategory": "Multicolor Onyx",
+    "tags": ["Onyx", "Multicolor Onyx", "All Product"],
+    "image": "/products/fantastico-onyx.webp",
+    "images": [
+      "/products/fantastico-onyx1.webp",
+      "/products/fantastico-onyx2.webp",
+      "/products/fantastico-onyx3.webp",
+      "/products/fantastico-onyx2.webp"
+    ],
+    "shortDesc": "Multi-tone bands with strong natural character.",
+    "description": "Multicolor onyx is a type of building material in which several colors are combined in a regular or scattered way. Minerals such as iron, aluminum, magnesium and some other minerals cause this color variation. The combination of red, brown, blue, green, and gray colors creates an extraordinary beautiful scene when the light passes through Fantastico Onyx."
+  },
+
+  {
+    "id": "amber-onyx",
+    "name": "Amber Onyx",
+    "category": "Onyx",
+    "subcategory": "Orange Onyx",
+    "tags": ["Onyx", "Orange Onyx", "All Product"],
+    "image": "/products/amber-onyx.webp",
+    "images": [
+      "/products/amber-onyx1.webp",
+      "/products/amber-onyx2.webp",
+      "/products/amber-onyx3.webp",
+      "/products/amber-onyx2.webp"
+    ],
+    "shortDesc": "Amber-orange body with natural veining.",
+    "description": "Amber Onyx is a natural stone that exhibits warm amber tones with white colored champagne bubbles. Amber Onyx is a natural Onyx with transparent capabilities. Amber Onyx is found in USA and Iran and it is a very desirable stone because of the unique beauty and class it brings to your home and projects."
+  },
+  {
+    "id": "cream-orange-onyx",
+    "name": "Cream Orange Onyx",
+    "category": "Onyx",
+    "subcategory": "Orange Onyx",
+    "tags": ["Onyx", "Orange Onyx", "All Product"],
+    "image": "/products/cream-orange-onyx.webp",
+    "images": [
+      "/products/cream-orange-onyx1.webp",
+      "/products/cream-orange-onyx2.webp",
+      "/products/cream-orange-onyx3.webp",
+      "/products/cream-orange-onyx2.webp"
+    ],
+    "shortDesc": "Creamy orange circles with striking pattern.",
+    "description": "Looking marvelous, some people know orange onyx with another name, which is honey onyx. However, Honey and Orange Onyx do not have the same quality, pattern, and color. MGT Stone is divided Orange onyx and Honey onyx into different categories. MGT Stone is divided Orange onyx and Honey onyx into different categories."
+  },
+  {
+    "id": "mango-onyx",
+    "name": "Mango Onyx",
+    "category": "Onyx",
+    "subcategory": "Orange Onyx",
+    "tags": ["Onyx", "Orange Onyx", "All Product"],
+    "image": "/products/mango-onyx.webp",
+    "images": [
+      "/products/mango-onyx1.webp",
+      "/products/mango-onyx2.webp",
+      "/products/mango-onyx3.webp",
+      "/products/mango-onyx4.webp"
+    ],
+    "shortDesc": "Mango-orange layers with smooth banding.",
+    "description": "Mango Onyx is a luxurious natural stone that features rich golden-yellow tones, making it an ideal choice for high-end applications. We supply Mango Onyx stone blocks to manufacturers, while offering exquisite slabs and tiles to project owners, contractors, and end-users for premium residential and commercial projects. Perfect for countertops, flooring, and wall cladding, Mango Onyx elevates the aesthetic of any space with its unique and refined beauty."
+  },
+
+  {
+    "id": "pure-pink-onyx",
+    "name": "Pure Pink Onyx",
+    "category": "Onyx",
+    "subcategory": "Pink Onyx",
+    "tags": ["Onyx", "Pink Onyx", "All Product"],
+    "image": "/products/pure-pink-onyx.webp",
+    "images": [
+      "/products/pure-pink-onyx1.webp",
+      "/products/pure-pink-onyx2.webp",
+      "/products/pure-pink-onyx3.webp",
+      "/products/pure-pink-onyx4.webp"
+    ],
+    "shortDesc": "Soft pink translucency with delicate clouds.",
+    "description": "Pink Onyx Slabs are produced in Iran’s factories due to their beauty and popularity. Iran and Pakistan are the biggest stores for pink onyx. MGT STONE CO proudly announces its full capabilities to produce pink Onyx slabs with the best quality imaginable using the best machines and the newest technologies.Pink Onyx is a favorite among designers whom use the Pink Onyx with Pure White Onyx and Bianco Onyx"
+  },
+
+  {
+    "id": "rainbow-onyx",
+    "name": "Rainbow Onyx",
+    "category": "Onyx",
+    "subcategory": "Red Onyx",
+    "tags": ["Onyx", "Red Onyx", "All Product"],
+    "image": "/products/rainbow-onyx.webp",
+    "images": [
+      "/products/rainbow-onyx1.webp",
+      "/products/rainbow-onyx2.webp",
+      "/products/rainbow-onyx3.webp",
+      "/products/rainbow-onyx4.webp"
+    ],
+    "shortDesc": "Red-orange bands with bright layered contrast.",
+    "description": "Rainbow Onyx is a unique red onyx made up of layers of gold, white and brown veining. Portions of this stone are semi-translucent and can be backlit for a wonderfully beautiful aesthetic. MGT suggests using this lovely onyx for master bathroom vanities, hot tub surrounds, fireplace surrounds and can be backlit as a standalone piece of art."
+  },
+  {
+    "id": "volcano-red-onyx",
+    "name": "Volcano Red Onyx",
+    "category": "Onyx",
+    "subcategory": "Red Onyx",
+    "tags": ["Onyx", "Red Onyx", "All Product"],
+    "image": "/products/volcano-red-onyx.webp",
+    "images": [
+      "/products/volcano-red-onyx1.webp",
+      "/products/volcano-red-onyx2.webp",
+      "/products/volcano-red-onyx3.webp",
+      "/products/volcano-red-onyx4.webp"
+    ],
+    "shortDesc": "Deep volcanic red texture with bold character.",
+    "description": "Volcano Red Onyx is a captivating natural stone with rich red and gold hues, accented by delicate white flecks. Sourced from premium quarries, MGT Stone Co. expertly produces and exports Volcano Red Onyx slabs worldwide. These slabs, cut from large onyx blocks, are admired for their unique patterns and vibrant appeal, making them a sought-after choice in luxury design projects."
+  },
+
+  {
+    "id": "bianco-onyx",
+    "name": "Bianco Onyx",
+    "category": "Onyx",
+    "subcategory": "White Onyx",
+    "tags": ["Onyx", "White Onyx", "All Product"],
+    "image": "/products/bianco-onyx.webp",
+    "images": [
+      "/products/bianco-onyx1.webp",
+      "/products/bianco-onyx2.webp",
+      "/products/bianco-onyx3.webp",
+      "/products/bianco-onyx4.webp"
+    ],
+    "shortDesc": "White base with golden crystal-like veining.",
+    "description": "Bianco Onyx, rare and precious, considered as a staple for luxury since ancient times. Fascinating as the country it comes from, the ancient Persia, today is Iran, Onice Bianco is an extremely precious natural stone, used in the centuries to assemble luxurious onyx handicrafts. Its delicate energy has a soothing and balancing effect."
+  },
+  {
+    "id": "marigold-onyx",
+    "name": "Marigold Onyx",
+    "category": "Onyx",
+    "subcategory": "White Onyx",
+    "tags": ["Onyx", "White Onyx", "All Product"],
+    "image": "/products/marigold-onyx.webp",
+    "images": [
+      "/products/marigold-onyx1.webp",
+      "/products/marigold-onyx2.webp",
+      "/products/marigold-onyx3.webp",
+      "/products/marigold-onyx4.webp"
+    ],
+    "shortDesc": "Milky white with warm marigold edges.",
+    "description": "Marigold Onyx is a stunning natural stone featuring a radiant white base with rich golden veins, capturing the vibrant essence of the marigold flower. Exclusively sourced from MGT Stone Co’s quarry in northwest Iran, this exquisite golden onyx stone is perfect for luxurious interior design applications. MGT Stone Co is a renowned supplier dedicated to providing high-quality, customizable Marigold Onyx slabs and tiles, ensuring each piece reflects unmatched beauty and sophistication."
+  },
+  {
+    "id": "pure-white-onyx",
+    "name": "Pure White Onyx",
+    "category": "Onyx",
+    "subcategory": "White Onyx",
+    "tags": ["Onyx", "White Onyx", "All Product"],
+    "image": "/products/pure-white-onyx.webp",
+    "images": [
+      "/products/pure-white-onyx1.webp",
+      "/products/pure-white-onyx2.webp",
+      "/products/pure-white-onyx3.webp",
+      "/products/pure-white-onyx4.webp"
+    ],
+    "shortDesc": "Clean white translucency for timeless luxury.",
+    "description": "MGT Stone is exporting pure white onyx to Italy and China regularly. Pure white onyx knows as Snow White Onyx is the natural stone and it has a very nice shine with rich appearance. Snow White Onyx is recommended for indoor applications, including counter tops and backslashes. Architects and interior designers choose white onyx in their luxury hotel and residential projects, using it in interiors, bathrooms, kitchens, onyx countertops, and showers."
+  },
+  {
+    "id": "tiffany-white-onyx",
+    "name": "Tiffany White Onyx",
+    "category": "Onyx",
+    "subcategory": "White Onyx",
+    "tags": ["Onyx", "White Onyx", "All Product"],
+    "image": "/products/tiffany-white-onyx.webp",
+    "images": [
+      "/products/tiffany-white-onyx1.webp",
+      "/products/tiffany-white-onyx2.webp",
+      "/products/tiffany-white-onyx3.webp",
+      "/products/tiffany-white-onyx4.webp"
+    ],
+    "shortDesc": "Soft white clouds with gentle natural movement.",
+    "description": "Tiffany White Onyx is a premium natural stone celebrated for its stunning beauty and exceptional quality. Exclusively sourced from MGT Stone Co.’s quarry in Iran, this white onyx boasts a bright white background with delicate, translucent veins. When illuminated from behind, these veins create a breathtaking visual effect, unveiling intricate patterns that bring a sophisticated elegance to any setting. Available in block, slab, and tile formats for export, Tiffany White Onyx is versatile and ideal for a wide range of luxurious applications, including feature walls, countertops, and artistic installations."
+  },
+  {
+    "id": "white-karmania-traonyx",
+    "name": "White Karmania Traonyx",
+    "category": "Onyx",
+    "subcategory": "White Onyx",
+    "tags": ["Onyx", "White Onyx", "All Product"],
+    "image": "/products/white-karmania-traonyx.webp",
+    "images": [
+      "/products/white-karmania-traonyx1.webp",
+      "/products/white-karmania-traonyx2.webp",
+      "/products/white-karmania-traonyx3.webp",
+      "/products/white-karmania-traonyx4.webp"
+    ],
+    "shortDesc": "Cream-white base with elegant dark linear veins.",
+    "description": "White Karmania Traonyx has proven to be one of the most popular Traonyx stones. Compared to similar stones, portion of onyx in white traonyx is higher. That is the reason of White Traonyx incredible light transmission. Translucent background of White Karmania Traonyx is super light cream. Combined with onyx veins, this color creates stunning irregular pattern of brown and black."
+  },
+
+
+
+
+
+  {
+    "id": "gohare-limestone",
+    "name": "Gohare Limestone",
+    "category": "Limestone",
+    "subcategory": "Grey Limestone",
+    "tags": ["Limestone", "Grey Limestone", "All Product"],
+    "image": "/products/gohare-limestone.webp",
+    "images": [
+      "/products/gohare-limestone1.webp",
+      "/products/gohare-limestone2.webp",
+      "/products/gohare-limestone3.webp",
+      "/products/gohare-limestone4.webp"
+    ],
+    "shortDesc": "Soft grey limestone with a clean, uniform look.",
+    "description": "Iran is one of the main origins of limestone. The most popular and famous Persian limestone is Gohare limestone. MGT stone Company would be able to supply Gohare limestone in all different size of tile and slab or free length. The Gohare Limestone is a versatile natural stone that combines the capacity to be multi-functional and use, with a beautiful look."
+  },
+  {
+    "id": "moca-cream-limestone",
+    "name": "Moca Cream Limestone",
+    "category": "Limestone",
+    "subcategory": "Cream Limestone",
+    "tags": ["Limestone", "Cream Limestone", "All Product"],
+    "image": "/products/moca-cream-limestone.webp",
+    "images": [
+      "/products/moca-cream-limestone1.webp",
+      "/products/moca-cream-limestone2.webp",
+      "/products/moca-cream-limestone3.webp",
+      "/products/moca-cream-limestone4.webp"
+    ],
+    "shortDesc": "Warm cream tone with a smooth, elegant finish.",
+    "description": "Cream Limestone is a demanded product all around the world. MGT Stone Co supplies high quality cream limestone block, slab and tile. It is suitable for both interior and exterior use."
+  },
+  {
+    "id": "pearl-white-limestone",
+    "name": "Pearl White Limestone",
+    "category": "Limestone",
+    "subcategory": "White Limestone",
+    "tags": ["Limestone", "White Limestone", "All Product"],
+    "image": "/products/pearl-white-limestone.webp",
+    "images": [
+      "/products/pearl-white-limestone1.webp",
+      "/products/pearl-white-limestone2.webp",
+      "/products/pearl-white-limestone3.webp",
+      "/products/pearl-white-limestone4.webp"
+    ],
+    "shortDesc": "Bright white limestone with a soft pearl-like tone.",
+    "description": "White limestone has the best color compared with the other limestone type. It is a strong material and popular to use in cold area. Bianco limestone, Sierra white limestone, Moon limestone, and pearl limestone are some other names for white limestone. White limestone quarries are mostly located in one of the western provinces of Iran, which are close to MGT’s stone factory."
+  }
+
 
 
 ,
+  
+  {
+    "id": "tiger-black-granite",
+    "name": "Tiger Black Granite",
+    "category": "Granite",
+    "subcategory": "Black Granite",
+    "tags": ["Granite", "Black Granite", "All Product"],
+    "image": "/products/tiger-black-granite.webp",
+    "images": [
+      "/products/tiger-black-granite1.webp",
+      "/products/tiger-black-granite2.webp",
+      "/products/tiger-black-granite3.webp",
+      "/products/tiger-black-granite4.webp"
+    ],
+    "shortDesc": "Deep black granite with a uniform, premium finish.",
+    "description": "The stone is available for any cut to size materials that you need."
+  },
+  {
+    "id": "ash-blue-granite",
+    "name": "Ash Blue Granite",
+    "category": "Granite",
+    "subcategory": "Blue Granite",
+    "tags": ["Granite", "Blue Granite", "All Product"],
+    "image": "/products/ash-blue-granite.webp",
+    "images": [
+      "/products/ash-blue-granite1.webp",
+      "/products/ash-blue-granite2.webp",
+      "/products/ash-blue-granite3.webp",
+      "/products/ash-blue-granite4.webp"
+    ],
+    "shortDesc": "Blue-grey speckled granite with a clean, modern texture.",
+    "description": "Ash Blue Granite features a balanced mix of grey and blue mineral grains that give it a refined, architectural appearance. This granite performs extremely well in high-traffic environments and is suitable for both indoor and outdoor use, including kitchens, flooring, facades, and commercial applications."
+  },
+  {
+    "id": "turquoise-granite",
+    "name": "Turquoise Granite",
+    "category": "Granite",
+    "subcategory": "Blue Granite",
+    "tags": ["Granite", "Blue Granite", "All Product"],
+    "image": "/products/turquoise-granite.webp",
+    "images": [
+      "/products/turquoise-granite1.webp",
+      "/products/turquoise-granite2.webp",
+      "/products/turquoise-granite3.webp",
+      "/products/turquoise-granite4.webp"
+    ],
+    "shortDesc": "Turquoise-green granite with dramatic natural veining.",
+    "description": "Direct access to the Turquoise granite quarry is provided for our customers. Who want to select the Turquoise granite blocks, by person. Granite Slabs and cut to size products with various finishing is also available. Brazil is another origin for Turquoise Granite. This granite, which comes from Brazil and is a spectacular stone that has intense rusts."
+  },
+  {
+    "id": "chocolate-classic-granite",
+    "name": "Chocolate Classic Granite",
+    "category": "Granite",
+    "subcategory": "Chocolate Granite",
+    "tags": ["Granite", "Chocolate Granite", "All Product"],
+    "image": "/products/chocolate-classic-granite.webp",
+    "images": [
+      "/products/chocolate-classic-granite1.webp",
+      "/products/chocolate-classic-granite2.webp",
+      "/products/chocolate-classic-granite3.webp",
+      "/products/chocolate-classic-granite4.webp"
+    ],
+    "shortDesc": "Warm brown granite with classic grain and timeless appeal.",
+    "description": "MGT Stone Co is the leading producer of Chocolate Classic Granite in the Middle East. Please click on the order button to send us your inquiry regarding this product."
+  },
+  {
+    "id": "amazon-green-granite",
+    "name": "Amazon Green Granite",
+    "category": "Granite",
+    "subcategory": "Green Granite",
+    "tags": ["Granite", "Green Granite", "All Product"],
+    "image": "/products/amazon-green-granite.webp",
+    "images": [
+      "/products/amazon-green-granite1.webp",
+      "/products/amazon-green-granite2.webp",
+      "/products/amazon-green-granite3.webp",
+      "/products/amazon-green-granite4.webp"
+    ],
+    "shortDesc": "Dark green granite with rich texture and natural depth.",
+    "description": "MGT Stone Co is the leading producer of Amazon Green Granite in the Middle East. Please click on the order button to send us your inquiry regarding this product."
+  },
+  {
+    "id": "kerala-green-granite",
+    "name": "Kerala Green Granite",
+    "category": "Granite",
+    "subcategory": "Green Granite",
+    "tags": ["Granite", "Green Granite", "All Product"],
+    "image": "/products/kerala-green-granite.webp",
+    "images": [
+      "/products/kerala-green-granite1.webp",
+      "/products/kerala-green-granite2.webp",
+      "/products/kerala-green-granite3.webp",
+      "/products/kerala-green-granite4.webp"
+    ],
+    "shortDesc": "Deep green granite with bold natural patterns.",
+    "description": "MGT Stone Co is the leading producer of Kerala Green Granite in the Middle East. Please click on the order button to send us your inquiry regarding this product."
+  },
+  {
+    "id": "picasso-green-granite",
+    "name": "Picasso Green Granite",
+    "category": "Granite",
+    "subcategory": "Green Granite",
+    "tags": ["Granite", "Green Granite", "All Product"],
+    "image": "/products/picasso-green-granite.webp",
+    "images": [
+      "/products/picasso-green-granite1.webp",
+      "/products/picasso-green-granite2.webp",
+      "/products/picasso-green-granite3.webp",
+      "/products/picasso-green-granite2.webp"
+    ],
+    "shortDesc": "Green granite with artistic movement and natural flow.",
+    "description": "MGT Natural Stone Company is the leading producer of Picasso Green Granite in the Middle East. Please click on the order button to send us your inquiry regarding this product."
+  },
+  {
+    "id": "pearl-grey-granite",
+    "name": "Pearl Grey Granite",
+    "category": "Granite",
+    "subcategory": "Grey Granite",
+    "tags": ["Granite", "Grey Granite", "All Product"],
+    "image": "/products/pearl-grey-granite.webp",
+    "images": [
+      "/products/pearl-grey-granite1.webp",
+      "/products/pearl-grey-granite2.webp",
+      "/products/pearl-grey-granite3.webp",
+      "/products/pearl-grey-granite2.webp"
+    ],
+    "shortDesc": "Balanced grey granite with fine grain and clean texture.",
+    "description": "MGT Natural Stone Company is the leading producer of Pearl Grey Granite in the Middle East. Please click on the order button to send us your inquiry regarding this product."
+  },
+  {
+    "id": "super-grey-granite",
+    "name": "Super Grey Granite",
+    "category": "Granite",
+    "subcategory": "Grey Granite",
+    "tags": ["Granite", "Grey Granite", "All Product"],
+    "image": "/products/super-grey-granite.webp",
+    "images": [
+      "/products/super-grey-granite1.webp",
+      "/products/super-grey-granite2.webp",
+      "/products/super-grey-granite3.webp",
+      "/products/super-grey-granite4.webp"
+    ],
+    "shortDesc": "Stronger grey granite with a bold grain and durable surface.",
+    "description": "MGT Natural Stone Company is the leading producer of Super Grey Granite in the Middle East. Please click on the order button to send us your inquiry regarding this product."
+  },
+  {
+    "id": "sun-orange-granite",
+    "name": "Sun Orange Granite",
+    "category": "Granite",
+    "subcategory": "Orange Granite",
+    "tags": ["Granite", "Orange Granite", "All Product"],
+    "image": "/products/sun-orange-granite.webp",
+    "images": [
+      "/products/sun-orange-granite1.webp",
+      "/products/sun-orange-granite2.webp",
+      "/products/sun-orange-granite3.webp",
+      "/products/sun-orange-granite4.webp"
+    ],
+    "shortDesc": "Orange granite with warm grains and natural sparkle.",
+    "description": "MGT Stone Co is the leading producer of Sun Orange Granite in the Middle East. Please click on the order button to send us your inquiry regarding this product."
+  },
+  {
+    "id": "cherry-red-granite",
+    "name": "Cherry Red Granite",
+    "category": "Granite",
+    "subcategory": "Red Granite",
+    "tags": ["Granite", "Red Granite", "All Product"],
+    "image": "/products/cherry-red-granite.webp",
+    "images": [
+      "/products/cherry-red-granite1.webp",
+      "/products/cherry-red-granite2.webp",
+      "/products/cherry-red-granite3.webp",
+      "/products/cherry-red-granite4.webp"
+    ],
+    "shortDesc": "Rich cherry-red granite with a strong, elegant texture.",
+    "description": "Cherry Red Granite or Red Porphyry is one of the most famous Granite stone in the world. Quarry of this red Granite is located in Yazd. MGT company is collected the best red Granite blocks from best quarries of Yazd and exporting to the countries for clients."
+  },
+  {
+    "id": "crystal-white-granite",
+    "name": "Crystal White Granite",
+    "category": "Granite",
+    "subcategory": "White Granite",
+    "tags": ["Granite", "White Granite", "All Product"],
+    "image": "/products/crystal-white-granite.webp",
+    "images": [
+      "/products/crystal-white-granite1.webp",
+      "/products/crystal-white-granite2.webp",
+      "/products/crystal-white-granite3.webp",
+      "/products/crystal-white-granite4.webp"
+    ],
+    "shortDesc": "Bright white granite with clean grain and timeless look.",
+    "description": "Crystal White Granite is a popular choice for clean, modern designs thanks to its bright base and subtle grain. It offers excellent strength and durability, making it ideal for countertops, kitchens, flooring, wall cladding, staircases, and exterior applications."
+  }
 
-  "form": {
-    "kicker": "Send a message",
-    "title": "Request a Quote",
-    "subtitle": "Fill out the form and we’ll get back to you with full details.",
-    "note": "Tip: Add your project location, stone type, and quantity to get a faster quote.",
-    "fields": {
-      "name": "Full Name",
-      "email": "Email Address",
-      "company": "Company",
-      "region": "Region",
-      "message": "Message"
-    },
-    "placeholders": {
-      "name": "Your full name",
-      "email": "you@example.com",
-      "company": "Company name",
-      "region": "Ras Al Khaimah / Dubai / Abu Dhabi...",
-      "message": "Tell us about your project requirements..."
-    },
-    "submit": "Send Message",
-    "sending": "Sending...",
-    "success": "Message sent successfully!"
+
+
+,
+  
+  
+ 
+  {
+    "id": "marble-mosaic-tile",
+    "name": "Marble Mosaic Tile",
+    "categoryId": "additional-products",
+    "subcategoryId": "mosaic-tile",
+    "category": "Additional Products",
+    "subcategory": "Mosaic Tile",
+    "tags": ["Additional Products", "Mosaic Tile", "Marble"],
+    "image": "/products/marble-mosaic-tile.webp",
+    "images": [
+      "/products/marble-mosaic-tile1.webp",
+      "/products/marble-mosaic-tile2.webp",
+      "/products/marble-mosaic-tile3.webp",
+      "/products/marble-mosaic-tile4.webp"
+    ],
+    "shortDesc": "Premium marble mosaic sheets for elegant wall and floor finishes.",
+    "description": "Marble Mosaic Tile adds refined texture and timeless style to interiors. Made from natural marble pieces mounted on mesh backing for easier installation, it is ideal for bathrooms, kitchens, feature walls, backsplashes, and decorative flooring."
+  },
+  {
+    "id": "travertine-mosaic-tile",
+    "name": "Travertine Mosaic Tile",
+    "categoryId": "additional-products",
+    "subcategoryId": "mosaic-tile",
+    "category": "Additional Products",
+    "subcategory": "Mosaic Tile",
+    "tags": ["Additional Products", "Mosaic Tile", "Travertine"],
+    "image": "/products/travertine-mosaic-tile.webp",
+    "images": [
+      "/products/travertine-mosaic-tile1.webp",
+      "/products/travertine-mosaic-tile2.webp",
+      "/products/travertine-mosaic-tile3.webp",
+      "/products/travertine-mosaic-tile4.webp"
+    ],
+    "shortDesc": "Natural travertine mosaics with warm tones and classic character.",
+    "description": "Travertine Mosaic Tile offers a soft, earthy look with excellent versatility. Suitable for interior and exterior walls, bathrooms, accent panels, and design features, it brings natural charm while maintaining durability."
+  },
+  {
+    "id": "waterjet-mosaic-tile",
+    "name": "Waterjet Mosaic Tile",
+    "categoryId": "additional-products",
+    "subcategoryId": "mosaic-tile",
+    "category": "Additional Products",
+    "subcategory": "Mosaic Tile",
+    "tags": ["Additional Products", "Mosaic Tile", "Waterjet"],
+    "image": "/products/waterjet-mosaic-tile.webp",
+    "images": [
+      "/products/waterjet-mosaic-tile1.webp",
+      "/products/waterjet-mosaic-tile2.webp",
+      "/products/waterjet-mosaic-tile3.webp",
+      "/products/waterjet-mosaic-tile4.webp"
+    ],
+    "shortDesc": "Precision-cut mosaic patterns produced using advanced waterjet cutting.",
+    "description": "Waterjet Mosaic Tile is crafted with high-pressure waterjet technology for accurate shapes and elegant detailing. Perfect for luxury interiors, hotel projects, statement walls, and decorative flooring where clean pattern geometry matters."
   },
 
-  "map": {
-    "kicker": "Location",
-    "title": "Find Us on Map",
-    "address": "UAE – Ras Al Khaimah – Al Qasidaat, S.S.Q Street – Next to Danube",
-    "directions": "Get Directions",
-    "embedUrl": "https://www.google.com/maps?q=Ras+Al+Khaimah+Al+Qasidaat&output=embed",
-    "directionsUrl": "https://www.google.com/maps?q=Ras+Al+Khaimah+Al+Qasidaat"
-  }
-}
+  {
+    "id": "tumbled-limestone",
+    "name": "Tumbled Limestone",
+    "categoryId": "additional-products",
+    "subcategoryId": "tumbled",
+    "category": "Additional Products",
+    "subcategory": "Tumbled",
+    "tags": ["Additional Products", "Tumbled", "Limestone"],
+    "image": "/products/tumbled-limestone.webp",
+    "images": [
+      "/products/tumbled-limestone1.webp",
+      "/products/tumbled-limestone2.webp",
+      "/products/tumbled-limestone3.webp",
+      "/products/tumbled-limestone4.webp"
+    ],
+    "shortDesc": "Softened edges and a naturally aged limestone surface for a rustic feel.",
+    "description": "Tumbled limestone is favored for architectural and decorative uses due to its gentle, earthy hues and traditional appearance. Commonly utilized in flooring, wall coverings, backsplashes, and as ornamental aggregates in gardens and walkways, its appeal is enhanced by the tumbling process. This method not only boosts its aesthetic allure but also preserves its inherent qualities, making it an ideal option for spaces that aim for a rustic yet sophisticated look."
+  },
+  {
+    "id": "tumbled-marble-tile",
+    "name": "Tumbled Marble Tile",
+    "categoryId": "additional-products",
+    "subcategoryId": "tumbled",
+    "category": "Additional Products",
+    "subcategory": "Tumbled",
+    "tags": ["Additional Products", "Tumbled", "Marble"],
+    "image": "/products/tumbled-marble-tile.webp",
+    "images": [
+      "/products/tumbled-marble-tile1.webp",
+      "/products/tumbled-marble-tile2.webp",
+      "/products/tumbled-marble-tile3.webp",
+      "/products/tumbled-marble-tile4.webp"
+    ],
+    "shortDesc": "Antique-style marble tiles with softened corners and a vintage texture.",
+    "description": "Tumbled marble tile is a form of marble that has been processed to have a weathered, rounded look through a tumbling process with water, sand, and small stones. This treatment softens and slightly distresses the marble’s edges and surface, giving it an antique appearance with a matte finish and slightly chipped edges. Unlike polished marble, tumbled marble features a less uniform texture and rustic charm, making it suitable for classic and timeless settings such as bathrooms, kitchens, and living areas. Its textured surface also makes it ideal for non-slip applications like backsplashes, fireplace surrounds, and flooring."
+  },
+  {
+    "id": "tumbled-travertine-tile",
+    "name": "Tumbled Travertine Tile",
+    "categoryId": "additional-products",
+    "subcategoryId": "tumbled",
+    "category": "Additional Products",
+    "subcategory": "Tumbled",
+    "tags": ["Additional Products", "Tumbled", "Travertine"],
+    "image": "/products/tumbled-travertine-tile.webp",
+    "images": [
+      "/products/tumbled-travertine-tile1.webp",
+      "/products/tumbled-travertine-tile2.webp",
+      "/products/tumbled-travertine-tile3.webp",
+      "/products/tumbled-travertine-tile4.webp"
+    ],
+    "shortDesc": "Rustic travertine tile with a soft tumbled finish and natural warmth.",
+    "description": "Tumbled travertine tile is cherished for its rustic and authentic look, characterized by pitted holes and troughs on its surface. Often, these imperfections are deliberately left unfilled to accentuate the stone’s natural charm. Due to their textured surface, these tiles are ideal for areas needing slip resistance, like bathroom floors, garden pathways, and around pools. Additionally, they bring a warm, traditional appeal to both indoor and outdoor environments."
+  },
 
+  {
+    "id": "boulder-stone",
+    "name": "Boulder Stone",
+    "categoryId": "additional-products",
+    "subcategoryId": "boulder-stone",
+    "category": "Additional Products",
+    "subcategory": "Boulder Stone",
+    "tags": ["Additional Products", "Boulder Stone"],
+    "image": "/products/boulder-stone.webp",
+    "images": [
+      "/products/boulder-stone1.webp",
+      "/products/boulder-stone2.webp",
+      "/products/boulder-stone3.webp",
+      "/products/boulder-stone4.webp"
+    ],
+    "shortDesc": "Natural boulder pieces for landscaping, retaining walls, and outdoor features.",
+    "description": "MGT Stone Co offers premium boulder stone products, highly valued for their natural beauty and unique, unshaped form. Ideal for creating stunning monuments, intricate sculptures, and versatile landscaping projects, these boulders add elegance and structure to any design. Exporting internationally, each 20ft container holds 30 to 70 pieces, with a total weight of 24 tons. Harvested from top onyx quarries, our boulders are perfect for artistic and outdoor applications, making MGT Stone Co your trusted partner in quality stone supply."
+  },
+
+  {
+    "id": "bamboo-textured-stone",
+    "name": "Bamboo Textured Stone",
+    "categoryId": "additional-products",
+    "subcategoryId": "textured-stone",
+    "category": "Additional Products",
+    "subcategory": "Textured Stone",
+    "tags": ["Additional Products", "Textured Stone"],
+    "image": "/products/bamboo-textured-stone.webp",
+    "shortDesc": "Linear grooved finish inspired by bamboo texture for modern wall cladding.",
+    "description": "Bamboo Textured Stone features parallel grooves that enhance depth and shadows. Ideal for feature walls, facades, and contemporary interiors where texture becomes part of the design language."
+  },
+  {
+    "id": "cotton-textured-stone",
+    "name": "Cotton Textured Stone",
+    "categoryId": "additional-products",
+    "subcategoryId": "textured-stone",
+    "category": "Additional Products",
+    "subcategory": "Textured Stone",
+    "tags": ["Additional Products", "Textured Stone"],
+    "image": "/products/cotton-textured-stone.webp",
+    "shortDesc": "Soft, fine texture finish for clean architectural surfaces and interiors.",
+    "description": "Cotton Textured Stone provides a subtle tactile surface that works beautifully in minimal interiors. Used for wall cladding, decorative panels, and modern spaces that require elegance without heavy pattern."
+  },
+  {
+    "id": "custom-design-textured-stone",
+    "name": "Custom Design Textured Stone",
+    "categoryId": "additional-products",
+    "subcategoryId": "textured-stone",
+    "category": "Additional Products",
+    "subcategory": "Textured Stone",
+    "tags": ["Additional Products", "Textured Stone", "Custom"],
+    "image": "/products/custom-design-textured-stone.webp",
+    "shortDesc": "Custom texture patterns engineered to match unique architectural concepts.",
+    "description": "Custom Design Textured Stone is produced based on project requirements—pattern, depth, and finish can be adjusted to suit premium interiors and facades. Ideal for designers seeking exclusive surfaces for signature spaces."
+  },
+  {
+    "id": "fluted-textured-stone",
+    "name": "Fluted Textured Stone",
+    "categoryId": "additional-products",
+    "subcategoryId": "textured-stone",
+    "category": "Additional Products",
+    "subcategory": "Textured Stone",
+    "tags": ["Additional Products", "Textured Stone"],
+    "image": "/products/fluted-textured-stone.webp",
+    "shortDesc": "Vertical fluted grooves that add rhythm and depth to walls and facades.",
+    "description": "Fluted Textured Stone introduces architectural movement through consistent grooves. Commonly used in feature walls, reception areas, columns, and facade accents to create a premium, structured appearance."
+  },
+  {
+    "id": "scratched-textured-stone",
+    "name": "Scratched Textured Stone",
+    "categoryId": "additional-products",
+    "subcategoryId": "textured-stone",
+    "category": "Additional Products",
+    "subcategory": "Textured Stone",
+    "tags": ["Additional Products", "Textured Stone"],
+    "image": "/products/scratched-textured-stone.webp",
+    "shortDesc": "Fine scratched finish for a matte, modern, non-reflective stone surface.",
+    "description": "Scratched Textured Stone offers a contemporary matte look with added grip and visual softness. Suitable for wall cladding, facade panels, and modern projects that avoid glossy reflections."
+  },
+
+  {
+    "id": "stone-edge-profile",
+    "name": "Stone Edge Profile",
+    "categoryId": "additional-products",
+    "subcategoryId": "carved-stone",
+    "category": "Additional Products",
+    "subcategory": "Carved Stone",
+    "tags": ["Additional Products", "Carved Stone"],
+    "image": "/products/stone-edge-profile.webp",
+    "images": [
+      "/products/stone-edge-profile1.webp",
+      "/products/stone-edge-profile2.webp",
+      "/products/stone-edge-profile3.webp",
+      "/products/stone-edge-profile4.webp"
+    ],
+    "shortDesc": "Precision carved edge profiles for stairs, frames, countertops, and details.",
+    "description": "Stone Edge Profiles are custom-carved architectural elements used to finish steps, countertops, window frames, and decorative trims. Available in multiple styles to suit classic and modern design requirements."
+  },
+  {
+    "id": "stone-fireplace",
+    "name": "Stone Fireplace",
+    "categoryId": "additional-products",
+    "subcategoryId": "carved-stone",
+    "category": "Additional Products",
+    "subcategory": "Carved Stone",
+    "tags": ["Additional Products", "Carved Stone"],
+    "image": "/products/stone-fireplace.webp",
+    "images": [
+      "/products/stone-fireplace1.webp",
+      "/products/stone-fireplace2.webp",
+      "/products/stone-fireplace3.webp",
+      "/products/stone-fireplace4.webp"
+    ],
+    "shortDesc": "Elegant carved stone fireplace surrounds crafted for luxury interiors.",
+    "description": "Stone Fireplace surrounds elevate living spaces with detailed carving and premium natural stone presence. Designed for high-end villas, hotels, and signature interiors where craftsmanship and material quality are essential."
+  },
+  {
+    "id": "stone-sculpture",
+    "name": "Stone Sculpture",
+    "categoryId": "additional-products",
+    "subcategoryId": "carved-stone",
+    "category": "Additional Products",
+    "subcategory": "Carved Stone",
+    "tags": ["Additional Products", "Carved Stone", "Sculpture"],
+    "image": "/products/stone-sculpture.webp",
+    "images": [
+      "/products/stone-sculpture1.webp",
+      "/products/stone-sculpture2.webp",
+      "/products/stone-sculpture3.webp",
+      "/products/stone-sculpture4.webp"
+    ],
+    "shortDesc": "Custom stone sculpture pieces for artistic interiors and statement spaces.",
+    "description": "Stone Sculpture products are crafted as decorative and artistic elements for lobbies, landscapes, and luxury interiors. Each piece can be tailored in style and size to match architectural themes and design vision."
+  },
+
+  {
+    "id": "granite-countertop",
+    "name": "Granite Countertop",
+    "categoryId": "additional-products",
+    "subcategoryId": "countertop",
+    "category": "Additional Products",
+    "subcategory": "Countertop",
+    "tags": ["Additional Products", "Countertop", "Granite"],
+    "image": "/products/granite-countertop.webp",
+    "images": [
+      "/products/granite-countertop1.webp",
+      "/products/granite-countertop2.webp",
+      "/products/granite-countertop3.webp",
+      "/products/granite-countertop4.webp"
+    ],
+    "shortDesc": "Hardwearing granite countertops built for kitchens and heavy-use surfaces.",
+    "description": "The appeal of granite countertop lies in their natural beauty, with each slab being unique in its coloration, patterns, and slight imperfections. This uniqueness means that no two granite countertops are exactly alike, allowing for personalized and distinctive design choices in home decor. Granite is highly valued for its resistance to heat, scratches, and stains, especially when it is properly sealed. A properly sealed granite countertop can resist most stains and bacteria, making it an ideal surface for kitchens where hygiene and ease of cleaning are important."
+  },
+  {
+    "id": "marble-countertop",
+    "name": "Marble Countertop",
+    "categoryId": "additional-products",
+    "subcategoryId": "countertop",
+    "category": "Additional Products",
+    "subcategory": "Countertop",
+    "tags": ["Additional Products", "Countertop", "Marble"],
+    "image": "/products/marble-countertop.webp",
+    "images": [
+      "/products/marble-countertop1.webp",
+      "/products/marble-countertop2.webp",
+      "/products/marble-countertop3.webp",
+      "/products/marble-countertop4.webp"
+    ],
+    "shortDesc": "Luxury marble countertops with elegant veining and timeless appeal.",
+    "description": "The most beautiful and durable countertop products can be made with different types of Marble. many people choose marble for its unparalleled natural beauty and the sense of luxury it brings to a space. Its cool surface is also highly valued for baking and pastry-making, where temperature control is crucial."
+  },
+  {
+    "id": "onyx-countertop",
+    "name": "Onyx Countertop",
+    "categoryId": "additional-products",
+    "subcategoryId": "countertop",
+    "category": "Additional Products",
+    "subcategory": "Countertop",
+    "tags": ["Additional Products", "Countertop", "Onyx"],
+    "image": "/products/onyx-countertop.webp",
+    "images": [
+      "/products/onyx-countertop1.webp",
+      "/products/onyx-countertop2.webp",
+      "/products/onyx-countertop3.webp",
+      "/products/onyx-countertop4.webp"
+    ],
+    "shortDesc": "Translucent onyx countertops designed for dramatic luxury and backlighting.",
+    "description": "Onyx countertops are made from onyx, a type of crystalline stone. Onyx is known for its unique and striking appearance, characterized by its translucent quality and the presence of parallel bands or layers of color. This layering creates a natural pattern that can be quite beautiful and dramatic, making onyx a popular choice for decorative purposes."
+  },
+
+  {
+    "id": "irregular-cubic-stone",
+    "name": "Irregular Cubic Stone",
+    "categoryId": "additional-products",
+    "subcategoryId": "cubic-stone",
+    "category": "Additional Products",
+    "subcategory": "Cubic Stone",
+    "tags": ["Additional Products", "Cubic Stone"],
+    "image": "/products/irregular-cubic-stone.webp",
+    "images": [
+      "/products/irregular-cubic-stone1.webp",
+      "/products/irregular-cubic-stone2.webp",
+      "/products/irregular-cubic-stone3.webp",
+      "/products/irregular-cubic-stone4.webp"
+    ],
+    "shortDesc": "Natural-look cobblestone paving with irregular edges for rustic projects.",
+    "description": "Cubic stone usually refers to a stone that has a cubic or cuboid shape. It means that the stone has three pairs of equal sides and right angles at each corner. Cubic stones are commonly used in construction and landscaping specially as pavers due to their stability and uniform shape. They can be found in various materials such as granite, marble or travertine."
+  },
+  {
+    "id": "regular-cubic-stone",
+    "name": "Regular Cubic Stone",
+    "categoryId": "additional-products",
+    "subcategoryId": "cubic-stone",
+    "category": "Additional Products",
+    "subcategory": "Cubic Stone",
+    "tags": ["Additional Products", "Cubic Stone"],
+    "image": "/products/regular-cubic-stone.webp",
+    "images": [
+      "/products/regular-cubic-stone1.webp",
+      "/products/regular-cubic-stone2.webp",
+      "/products/regular-cubic-stone3.webp",
+      "/products/regular-cubic-stone4.webp"
+    ],
+    "shortDesc": "Uniform-cut cobblestone paving for clean, structured outdoor layouts.",
+    "description": "Cubic stone usually refers to a stone that has a cubic or cuboid shape. It means that the stone has three pairs of equal sides and right angles at each corner. Cubic stones are commonly used in construction and landscaping specially as pavers due to their stability and uniform shape. They can be found in various materials such as granite, marble or travertine."
+  },
+
+  {
+    "id": "curbstone",
+    "name": "Curbstone",
+    "categoryId": "additional-products",
+    "subcategoryId": "curb-stone",
+    "category": "Additional Products",
+    "subcategory": "Curb Stone",
+    "tags": ["Additional Products", "Curb Stone"],
+    "image": "/products/curbstone.webp",
+    "images": [
+      "/products/curbstone1.webp",
+      "/products/curbstone2.webp",
+      "/products/curbstone3.webp",
+      "/products/curbstone4.webp"
+    ],
+    "shortDesc": "Durable curb stones for landscape borders, roadsides, and paving separation.",
+    "description": "A curbstone, commonly known as a curb, stands as a raised boundary along roads, sidewalks, or pavements. Crafted from sturdy materials like concrete or stone, it fulfills various vital functions: ensuring safety, facilitating drainage, enhancing accessibility, and contributing to aesthetic appeal."
+  },
+
+  {
+    "id": "stone-bathtub",
+    "name": "Stone Bathtub",
+    "categoryId": "additional-products",
+    "subcategoryId": "sink-basin",
+    "category": "Additional Products",
+    "subcategory": "Sink & Basin",
+    "tags": ["Additional Products", "Sink & Basin", "Bathtub"],
+    "image": "/products/stone-bathtub.webp",
+    "images": [
+      "/products/stone-bathtub1.webp",
+      "/products/stone-bathtub2.webp",
+      "/products/stone-bathtub3.webp"
+    ],
+    "shortDesc": "Handcrafted luxury stone bathtub carved from natural blocks.",
+    "description": "A stone bathtub is more than just a bath fixture — it’s a luxury centerpiece that transforms any bathroom into a sanctuary of style and relaxation. Expertly carved from a single block of stone or meticulously crafted from precision-cut slabs, each tub is a work of art. Available in the world’s most sought-after natural stones — including marble, granite, travertine, and onyx — every piece boasts one-of-a-kind colors, striking veining, and rich textures that nature alone can create."
+  },
+  {
+    "id": "stone-sink",
+    "name": "Stone Sink",
+    "categoryId": "additional-products",
+    "subcategoryId": "sink-basin",
+    "category": "Additional Products",
+    "subcategory": "Sink & Basin",
+    "tags": ["Additional Products", "Sink & Basin", "Sink"],
+    "image": "/products/stone-sink.webp",
+    "images": [
+      "/products/stone-sink1.webp",
+      "/products/stone-sink2.webp",
+      "/products/stone-sink3.webp",
+      "/products/stone-sink4.webp"
+    ],
+    "shortDesc": "Natural stone sink designed for premium bathrooms and vanity spaces.",
+    "description": "A stone sink is a basin used for washing hands, dishes, or other objects, which is carved or constructed from natural stone. Similar to stone washbasins, these sinks can be made from various types of stone including marble, onyx, limestone, and travertine, among others. Stone sinks are appreciated for their aesthetic appeal, durability, and the unique character they bring to a space due to the natural variations in the stone’s color, pattern, and texture."
+  },
+  {
+    "id": "stone-vanity-top",
+    "name": "Stone Vanity Top",
+    "categoryId": "additional-products",
+    "subcategoryId": "sink-basin",
+    "category": "Additional Products",
+    "subcategory": "Sink & Basin",
+    "tags": ["Additional Products", "Sink & Basin", "Vanity Top"],
+    "image": "/products/stone-vanity-top.webp",
+    "images": [
+      "/products/stone-vanity-top1.webp",
+      "/products/stone-vanity-top2.webp",
+      "/products/stone-vanity-top3.webp",
+      "/products/stone-vanity-top4.webp"
+    ],
+    "shortDesc": "Stone vanity tops with clean edges and premium finishing for bathrooms.",
+    "description": "A stone vanity top is a type of countertop used in bathrooms, typically as a surface for the sink and vanity area. It is made from natural stone materials such as marble, onyx, or travertine. Stone vanity tops are popular for their durability, resistance to moisture and heat, and the luxurious aesthetic they add to a bathroom."
+  },
+  {
+    "id": "stone-washbasin",
+    "name": "Stone Washbasin",
+    "categoryId": "additional-products",
+    "subcategoryId": "sink-basin",
+    "category": "Additional Products",
+    "subcategory": "Sink & Basin",
+    "tags": ["Additional Products", "Sink & Basin", "Washbasin"],
+    "image": "/products/stone-washbasin.webp",
+    "images": [
+      "/products/stone-washbasin1.webp",
+      "/products/stone-washbasin2.webp",
+      "/products/stone-washbasin3.webp",
+      "/products/stone-washbasin4.webp"
+    ],
+    "shortDesc": "Statement stone washbasin with natural curves and handcrafted character.",
+    "description": "A stone washbasin is a type of sink used in bathrooms, kitchens, or utility rooms that is made from natural stone."
+  },
+
+  {
+    "id": "slate",
+    "name": "Slate",
+    "categoryId": "additional-products",
+    "subcategoryId": "slate",
+    "category": "Additional Products",
+    "subcategory": "Slate",
+    "tags": ["Additional Products", "Slate"],
+    "image": "/products/slate.webp",
+    "images": [
+      "/products/slate1.webp",
+      "/products/slate2.webp",
+      "/products/slate3.webp",
+      "/products/slate4.webp"
+    ],
+    "shortDesc": "Natural slate with layered structure and strong outdoor performance.",
+    "description": "Slate is valued for its strength, texture, and slip resistance. Commonly used for flooring, wall cladding, landscaping, and outdoor projects where durability and natural character are required."
+  },
+
+  {
+    "id": "split-face-stone",
+    "name": "Split Face Stone",
+    "categoryId": "additional-products",
+    "subcategoryId": "split-face",
+    "category": "Additional Products",
+    "subcategory": "Split Face",
+    "tags": ["Additional Products", "Split Face"],
+    "image": "/products/split-face-stone.webp",
+    "images": [
+      "/products/split-face-stone1.webp",
+      "/products/split-face-stone2.webp",
+      "/products/split-face-stone3.webp",
+      "/products/split-face-stone4.webp"
+    ],
+    "shortDesc": "Rough split-face finish for bold texture on walls, facades, and features.",
+    "description": "Split Face Stone creates strong depth and shadow through its naturally broken surface. It’s a popular choice for feature walls, exterior facades, boundary walls, columns, and cladding applications."
+  },
+
+  {
+    "id": "waterjet-medallions",
+    "name": "Waterjet Medallions",
+    "categoryId": "additional-products",
+    "subcategoryId": "waterjet",
+    "category": "Additional Products",
+    "subcategory": "Waterjet",
+    "tags": ["Additional Products", "Waterjet"],
+    "image": "/products/waterjet-medallions.webp",
+    "images": [
+      "/products/waterjet-medallions1.webp",
+      "/products/waterjet-medallions2.webp",
+      "/products/waterjet-medallions3.webp",
+      "/products/waterjet-medallions4.webp"
+    ],
+    "shortDesc": "Decorative stone medallions made with precision waterjet inlays.",
+    "description": "Waterjet cutting technology allows for precise and intricate cuts, making it a popular choice for creating custom designs and patterns in natural stone."
+  },
+  {
+    "id": "waterjet-tile",
+    "name": "Waterjet Tile",
+    "categoryId": "additional-products",
+    "subcategoryId": "waterjet",
+    "category": "Additional Products",
+    "subcategory": "Waterjet",
+    "tags": ["Additional Products", "Waterjet"],
+    "image": "/products/waterjet-tile.webp",
+    "images": [
+      "/products/waterjet-tile1.webp",
+      "/products/waterjet-tile2.webp",
+      "/products/waterjet-tile3.webp",
+      "/products/waterjet-tile4.webp"
+    ],
+    "shortDesc": "Custom waterjet-cut tiles for precision patterns and premium installations.",
+    "description": "Waterjet Tile products are cut using advanced technology to create clean lines and complex shapes. Suitable for luxury flooring, wall panels, artistic borders, and bespoke interior designs that require accuracy and premium finishing."
+  }
+
+
+
+
+      ],
+
+      
+
+      "otherCategoryItems": {
+        "travertine": [],
+        "onyx": [],
+        "limestone": [],
+        "granite": [],
+        "additionalProducts": []
+      }
+    },
+
+    "form": {
+      "kicker": "Send a message",
+      "title": "Request a Quote",
+      "subtitle": "Fill out the form and we’ll get back to you with full details.",
+      "note": "Tip: Add your project location, stone type, and quantity to get a faster quote.",
+      "fields": {
+        "name": "Full Name",
+        "email": "Email Address",
+        "company": "Company",
+        "region": "Region",
+        "message": "Message"
+      },
+      "placeholders": {
+        "name": "Your full name",
+        "email": "you@example.com",
+        "company": "Company name",
+        "region": "Ras Al Khaimah / Dubai / Abu Dhabi...",
+        "message": "Tell us about your project requirements..."
+      },
+      "submit": "Send Message",
+      "sending": "Sending...",
+      "success": "Message sent successfully!"
+    },
+
+    "map": {
+      "kicker": "Location",
+      "title": "Find Us on Map",
+      "address": "UAE – Ras Al Khaimah – Al Qasidaat, S.S.Q Street – Next to Danube",
+      "directions": "Get Directions",
+      "embedUrl": "https://www.google.com/maps?q=Ras+Al+Khaimah+Al+Qasidaat&output=embed",
+      "directionsUrl": "https://www.google.com/maps?q=Ras+Al+Khaimah+Al+Qasidaat"
+    }
+  }
 }

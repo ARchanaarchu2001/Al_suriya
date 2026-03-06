@@ -12,6 +12,7 @@ const BRAND = "#088F8F";
 const NAV_LINKS = [
   { key: "home", to: "/" },
   { key: "about", to: "/about" },
+  { key: "products", to: "/products" },
   { key: "services", to: "/services" },
   { key: "inspiration", to: "/inspiration" },
   { key: "contact", to: "/contact" },

@@ -1,198 +1,460 @@
 {
-  
   "nav": {
     "home": "الرئيسية",
-     "about": "من نحن",
+    "about": "من نحن",
     "products": "المنتجات",
     "services": "الخدمات",
     "inspiration": "الإلهام",
-   
     "contact": "تواصل معنا",
-    "getQuote": "اطلب عرض سعر"
+    "getQuote": "احصل على عرض سعر"
   },
- "productMegaMenu": {
-  "title": "الفئات",
-  "subTitle": "الفئات الفرعية",
-  "viewMore": "عرض المزيد",
-  "categories": [
-    {
-      "id": "marble",
-      "name": "الرخام",
-      "image": "/marble.jpg",
-      "subs": [
-        { "id": "marble-beige", "name": "رخام بيج", "desc": "درجات دافئة، نقوش أنيقة، وتشطيبات فاخرة.", "image": "/images/products/marble-beige.jpg", "link": "/products/marble/beige" },
-        { "id": "marble-black", "name": "رخام أسود", "desc": "حجر جريء وراقي للتصاميم الداخلية الفاخرة.", "image": "/images/products/marble-white.jpg", "link": "/products/marble/black" },
-        { "id": "marble-blue", "name": "رخام أزرق", "desc": "ألوان مميزة مع عروق طبيعية وشخصية فريدة.", "image": "/images/products/marble-white.jpg", "link": "/products/marble/blue" },
-        { "id": "marble-brown", "name": "رخام بني", "desc": "فخامة طبيعية بملمس غني وعمق واضح.", "image": "/images/products/marble-white.jpg", "link": "/products/marble/brown" },
-        { "id": "marble-cream", "name": "رخام كريمي", "desc": "أناقة ناعمة ومحايدة للمساحات الخالدة.", "image": "/images/products/marble-white.jpg", "link": "/products/marble/cream" },
-        { "id": "marble-green", "name": "رخام أخضر", "desc": "عروق خضراء طبيعية لتشطيب لافت.", "image": "/images/products/marble-white.jpg", "link": "/products/marble/green" },
-        { "id": "marble-gray", "name": "رخام رمادي", "desc": "درجات عصرية مع عروق راقية ومتانة عالية.", "image": "/images/products/marble-white.jpg", "link": "/products/marble/gray" },
-        { "id": "marble-orange", "name": "رخام برتقالي", "desc": "حجر دافئ بلمسة جريئة وشخصية مميزة.", "image": "/images/products/marble-white.jpg", "link": "/products/marble/orange" },
-        { "id": "marble-red", "name": "رخام أحمر", "desc": "درجات فاخرة لإطلالات داخلية درامية.", "image": "/images/products/marble-white.jpg", "link": "/products/marble/red" },
-        { "id": "marble-white", "name": "رخام أبيض", "desc": "رخام نقي وفاخر لمساحات أنيقة وخالدة.", "image": "/images/products/marble-white.jpg", "link": "/products/marble/white" },
-        { "id": "marble-yellow", "name": "رخام أصفر", "desc": "دفء ذهبي مع نقوش طبيعية فاخرة.", "image": "/images/products/marble-white.jpg", "link": "/products/marble/yellow" }
-      ]
-    },
-
-    {
-      "id": "travertine",
-      "name": "ترافرتين",
-      "image": "/travertine.jpg",
-      "subs": [
-        { "id": "travertine-beige", "name": "ترافرتين بيج", "desc": "درجات كلاسيكية دافئة للتشطيبات المعمارية.", "image": "/images/products/travertine-silver.jpg", "link": "/products/travertine/beige" },
-        { "id": "travertine-brown", "name": "ترافرتين بني", "desc": "عمق طبيعي مع لمسة فخامة ترابية.", "image": "/images/products/travertine-silver.jpg", "link": "/products/travertine/brown" },
-        { "id": "travertine-cream", "name": "ترافرتين كريمي", "desc": "درجات ناعمة للجدران والأرضيات والكسوة.", "image": "/images/products/travertine-silver.jpg", "link": "/products/travertine/cream" },
-        { "id": "travertine-red", "name": "ترافرتين أحمر", "desc": "ألوان غنية وجريئة لمشاريع التصميم المميزة.", "image": "/images/products/travertine-silver.jpg", "link": "/products/travertine/red" },
-        { "id": "travertine-silver", "name": "ترافرتين فضي", "desc": "درجات باردة مع اختيار فاخر.", "image": "/images/products/travertine-silver.jpg", "link": "/products/travertine/silver" },
-        { "id": "travertine-white", "name": "ترافرتين أبيض", "desc": "حجر مشرق وأنيق للمساحات الراقية.", "image": "/images/products/travertine-silver.jpg", "link": "/products/travertine/white" },
-        { "id": "travertine-yellow", "name": "ترافرتين أصفر", "desc": "درجات ذهبية دافئة بملمس طبيعي مسامي.", "image": "/images/products/travertine-silver.jpg", "link": "/products/travertine/yellow" }
-      ]
-    },
-
-    {
-      "id": "onyx",
-      "name": "أونيكس",
-      "image": "/onyx.jpg",
-      "subs": [
-        { "id": "onyx-blue", "name": "أونيكس أزرق", "desc": "جمال شفاف لافت بدرجات زرقاء باردة.", "image": "/images/products/onyx-green.jpg", "link": "/products/onyx/blue" },
-        { "id": "onyx-brown", "name": "أونيكس بني", "desc": "درجات ترابية غنية مع شفافية طبيعية.", "image": "/images/products/onyx-green.jpg", "link": "/products/onyx/brown" },
-        { "id": "onyx-green", "name": "أونيكس أخضر", "desc": "شفافية طبيعية مع عروق خضراء غنية.", "image": "/images/products/onyx-green.jpg", "link": "/products/onyx/green" },
-        { "id": "onyx-gray", "name": "أونيكس رمادي", "desc": "درجات حيادية عصرية مع عروق فاخرة.", "image": "/images/products/onyx-green.jpg", "link": "/products/onyx/gray" },
-        { "id": "onyx-honey", "name": "أونيكس عسلي", "desc": "توهج ذهبي مثالي للجدران الفاخرة المضيئة.", "image": "/images/products/onyx-green.jpg", "link": "/products/onyx/honey" },
-        { "id": "onyx-multicolor", "name": "أونيكس متعدد الألوان", "desc": "مزيج نابض من الألوان والنقوش الطبيعية.", "image": "/images/products/onyx-green.jpg", "link": "/products/onyx/multicolor" },
-        { "id": "onyx-orange", "name": "أونيكس برتقالي", "desc": "درجات دافئة جريئة بلمسة شفافة فاخرة.", "image": "/images/products/onyx-green.jpg", "link": "/products/onyx/orange" },
-        { "id": "onyx-pink", "name": "أونيكس وردي", "desc": "درجات ناعمة تضيف فخامة وأناقة.", "image": "/images/products/onyx-green.jpg", "link": "/products/onyx/pink" },
-        { "id": "onyx-red", "name": "أونيكس أحمر", "desc": "حجر قوي التأثير للمشاريع الجريئة.", "image": "/images/products/onyx-green.jpg", "link": "/products/onyx/red" },
-        { "id": "onyx-white", "name": "أونيكس أبيض", "desc": "حجر شفاف مشرق لتصاميم الإضاءة الخلفية الفاخرة.", "image": "/images/products/onyx-green.jpg", "link": "/products/onyx/white" }
-      ]
-    },
-
-    {
-      "id": "limestone",
-      "name": "الحجر الجيري",
-      "image": "/limestone.jpg",
-      "subs": [
-        { "id": "limestone-cream", "name": "حجر جيري كريمي", "desc": "حجر ناعم وأنيق للجدران والأرضيات.", "image": "/images/products/limestone-cream.jpg", "link": "/products/limestone/cream" },
-        { "id": "limestone-white", "name": "حجر جيري أبيض", "desc": "تشطيب نظيف ومشرق للعمارة الحديثة.", "image": "/images/products/limestone-cream.jpg", "link": "/products/limestone/white" },
-        { "id": "limestone-grey", "name": "حجر جيري رمادي", "desc": "درجات حيادية مع ملمس طبيعي معاصر.", "image": "/images/products/limestone-cream.jpg", "link": "/products/limestone/grey" }
-      ]
-    },
-
-    {
-      "id": "granite",
-      "name": "الجرانيت",
-      "image": "/granite.jpg",
-      "subs": [
-        { "id": "granite-black", "name": "جرانيت أسود", "desc": "سطح قوي ومتين للمطابخ والمساحات الخارجية.", "image": "/images/products/granite-grey.jpg", "link": "/products/granite/black" },
-        { "id": "granite-blue", "name": "جرانيت أزرق", "desc": "لون مميز مع متانة عالية للاستخدام المكثف.", "image": "/images/products/granite-grey.jpg", "link": "/products/granite/blue" },
-        { "id": "granite-chocolate", "name": "جرانيت شوكولاتة", "desc": "درجات دافئة عميقة مع نسيج فاخر.", "image": "/images/products/granite-grey.jpg", "link": "/products/granite/chocolate" },
-        { "id": "granite-green", "name": "جرانيت أخضر", "desc": "ملمس طبيعي أخضر مع أداء قوي.", "image": "/images/products/granite-grey.jpg", "link": "/products/granite/green" },
-        { "id": "granite-grey", "name": "جرانيت رمادي", "desc": "سطح متين بأداء عالٍ للاستخدام اليومي.", "image": "/images/products/granite-grey.jpg", "link": "/products/granite/grey" },
-        { "id": "granite-orange", "name": "جرانيت برتقالي", "desc": "درجات دافئة لتطبيقات جريئة ومميزة.", "image": "/images/products/granite-grey.jpg", "link": "/products/granite/orange" },
-        { "id": "granite-red", "name": "جرانيت أحمر", "desc": "حجر قوي لإبراز المساحات اللافتة.", "image": "/images/products/granite-grey.jpg", "link": "/products/granite/red" },
-        { "id": "granite-white", "name": "جرانيت أبيض", "desc": "تشطيب فاخر ومشرق مع متانة ممتازة.", "image": "/images/products/granite-grey.jpg", "link": "/products/granite/white" }
-      ]
-    }
-  ]
-}
-
-
-,
-
-  "hero": {
-  "slides": [
-    {
-      "id": "expert",
-      "title": "حلول الرخام والحجر الطبيعي الفاخر في دولة الإمارات",
-      "cta": "احجز عبر واتساب",
-      "ctaLink": "https://wa.me/971566014047?text=مرحباً،%20أرغب%20في%20الاستفسار%20عن%20خدمات%20الرخام",
-      "image": "/assets/hero-1.jpg"
-    },
-    {
-      "id": "quality",
-      "title": "توريد رخام إيطالي وإسباني ورخام مُخصص حسب الطلب",
-      "cta": "احجز عبر واتساب",
-      "ctaLink": "https://wa.me/971566014047?text=مرحباً،%20أرغب%20في%20الاستفسار%20عن%20خدمات%20الرخام",
-      "image": "/assets/hero-2.jpg"
-    },
-    {
-      "id": "support",
-      "title": "تنفيذ وتركيب الرخام للأرضيات والجدران والأسطح",
-      "cta": "احجز عبر واتساب",
-      "ctaLink": "https://wa.me/971566014047?text=مرحباً،%20أرغب%20في%20الاستفسار%20عن%20خدمات%20الرخام",
-      "image": "/assets/hero-3.jpg"
-    },
-    {
-      "id": "emergency",
-      "title": "خبراء رخام موثوقون للمشاريع السكنية والتجارية",
-      "cta": "احجز عبر واتساب",
-      "ctaLink": "https://wa.me/971566014047?text=مرحباً،%20أرغب%20في%20الاستفسار%20عن%20خدمات%20الرخام",
-      "image": "/assets/hero-4.jpg"
-    }
-  ]
-}
-
-,
-
-  "topCategories": {
-    "title": "أهم الفئات",
-    "productsCount": "{{count}} منتجات",
-    "items": [
+  "productMegaMenu": {
+    "title": "الفئات",
+    "subTitle": "الفئات الفرعية",
+    "viewMore": "عرض المزيد",
+    "categories": [
       {
         "id": "marble",
-        "name": "رخام",
+        "name": "الرخام",
         "count": 66,
         "image": "/marble.jpg",
-        "link": "/categories/marble"
+        "subs": [
+          {
+            "id": "marble-beige",
+            "name": "رخام بيج",
+            "count": 3,
+            "desc": "درجات دافئة ونقوش أنيقة وتشطيبات فاخرة.",
+            "image": "/products/marble-beige.jpg",
+            "link": "/products/marble/beige-marble"
+          },
+          {
+            "id": "marble-black",
+            "name": "رخام أسود",
+            "count": 10,
+            "desc": "حجر جريء وراقي للمساحات الداخلية الفاخرة.",
+            "image": "/products/marble-black.jpg",
+            "link": "/products/marble/black-marble"
+          },
+          {
+            "id": "marble-blue",
+            "name": "رخام أزرق",
+            "count": 5,
+            "desc": "تدرجات لافتة مع عروق طبيعية وشخصية مميزة.",
+            "image": "/products/marble-blue.jpg",
+            "link": "/products/marble/blue-marble"
+          },
+          {
+            "id": "marble-brown",
+            "name": "رخام بني",
+            "count": 3,
+            "desc": "فخامة ترابية بملمس غني وعمق واضح.",
+            "image": "/products/marble-brown.jpg",
+            "link": "/products/marble/brown-marble"
+          },
+          {
+            "id": "marble-cream-collection",
+            "name": "مجموعة الرخام الكريمي",
+            "count": 9,
+            "desc": "أناقة حيادية ناعمة لمساحات خالدة.",
+            "image": "/products/marble-cream.jpg",
+            "link": "/products/marble/cream-marble-collection"
+          },
+          {
+            "id": "marble-green",
+            "name": "رخام أخضر",
+            "count": 2,
+            "desc": "عروق خضراء طبيعية تمنح لمسة لافتة.",
+            "image": "/products/marble-green.jpg",
+            "link": "/products/marble/green-marble"
+          },
+          {
+            "id": "marble-grey",
+            "name": "رخام رمادي",
+            "count": 11,
+            "desc": "تدرجات عصرية بعروق راقية ومتانة عالية.",
+            "image": "/products/marble-grey.jpg",
+            "link": "/products/marble/grey-marble"
+          },
+          {
+            "id": "marble-orange",
+            "name": "رخام برتقالي",
+            "count": 1,
+            "desc": "حجر دافئ بجرأة وشخصية قوية.",
+            "image": "/products/marble-orange.jpg",
+            "link": "/products/marble/orange-marble"
+          },
+          {
+            "id": "marble-pink",
+            "name": "رخام وردي",
+            "count": 1,
+            "desc": "درجات وردية ناعمة بعروق طبيعية أنيقة.",
+            "image": "/products/marble-pink.jpg",
+            "link": "/products/marble/pink-marble"
+          },
+          {
+            "id": "marble-red",
+            "name": "رخام أحمر",
+            "count": 4,
+            "desc": "درجات حمراء فاخرة لتصاميم داخلية درامية.",
+            "image": "/products/marble-red.jpg",
+            "link": "/products/marble/red-marble"
+          },
+          {
+            "id": "marble-white",
+            "name": "رخام أبيض",
+            "count": 16,
+            "desc": "رخام نظيف وفاخر لمساحات خالدة.",
+            "image": "/products/marble-white.jpg",
+            "link": "/products/marble/white-marble"
+          },
+          {
+            "id": "marble-yellow",
+            "name": "رخام أصفر",
+            "count": 1,
+            "desc": "دفء ذهبي بنقوش طبيعية فاخرة.",
+            "image": "/products/marble-yellow.jpg",
+            "link": "/products/marble/yellow-marble"
+          }
+        ]
       },
       {
         "id": "travertine",
-        "name": "ترافرتين",
+        "name": "الترافرتين",
         "count": 19,
         "image": "/travertine.jpg",
-        "link": "/categories/travertine"
+        "subs": [
+          {
+            "id": "travertine-beige",
+            "name": "ترافرتين بيج",
+            "count": 2,
+            "desc": "درجات بيج كلاسيكية لتشطيبات معمارية دافئة.",
+            "image": "/images/products/travertine-beige.jpg",
+            "link": "/products/travertine/beige-travertine"
+          },
+          {
+            "id": "travertine-brown",
+            "name": "ترافرتين بني",
+            "count": 4,
+            "desc": "عمق طبيعي ولمسة فخامة ترابية.",
+            "image": "/images/products/travertine-brown.jpg",
+            "link": "/products/travertine/brown-travertine"
+          },
+          {
+            "id": "travertine-cream",
+            "name": "ترافرتين كريمي",
+            "count": 2,
+            "desc": "درجات كريمية ناعمة للجدران والأرضيات والكسوة.",
+            "image": "/images/products/travertine-cream.jpg",
+            "link": "/products/travertine/cream-travertine"
+          },
+          {
+            "id": "travertine-red",
+            "name": "ترافرتين أحمر",
+            "count": 2,
+            "desc": "درجات غنية وجريئة لمشاريع تصميم لافتة.",
+            "image": "/images/products/travertine-red.jpg",
+            "link": "/products/travertine/red-travertine"
+          },
+          {
+            "id": "travertine-silver",
+            "name": "ترافرتين فضي",
+            "count": 6,
+            "desc": "ترافرتين بدرجات باردة مع اختيار فاخر.",
+            "image": "/images/products/travertine-silver.jpg",
+            "link": "/products/travertine/silver-travertine"
+          },
+          {
+            "id": "travertine-white",
+            "name": "ترافرتين أبيض",
+            "count": 2,
+            "desc": "حجر فاتح وأنيق لمساحات بسيطة وفاخرة.",
+            "image": "/images/products/travertine-white.jpg",
+            "link": "/products/travertine/white-travertine"
+          },
+          {
+            "id": "travertine-yellow",
+            "name": "ترافرتين أصفر",
+            "count": 1,
+            "desc": "درجات ذهبية دافئة بملمس مسامي طبيعي.",
+            "image": "/images/products/travertine-yellow.jpg",
+            "link": "/products/travertine/yellow-travertine"
+          }
+        ]
       },
       {
         "id": "onyx",
-        "name": "أونيكس",
-        "count": 24,
+        "name": "الأونيكس",
         "image": "/onyx.jpg",
-        "link": "/categories/onyx"
+        "subs": [
+          {
+            "id": "onyx-blue",
+            "name": "أونيكس أزرق",
+            "desc": "جمال شفاف لافت بدرجات زرقاء باردة.",
+            "image": "/images/products/onyx-green.jpg",
+            "link": "/products/onyx/blue-onyx"
+          },
+          {
+            "id": "onyx-brown",
+            "name": "أونيكس بني",
+            "desc": "درجات ترابية غنية مع شفافية طبيعية.",
+            "image": "/images/products/onyx-green.jpg",
+            "link": "/products/onyx/brown-onyx"
+          },
+          {
+            "id": "onyx-green",
+            "name": "أونيكس أخضر",
+            "desc": "شفافية طبيعية مع عروق خضراء غنية.",
+            "image": "/images/products/onyx-green.jpg",
+            "link": "/products/onyx/green-onyx"
+          },
+          {
+            "id": "onyx-gray",
+            "name": "أونيكس رمادي",
+            "desc": "درجات حيادية عصرية بعروق فاخرة.",
+            "image": "/images/products/onyx-green.jpg",
+            "link": "/products/onyx/gray-onyx"
+          },
+          {
+            "id": "onyx-honey",
+            "name": "أونيكس عسلي",
+            "desc": "توهج عسلي ذهبي مثالي للجدران الفاخرة المضاءة من الخلف.",
+            "image": "/images/products/onyx-green.jpg",
+            "link": "/products/onyx/honey-onyx"
+          },
+          {
+            "id": "onyx-multicolor",
+            "name": "أونيكس متعدد الألوان",
+            "desc": "مزيج نابض من الألوان والنقوش الطبيعية.",
+            "image": "/images/products/onyx-green.jpg",
+            "link": "/products/onyx/multicolor-onyx"
+          },
+          {
+            "id": "onyx-orange",
+            "name": "أونيكس برتقالي",
+            "desc": "درجات دافئة وجريئة مع لمسة شفافة فاخرة.",
+            "image": "/images/products/onyx-green.jpg",
+            "link": "/products/onyx/orange-onyx"
+          },
+          {
+            "id": "onyx-pink",
+            "name": "أونيكس وردي",
+            "desc": "درجات ناعمة وفاخرة لديكورات أنيقة.",
+            "image": "/images/products/onyx-green.jpg",
+            "link": "/products/onyx/pink-onyx"
+          },
+          {
+            "id": "onyx-red",
+            "name": "أونيكس أحمر",
+            "desc": "حجر قوي التأثير لمشاريع تصاميم جريئة.",
+            "image": "/images/products/onyx-green.jpg",
+            "link": "/products/onyx/red-onyx"
+          },
+          {
+            "id": "onyx-white",
+            "name": "أونيكس أبيض",
+            "desc": "حجر شفاف فاتح لتصاميم فاخرة مضاءة من الخلف.",
+            "image": "/images/products/onyx-green.jpg",
+            "link": "/products/onyx/white-onyx"
+          }
+        ]
       },
       {
         "id": "limestone",
-        "name": "حجر جيري",
-        "count": 3,
+        "name": "الحجر الجيري",
         "image": "/limestone.jpg",
-        "link": "/categories/limestone"
+        "subs": [
+          {
+            "id": "limestone-cream",
+            "name": "حجر جيري كريمي",
+            "desc": "حجر ناعم وأنيق للجدران والأرضيات.",
+            "image": "/images/products/limestone-cream.jpg",
+            "link": "/products/limestone/cream-limestone"
+          },
+          {
+            "id": "limestone-white",
+            "name": "حجر جيري أبيض",
+            "desc": "تشطيب نظيف ومشرق للهندسة المعمارية الحديثة.",
+            "image": "/images/products/limestone-cream.jpg",
+            "link": "/products/limestone/white-limestone"
+          },
+          {
+            "id": "limestone-grey",
+            "name": "حجر جيري رمادي",
+            "desc": "درجات حيادية عصرية بملمس طبيعي.",
+            "image": "/images/products/limestone-cream.jpg",
+            "link": "/products/limestone/grey-limestone"
+          }
+        ]
       },
       {
         "id": "granite",
-        "name": "جرانيت",
+        "name": "الجرانيت",
+        "image": "/granite.jpg",
+        "subs": [
+          {
+            "id": "granite-black",
+            "name": "جرانيت أسود",
+            "desc": "سطح قوي وجريء للمطابخ الفاخرة والاستخدام الخارجي.",
+            "image": "/images/products/granite-grey.jpg",
+            "link": "/products/granite/black-granite"
+          },
+          {
+            "id": "granite-blue",
+            "name": "جرانيت أزرق",
+            "desc": "درجة مميزة بمتانة عالية للاستخدام الشاق.",
+            "image": "/images/products/granite-grey.jpg",
+            "link": "/products/granite/blue-granite"
+          },
+          {
+            "id": "granite-chocolate",
+            "name": "جرانيت شوكولاتة",
+            "desc": "درجات دافئة عميقة بحبيبات فاخرة.",
+            "image": "/images/products/granite-grey.jpg",
+            "link": "/products/granite/chocolate-granite"
+          },
+          {
+            "id": "granite-green",
+            "name": "جرانيت أخضر",
+            "desc": "ملمس أخضر طبيعي مع أداء قوي.",
+            "image": "/images/products/granite-grey.jpg",
+            "link": "/products/granite/green-granite"
+          },
+          {
+            "id": "granite-grey",
+            "name": "جرانيت رمادي",
+            "desc": "سطح متين بأداء قوي.",
+            "image": "/images/products/granite-grey.jpg",
+            "link": "/products/granite/grey-granite"
+          },
+          {
+            "id": "granite-orange",
+            "name": "جرانيت برتقالي",
+            "desc": "درجات دافئة لتطبيقات جريئة وفريدة.",
+            "image": "/images/products/granite-grey.jpg",
+            "link": "/products/granite/orange-granite"
+          },
+          {
+            "id": "granite-red",
+            "name": "جرانيت أحمر",
+            "desc": "حجر قوي التأثير للمساحات اللافتة.",
+            "image": "/images/products/granite-grey.jpg",
+            "link": "/products/granite/red-granite"
+          },
+          {
+            "id": "granite-white",
+            "name": "جرانيت أبيض",
+            "desc": "تشطيب فاتح فاخر بمتانة ممتازة.",
+            "image": "/images/products/granite-grey.jpg",
+            "link": "/products/granite/white-granite"
+          }
+        ]
+      }
+    ]
+  },
+  "hero": {
+    "slides": [
+      {
+        "id": "expert",
+        "title": "حلول رخام وحجر طبيعي فاخرة في الإمارات",
+        "cta": "احجز عبر واتساب",
+        "ctaLink": "https://wa.me/971566014047?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20marble%20services",
+        "image": "/assets/hero-1.jpg"
+      },
+      {
+        "id": "quality",
+        "title": "توريد رخام إيطالي وإسباني ورخام حسب الطلب",
+        "cta": "احجز عبر واتساب",
+        "ctaLink": "https://wa.me/971566014047?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20marble%20services",
+        "image": "/assets/hero-2.jpg"
+      },
+      {
+        "id": "support",
+        "title": "تركيب الرخام للأرضيات والجدران والكاونترات",
+        "cta": "احجز عبر واتساب",
+        "ctaLink": "https://wa.me/971566014047?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20marble%20services",
+        "image": "/assets/hero-3.jpg"
+      },
+      {
+        "id": "emergency",
+        "title": "خبراء رخام موثوقون للمشاريع السكنية والتجارية",
+        "cta": "احجز عبر واتساب",
+        "ctaLink": "https://wa.me/971566014047?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20marble%20services",
+        "image": "/assets/hero-4.jpg"
+      }
+    ]
+  },
+  "topCategories": {
+    "title": "أهم الفئات",
+    "subtitle": "استكشف أشهر مجموعات الأحجار لدينا.",
+    "explore": "استكشف",
+    "productsCount": "{{count}} منتج",
+    "productsCountShort": "{{count}}",
+    "items": [
+      {
+        "id": "marble",
+        "name": "الرخام",
+        "count": 66,
+        "image": "/marble.jpg",
+        "link": "/products/marble"
+      },
+      {
+        "id": "travertine",
+        "name": "الترافرتين",
+        "count": 19,
+        "image": "/travertine.jpg",
+        "link": "/products/travertine"
+      },
+      {
+        "id": "onyx",
+        "name": "الأونيكس",
+        "count": 24,
+        "image": "/onyx.jpg",
+        "link": "/products/onyx"
+      },
+      {
+        "id": "limestone",
+        "name": "الحجر الجيري",
+        "count": 3,
+        "image": "/limestone.jpg",
+        "link": "/products/limestone"
+      },
+      {
+        "id": "granite",
+        "name": "الجرانيت",
         "count": 12,
         "image": "/granite.jpg",
-        "link": "/categories/granite"
+        "link": "/products/granite"
       }
     ]
   },
   "aboutWelcome": {
-    "kicker": "مرحباً بك في",
-    "title": "السورية للحجر الطبيعي والرخام",
-    "badge": "خبراء الأحجار الطبيعية",
-    "description": "نوفّر أحجاراً طبيعية عالية الجودة بمعايير تصنيع حديثة وتسليم موثوق. من الاختيار حتى التشطيب، ندعم المهندسين والمقاولين وأصحاب المنازل بخدمة احترافية ومواد ممتازة.",
+    "kicker": "مرحبًا بكم في",
+    "title": "ALSURIYA",
+    "badge": "خبراء أحجار موثوقون",
+    "description": "نقوم بتوريد الأحجار الطبيعية الفاخرة وفق معايير معالجة حديثة وتسليم موثوق. من الاختيار إلى التشطيب، يدعم فريقنا المعماريين والمقاولين وأصحاب المنازل بمواد عالية الجودة وخدمة احترافية.",
     "image": "/welcome.jpg",
-    "highlights": ["رخام", "ترافرتين", "أونيكس", "جرانيت"],
+    "highlights": [
+      "الرخام",
+      "الترافرتين",
+      "الأونيكس",
+      "الجرانيت"
+    ],
     "stats": [
-      { "value": "+20 سنة", "label": "خبرة في المجال" },
-      { "value": "+50 مشروع", "label": "أعمال مكتملة" }
+      {
+        "value": "20+ سنة",
+        "label": "خبرة في المجال"
+      },
+      {
+        "value": "50+ مشروع",
+        "label": "أعمال مكتملة"
+      }
     ],
     "primaryCta": "اقرأ المزيد",
     "primaryLink": "/about",
-    "secondaryCta": "اطلب عرض سعر",
+    "secondaryCta": "احصل على عرض سعر",
     "secondaryLink": "/contact"
-  }
-,
- "stoneProducts": {
+  },
+  "stoneProducts": {
     "title": "المنتجات",
     "loginToSeePrices": "سجّل الدخول لعرض الأسعار",
     "readMore": "اقرأ المزيد",
@@ -200,10 +462,10 @@
       "all": "المنتجات",
       "new": "منتجات جديدة",
       "top": "أفضل المنتجات",
-      "best": "الأكثر مبيعاً"
+      "best": "الأكثر مبيعًا"
     },
     "actions": {
-      "wishlist": "إضافة للمفضلة",
+      "wishlist": "أضف إلى المفضلة",
       "view": "عرض سريع",
       "compare": "مقارنة"
     },
@@ -214,38 +476,48 @@
       {
         "id": "p1",
         "name": "ترافرتين عاجي",
-        "tags": ["ترافرتين", "ترافرتين كريمي", "كل المنتجات"],
+        "tags": [
+          "الترافرتين",
+          "ترافرتين كريمي",
+          "جميع المنتجات"
+        ],
         "badge": "new",
         "image": "/ivory-travertine.jpg",
-        "description": "اكتشف الترافرتين العاجي — حجر طبيعي بلون كريمي راقٍ يناسب الواجهات والديكورات الداخلية.",
+        "description": "اكتشف الترافرتين العاجي — حجر طبيعي بدرجات كريمية راقية مثالي للديكورات الداخلية والواجهات الأنيقة.",
         "link": "/products/ivory-travertine"
       },
       {
         "id": "p2",
         "name": "أونيكس أبيض تيفاني",
-        "tags": ["أونيكس", "أونيكس أبيض", "كل المنتجات"],
+        "tags": [
+          "الأونيكس",
+          "أونيكس أبيض",
+          "جميع المنتجات"
+        ],
         "image": "/tiffany-white-onyx.jpg",
-        "description": "أونيكس أبيض لامع بحركة ناعمة وتشطيب فاخر — مثالي للجدران المميزة والمساحات الراقية.",
+        "description": "أونيكس أبيض مضيء بحركة ناعمة وتشطيب فاخر — مثالي للجدران المميزة والمساحات الراقية.",
         "link": "/products/tiffany-white-onyx"
       },
       {
         "id": "p3",
-        "name": "ترافرتين أبيض سوبر",
-        "tags": ["ترافرتين", "ترافرتين أبيض", "كل المنتجات"],
+        "name": "ترافرتين سوبر وايت",
+        "tags": [
+          "الترافرتين",
+          "ترافرتين أبيض",
+          "جميع المنتجات"
+        ],
         "image": "/super-white-travertine.jpg",
-        "description": "ترافرتين أبيض سوبر بدرجات فاتحة وملمس بسيط — مناسب للتصاميم الحديثة والنظيفة.",
+        "description": "يقدم ترافرتين سوبر وايت درجات فاتحة مع ملمس خفيف — مناسب لمشاريع التصميم الحديثة والنظيفة.",
         "link": "/products/super-white-travertine"
       }
     ]
   },
-
-  
   "inspiration": {
     "title": "الإلهام",
-    "subtitle": "عالم مستوحى من الجودة الاستثنائية والتصميم الراقي لمنتجات الأحجار الطبيعية.",
+    "subtitle": "عالم مستوحى من الجودة الاستثنائية وتصميم منتجاتنا الحجرية.",
     "viewMore": "عرض المزيد",
     "pageTitle": "معرض الإلهام",
-    "pageSubtitle": "تصفّح أفكار المشاريع والتصاميم الداخلية باستخدام أحجار طبيعية فاخرة.",
+    "pageSubtitle": "تصفح مشاريعنا وأفكار الديكور باستخدام الأحجار الطبيعية الفاخرة.",
     "filters": {
       "all": "الكل"
     },
@@ -257,456 +529,1848 @@
       {
         "id": "i1",
         "src": "/assets/inspiration1.jpg",
-        "label": "تصميم غرفة معيشة بترافرتين دافئ",
-        "tags": ["ترافرتين", "غرفة معيشة"],
-        "caption": "ملمس دافئ مع أثاث عصري أنيق."
+        "label": "معيشة دافئة بالترافرتين",
+        "tags": [
+          "الترافرتين",
+          "غرفة المعيشة"
+        ],
+        "caption": "ملمس دافئ مع أثاث عصري نظيف."
       },
       {
         "id": "i2",
         "src": "/assets/inspiration2.jpg",
-        "label": "ردهة فاخرة بالرخام",
-        "tags": ["رخام", "ردهة"],
-        "caption": "لمسة رخامية فاخرة لمدخل مميز."
+        "label": "رخام فاخر لردهة",
+        "tags": [
+          "الرخام",
+          "الردهة"
+        ],
+        "caption": "لمسة رخام فاخرة لمداخل مميزة."
       },
       {
         "id": "i3",
         "src": "/assets/inspiration3.jpg",
-        "label": "جدار مميز بالأونيكس",
-        "tags": ["أونيكس", "جدار مميز"],
-        "caption": "أونيكس بإضاءة خلفية لمساحات راقية."
+        "label": "جدار مميز من الأونيكس",
+        "tags": [
+          "الأونيكس",
+          "جدار مميز"
+        ],
+        "caption": "أونيكس مضاء من الخلف لديكورات راقية."
       },
       {
         "id": "i4",
         "src": "/assets/inspiration4.jpg",
-        "label": "فكرة حمام بالحجر الطبيعي",
-        "tags": ["حمام", "حجر جيري"],
-        "caption": "ألوان هادئة لحمام مريح."
+        "label": "تصميم حمّام بالحجر",
+        "tags": [
+          "حمّام",
+          "الحجر الجيري"
+        ],
+        "caption": "درجات ناعمة لمساحات حمّام هادئة."
       },
       {
         "id": "i5",
         "src": "/assets/inspiration5.jpg",
         "label": "لمسة حجر أخضر",
-        "tags": ["أونيكس", "مطبخ"],
-        "caption": "لون أخضر جريء للمطابخ الحديثة."
+        "tags": [
+          "الأونيكس",
+          "المطبخ"
+        ],
+        "caption": "درجة خضراء جريئة لمطابخ عصرية."
       },
       {
         "id": "i6",
         "src": "/assets/inspiration6.jpg",
         "label": "رخام أسود كلاسيكي",
-        "tags": ["رخام", "كلاسيكي"],
-        "caption": "تباين قوي مع رخام أسود فاخر."
+        "tags": [
+          "الرخام",
+          "كلاسيكي"
+        ],
+        "caption": "ديكور رخامي أسود بتباين قوي."
       },
       {
         "id": "i7",
         "src": "/assets/inspiration7.jpg",
-        "label": "تصميم حجر مخطط",
-        "tags": ["جرانيت", "جدار مميز"],
-        "caption": "نقش مخطط يعطي طابعاً فاخراً."
+        "label": "تصميم حجر بخطوط",
+        "tags": [
+          "الجرانيت",
+          "جدار مميز"
+        ],
+        "caption": "أنماط مخططة لتصميم فاخر."
       },
       {
         "id": "i8",
         "src": "/assets/inspiration8.jpg",
         "label": "درج عصري",
-        "tags": ["رخام", "درج"],
-        "caption": "تصميم بسيط مع تشطيب رخام."
+        "tags": [
+          "الرخام",
+          "السلالم"
+        ],
+        "caption": "درج بسيط بلمسة رخامية."
+      },
+      {
+        "id": "i7",
+        "src": "/assets/inspiration9.jpg",
+        "label": "تصميم حجر بخطوط",
+        "tags": [
+          "الجرانيت",
+          "جدار مميز"
+        ],
+        "caption": "أنماط مخططة لتصميم فاخر."
+      },
+      {
+        "id": "i8",
+        "src": "/assets/inspiration10.jpg",
+        "label": "درج عصري",
+        "tags": [
+          "الرخام",
+          "السلالم"
+        ],
+        "caption": "درج بسيط بلمسة رخامية."
       }
     ]
   },
-  
   "blog": {
-  "title": "مدونتنا",
-  "readMore": "اقرأ المزيد",
-  "viewAll": "عرض جميع المقالات",
-  "share": "مشاركة",
-  "copied": "تم نسخ الرابط!",
-  "prev": "السابق",
-  "next": "التالي",
-  "items": [
-    {
-      "id": "b1",
-      "title": "ترافرتين إيران: مقدمة سريعة عن أهم أنواعه وتشكيلاته",
-      "excerpt": "تعرّف على أشهر أنواع الترافرتين الإيراني، خصائص كل نوع، وأفضل استخداماته في مشاريع التصميم.",
-      "image": "/assets/blog1.jpg",
-      "link": "/blog/iran-travertine-introduction",
-      "shareUrl": "https://example.com/blog/iran-travertine-introduction",
-      "date": { "day": "01", "month": "فبر" }
-    },
-    {
-      "id": "b2",
-      "title": "رخام كلود وايت: عندما يلتقي لون PANTONE 11-4201 Cloud Dancer بالحجر الطبيعي",
-      "excerpt": "كيف ينسجم رخام كلود وايت مع توجهات الألوان الحديثة ولماذا يُعد خياراً مثالياً للتصميم الداخلي المعاصر.",
-      "image": "/assets/blog2.jpg",
-      "link": "/blog/cloud-white-marble-pantone",
-      "shareUrl": "https://example.com/blog/cloud-white-marble-pantone",
-      "date": { "day": "28", "month": "ديس" }
-    },
-    {
-      "id": "b3",
-      "title": "السورية في 2025: النمو، الدروس، وما القادم",
-      "excerpt": "نظرة سريعة على أبرز محطاتنا، إنجازاتنا مع العملاء، وخططنا القادمة لخدمة السوق بشكل أفضل.",
-      "image": "/assets/blog3.jpg",
-      "link": "/blog/Alsuriya-2025-growth-lessons",
-      "shareUrl": "https://example.com/blog/Alsuriya-2025-growth-lessons",
-      "date": { "day": "17", "month": "ديس" }
-    },
-    {
-      "id": "b4",
-      "title": "كيف تختار تشطيب الحجر المناسب لمشروعك",
-      "excerpt": "مصقول، مطفي، مفروش، أم بملمس جلدي؟ دليل مبسّط لاختيار التشطيب الأنسب حسب الاستخدام والطابع.",
-      "image": "/images/blog/b4.jpg",
-      "link": "/blog/choose-stone-finish",
-      "date": { "day": "06", "month": "ينا" }
-    }
-  ]
-}
-,
-
-  
-  
- "footerSimple": {
-  "company": "السورية للحجر الطبيعي والرخام",
-  "tagline": "مورد الحجر الطبيعي الفاخر",
-
-  "linksTitle": "روابط سريعة",
-  "links": {
-    "about": "من نحن",
-    "products": "المنتجات",
-    "inspiration": "الإلهام",
-    "contact": "اتصل بنا"
+    "title": "مدونتنا",
+    "readMore": "اقرأ المزيد",
+    "viewAll": "عرض جميع المقالات",
+    "share": "مشاركة",
+    "copied": "تم نسخ الرابط!",
+    "prev": "السابق",
+    "next": "التالي",
+    "items": [
+      {
+        "id": "b1",
+        "title": "ترافرتين إيران: مقدمة سريعة عن أنواعه الرئيسية وتنوعاته",
+        "excerpt": "تعرّف على أشهر أنواع الترافرتين الإيراني وخصائصه وأفضل استخداماته في المشاريع التصميمية.",
+        "image": "/assets/blog1.jpg",
+        "link": "/blog/iran-travertine-introduction",
+        "shareUrl": "https://example.com/blog/iran-travertine-introduction",
+        "date": {
+          "day": "01",
+          "month": "FEB"
+        }
+      },
+      {
+        "id": "b2",
+        "title": "رخام كلود وايت: إحضار PANTONE 11-4201 Cloud Dancer إلى الحجر الطبيعي",
+        "excerpt": "كيف ينسجم رخام كلود وايت مع اتجاهات الألوان الحديثة ولماذا يُعد خيارًا مفضلًا للتصميم الداخلي المعاصر.",
+        "image": "/assets/blog2.jpg",
+        "link": "/blog/cloud-white-marble-pantone",
+        "shareUrl": "https://example.com/blog/cloud-white-marble-pantone",
+        "date": {
+          "day": "28",
+          "month": "DEC"
+        }
+      },
+      {
+        "id": "b3",
+        "title": "السورية في 2025: نمو ودروس وما القادم",
+        "excerpt": "نظرة سريعة على أهم إنجازاتنا ونجاحاتنا مع العملاء وما نقوم ببنائه لخدمة السوق بشكل أفضل.",
+        "image": "/assets/blog3.jpg",
+        "link": "/blog/Alsuriya-2025-growth-lessons",
+        "shareUrl": "https://example.com/blog/Alsuriya-2025-growth-lessons",
+        "date": {
+          "day": "17",
+          "month": "DEC"
+        }
+      },
+      {
+        "id": "b4",
+        "title": "كيف تختار تشطيب الحجر المناسب لمشروعك",
+        "excerpt": "مصقول أم مطفي أم مُفرش أم بملمس جلدي؟ دليل بسيط لاختيار التشطيب الأنسب حسب الاستخدام والطابع.",
+        "image": "/images/blog/b4.jpg",
+        "link": "/blog/choose-stone-finish",
+        "date": {
+          "day": "06",
+          "month": "JAN"
+        }
+      }
+    ]
   },
-
-  "contactTitle": "التواصل",
-
-  "managementLabel": "الإدارة",
-  "managementPhone": "+971 56 273 4445",
-
-  "salesLabel": "المبيعات",
-  "salesPhones": ["+971 52 487 0338", "+971 52 595 2675"],
-
-  "addressLabel": "العنوان",
-  "addressLines": [
-    "الإمارات العربية المتحدة - رأس الخيمة - القصيدات",
-    "شارع S.S.Q - بجوار دانوب"
-  ],
-
-  "emailLabel": "البريد الإلكتروني",
-  "email": "aalsiraj@janasham.com",
-  "emailValue": "aalsiraj@janasham.com",
-
-  "cta": "إرسال بريد إلكتروني →",
-  "copyright": "© 2025 السورية للحجر الطبيعي والرخام. جميع الحقوق محفوظة.",
-  "made": "تم التصميم بواسطة",
-  "brand": "السورية"
-}
-
-,
-
-
+  "footerSimple": {
+    "company": "شركة السورية للأحجار",
+    "tagline": "مورد أحجار طبيعية فاخرة",
+    "linksTitle": "روابط سريعة",
+    "links": {
+      "about": "من نحن",
+      "products": "المنتجات",
+      "inspiration": "الإلهام",
+      "contact": "تواصل معنا"
+    },
+    "contactTitle": "تواصل",
+    "managementLabel": "الإدارة",
+    "managementPhone": "+971 56 273 4445",
+    "salesLabel": "المبيعات",
+    "salesPhones": [
+      "+971 52 487 0338",
+      "+971 52 595 2675"
+    ],
+    "addressLabel": "العنوان",
+    "addressLines": [
+      "الإمارات - رأس الخيمة - القصيدات",
+      "شارع S.S.Q - بجانب دانوب"
+    ],
+    "emailLabel": "البريد الإلكتروني",
+    "email": "aalsiraj@janasham.com",
+    "emailValue": "aalsiraj@janasham.com",
+    "cta": "إرسال بريد →",
+    "copyright": "© 2025 شركة السورية للأحجار. جميع الحقوق محفوظة.",
+    "made": "تم التصميم بـ",
+    "brand": "السورية"
+  },
   "aboutIntroStats": {
     "kicker": "من نحن",
-    "title": "أحجار طبيعية فاخرة بثقة عالمية",
-    "description": "نقوم بتوريد وتسليم رخام وترافرتين وأونيكس بجودة عالية — مع فرز دقيق، قص احترافي، وتغليف جاهز للتصدير.",
-    "tags": { "quality": "رقابة جودة", "export": "تصدير عالمي", "custom": "مقاسات حسب الطلب" },
+    "title": "حجر طبيعي فاخر… موثوق عالميًا",
+    "description": "نقوم بتوريد وتسليم رخام وترافرتين وأونيكس وغيرها بجودة عالية — مع تصنيف ثابت وقصّ دقيق وتغليف جاهز للتصدير.",
+    "tags": {
+      "quality": "مراقبة الجودة",
+      "export": "تصدير عالمي",
+      "custom": "مقاسات حسب الطلب"
+    },
     "stats": [
-      { "value": "2004", "label": "تأسست", "hint": "خبرة طويلة في المجال" },
-      { "value": "+60", "label": "دولة", "hint": "وجهات تصدير حول العالم" },
-      { "value": "+100", "label": "نوع حجر", "hint": "تشكيلات وتشطيبات متنوعة" },
-      { "value": "24/7", "label": "دعم", "hint": "استجابة سريعة ومتابعة" }
+      {
+        "value": "2004",
+        "label": "تأسست",
+        "hint": "سنوات من الخبرة في المجال"
+      },
+      {
+        "value": "60+",
+        "label": "دولة",
+        "hint": "وجهات تصدير حول العالم"
+      },
+      {
+        "value": "100+",
+        "label": "نوع حجر",
+        "hint": "تشكيلة وتشطيبات متنوعة"
+      },
+      {
+        "value": "24/7",
+        "label": "دعم",
+        "hint": "استجابة سريعة وإرشاد"
+      }
     ]
   },
   "missionVision": {
     "title": "الرسالة والرؤية",
-    "subtitle": "قيم واضحة تقود الجودة والخدمة.",
+    "subtitle": "قيم واضحة تقود جودة منتجاتنا وخدمتنا.",
     "missionTitle": "رسالتنا",
-    "missionText": "تقديم أحجار طبيعية فاخرة بمعايير جودة شفافة وتسليم موثوق لكل مشروع.",
+    "missionText": "تقديم حجر طبيعي فاخر بمعايير جودة واضحة ووفاء موثوق بكل مشروع.",
     "visionTitle": "رؤيتنا",
-    "visionText": "أن نكون الشريك العالمي الأكثر موثوقية من خلال دمج التقنية الحديثة مع الحرفية."
+    "visionText": "أن نكون الشريك الحجري الأكثر ثقة عالميًا عبر الجمع بين التقنية الحديثة والحِرفة."
   },
   "whyChoose": {
     "title": "لماذا تختارنا",
-    "subtitle": "جودة، موثوقية، وتصدير سلس.",
+    "subtitle": "جودة، موثوقية، وعملية تصدير سلسة.",
     "items": [
-      { "title": "اختيار فاخر", "text": "أحجار مختارة بعناية وبمستوى ثابت." },
-      { "title": "جودة موثوقة", "text": "فحص دقيق لضمان مطابقة المواصفات." },
-      { "title": "توصيل عالمي", "text": "تغليف جاهز للتصدير وشحن موثوق." },
-      { "title": "تصنيع حسب الطلب", "text": "قص وتشطيب ومقاسات حسب المتطلبات." }
+      {
+        "title": "اختيارات فاخرة",
+        "text": "أحجار مختارة بعناية بتصنيف متسق."
+      },
+      {
+        "title": "جودة موثوقة",
+        "text": "عملية فحص أولاً لتلبية معايير المشروع."
+      },
+      {
+        "title": "تسليم عالمي",
+        "text": "تغليف جاهز للتصدير وشحن موثوق."
+      },
+      {
+        "title": "تصنيع حسب الطلب",
+        "text": "قص وتشطيب وتحديد مقاسات وفق المتطلبات."
+      }
     ]
   },
   "aboutSplit": {
-    "kicker": "مرحباً بكم في",
+    "kicker": "مرحبًا بكم في",
     "title": "شركة أحجار طبيعية مبنية على الجودة",
-    "text": "من المحجر إلى التشطيب والتوزيع، نضمن أحجاراً فاخرة تناسب المشاريع الواقعية بشكل مثالي.",
+    "text": "من المحجر إلى التشطيب والتوزيع، تضمن عملياتنا حجرًا فاخرًا يتألق في المشاريع الواقعية.",
     "image": "/assets/about-image.jpg",
     "button": "اقرأ المزيد",
     "buttonLink": "/about"
   },
   "aboutCta": {
-    "title": "تحتاج عرض سعر لمشروعك؟",
+    "title": "هل تحتاج عرض سعر لمشروعك؟",
     "text": "أرسل متطلباتك وسنرد عليك بأفضل الخيارات والأسعار.",
-    "primary": "اطلب عرض سعر",
+    "primary": "احصل على عرض سعر",
     "primaryLink": "/contact",
     "secondary": "عرض المنتجات",
     "secondaryLink": "/products"
   },
   "servicesPage": {
-    "sectionLabel": "الخدمة",
+    "sectionLabel": "خدمة",
     "intro": {
       "title": "خدمات السورية: ماذا يمكننا أن نقدم؟",
-      "description": "نقدم دعماً متكاملاً — من اختيار الحجر المناسب إلى التخطيط واللوجستيات والتنسيق لضمان تنفيذ سلس للمشروع.",
+      "description": "نقدم دعمًا متكاملًا—من اختيار الحجر المناسب إلى التخطيط واللوجستيات والتنسيق في الموقع لضمان تسليم سلس للمشروع.",
       "bullets": [
-        "استشارات احترافية لاختيار المنتج المناسب",
-        "خدمات التصميم المعماري والتخطيط",
-        "تقديم أفضل حلول النقل المثالية",
-        "تنظيم زيارات لمقالع ومصانع السورية"
+        "استشارات احترافية لاختيار المنتجات",
+        "خدمات التصميم والتخطيط المعماري",
+        "توفير أفضل حلول النقل المثلى",
+        "تنظيم جولات لزيارة محاجر ومصانع السورية"
       ]
     },
     "sections": [
       {
         "id": "advisory",
-        "title": "استشارات احترافية لاختيار المنتج",
-        "subtitle": "تشمل الاستشارة لاختيار المنتج ما يلي:",
+        "title": "استشارات احترافية لاختيار المنتجات",
+        "subtitle": "تشمل الاستشارة لاختيار المنتج:",
         "image": "/assets/service1.jpg",
         "bullets": [
           "تحليل وإدارة ميزانيات العملاء",
           "استشارة لاختيار المنتج المناسب",
-          "استشارة لاختيار اللون والتصميم",
+          "استشارة لاختيار الألوان والتصميم",
           "استشارة لاختيار المقاسات المناسبة",
           "تقديم تحليل مناسب لدعم اتخاذ القرار"
         ],
-        "ctaText": "اطلب استشارة",
+        "ctaText": "طلب استشارة",
         "ctaLink": "/contact"
       },
       {
         "id": "design-planning",
-        "title": "خدمات التصميم المعماري والتخطيط",
-        "subtitle": "تشمل خدمات التصميم والرسم ما يلي:",
+        "title": "خدمات التصميم والتخطيط المعماري",
+        "subtitle": "تشمل خدمات التصميم والرسم:",
         "image": "/assets/service2.jpg",
         "bullets": [
-          "تقديم جميع أنواع المخططات للمرحلة الأولى والثانية",
-          "تقديم مخططات ثلاثية الأبعاد للبناء",
-          "تقديم مخططات الواجهات الكلاسيكية والرومانية",
-          "تقديم مخططات الواجهات الحديثة والمختلطة",
-          "عرض مخططات حديثة ومختلطة لجميع أجزاء المبنى",
-          "تقديم خطط القص واختيار المقاسات وفقاً للمشروع لتقليل تكاليف العملاء"
+          "توفير جميع أنواع المخططات للمرحلة الأولى والثانية",
+          "توفير مخططات ثلاثية الأبعاد للبناء",
+          "توفير مخططات الواجهات الكلاسيكية والرومانية",
+          "توفير مخططات الواجهات الحديثة والمختلطة",
+          "تقديم مخططات حديثة ومختلطة لجميع أجزاء المبنى",
+          "توفير مخططات قص وتحديد مقاسات وفق المشروع لتقليل تكاليف العملاء"
         ],
         "ctaText": "تواصل مع فريقنا",
         "ctaLink": "/contact"
       },
       {
         "id": "transport",
-        "title": "تقديم أفضل حلول النقل المثالية",
-        "subtitle": "يشمل إنشاء أفضل الطرق ووسائل النقل ما يلي:",
+        "title": "توفير أفضل حلول النقل المثلى",
+        "subtitle": "إنشاء أفضل طرق ومسارات النقل يشمل:",
         "image": "/assets/service3.jpg",
         "bullets": [
           "اختيار أفضل وسيلة نقل من حيث التكلفة والوقت والسلامة",
-          "توفير طرق متعددة لنقل البضائع",
+          "تقديم طرق متعددة لنقل البضائع",
           "شحن البضائع إلى أي مكان في العالم دون قيود",
-          "الشحن من موانئ متعددة تشمل إيران والإمارات وتركيا والصين",
-          "توفير جميع المستندات المطلوبة بدقة"
+          "شحنات من عدة موانئ منشأ تشمل إيران والإمارات وتركيا والصين",
+          "توفير جميع الوثائق المطلوبة بدقة"
         ],
         "ctaText": "احصل على خطة شحن",
         "ctaLink": "/contact"
       },
       {
         "id": "tours",
-        "title": "تنظيم زيارات لمقالع ومصانع السورية",
-        "subtitle": "تشمل الزيارات لمقالعنا ومصانعنا ما يلي:",
-        "image":"/assets/service4.jpg",
+        "title": "تنظيم جولات لزيارة محاجر ومصانع السورية",
+        "subtitle": "تنظيم الجولات يشمل:",
+        "image": "/assets/service4.jpg",
         "bullets": [
-          "تخطيط وتنظيم جدول الزيارة",
+          "تخطيط الجدول الزمني",
           "حجز الفندق والإقامة",
-          "حجز تذاكر الطيران أو توفير سيارة للتنقل",
-          "استخراج تأشيرة الدخول",
-          "خدمات الاستقبال والتوصيل من/إلى المطار"
+          "حجز تذكرة طيران أو تخصيص سيارة للتنقل",
+          "الحصول على تأشيرة دخول",
+          "خدمات الاستقبال من المطار"
         ],
         "ctaText": "احجز زيارة",
         "ctaLink": "/contact"
       }
     ]
-  }
-,
-  
-  "products": {
-    "badge": "المنتجات",
-    "title": "جميع المنتجات",
-    "sidebarTitle": "فئات المنتجات",
-    "sidebarHint": "اختر فئة لتصفية المنتجات",
-    "all": "كل المنتجات",
-    "search": "ابحث عن المنتجات...",
-    "showing": "عرض",
-    "results": "نتائج",
-    "empty": "لا توجد منتجات مطابقة.",
-    "sort": {
-      "default": "الترتيب الافتراضي",
-      "az": "الاسم من أ إلى ي",
-      "za": "الاسم من ي إلى أ"
+  },
+  "contact": {
+    "hero": {
+      "kicker": "تواصل معنا",
+      "title": "لنتحدث عن",
+      "titleAccent": "مشروعك القادم",
+      "subtitle": "شارك متطلباتك وسيرد فريقنا بسرعة بالحل المناسب.",
+      "cardTitle": "استجابة سريعة",
+      "badge": "دعم 24/7",
+      "cardText": "عادةً نرد خلال بضع ساعات في أيام العمل. للطلبات العاجلة، يرجى الاتصال أو مراسلتنا عبر واتساب.",
+      "actions": [
+        {
+          "id": "a1",
+          "label": "اتصل الآن",
+          "href": "tel:+971000000000",
+          "icon": "phone",
+          "variant": "primary"
+        },
+        {
+          "id": "a2",
+          "label": "راسلنا عبر البريد",
+          "href": "mailto:info@example.com",
+          "icon": "email",
+          "variant": "outline"
+        },
+        {
+          "id": "a3",
+          "label": "الحصول على الاتجاهات",
+          "href": "https://maps.google.com",
+          "icon": "map",
+          "variant": "outline",
+          "target": "_blank"
+        }
+      ]
     },
-    "items": [
+    "cards": [
       {
-        "id": "marble-beige",
-        "name": "رخام بيج",
-        "category": "رخام",
-        "subcategory": "رخام بيج",
-        "image": "/images/products/marble-beige.jpg",
-        "shortDesc": "ألوان دافئة ونقوش أنيقة وتشطيبات فاخرة.",
-        "description": "الرخام البيج يتميز بدرجات طبيعية دافئة مع تعرّقات أنيقة، مناسب للأرضيات والجدران والأسطح الداخلية الفاخرة."
-      },
-      {
-        "id": "marble-black",
-        "name": "رخام أسود",
-        "category": "رخام",
-        "subcategory": "رخام أسود",
-        "image": "/images/products/marble-white.jpg",
-        "shortDesc": "حجر فاخر بطابع جريء وأنيق.",
-        "description": "الرخام الأسود يمنح لمسة درامية فاخرة بتدرجات عميقة وتعرّقات مميزة، مثالي للجدران البارزة والمشاريع الراقية."
-      },
-      {
-        "id": "travertine-silver",
-        "name": "ترافرتين فضي",
-        "category": "ترافرتين",
-        "subcategory": "ترافرتين فضي",
-        "image": "/images/products/travertine-silver.jpg",
-        "shortDesc": "ترافرتين بلون عصري بملمس طبيعي.",
-        "description": "الترافرتين الفضي يتميز بخطوط طبيعية ولمسة حديثة، مناسب للواجهات والكسوة والتشطيبات المعمارية."
-      },
-      {
-        "id": "onyx-green",
-        "name": "أونيكس أخضر",
-        "category": "أونيكس",
-        "subcategory": "أونيكس أخضر",
-        "image": "/images/products/onyx-green.jpg",
-        "shortDesc": "شفافية طبيعية مع عروق خضراء فاخرة.",
-        "description": "الأونيكس الأخضر حجر شفاف فاخر مثالي للجدران المضاءة والديكورات الداخلية المميزة."
-      },
-      {
-        "id": "limestone-cream",
-        "name": "حجر جيري كريمي",
-        "category": "حجر جيري",
-        "subcategory": "حجر جيري كريمي",
-        "image": "/images/products/limestone-cream.jpg",
-        "shortDesc": "حجر ناعم وأنيق للجدران والأرضيات.",
-        "description": "الحجر الجيري الكريمي يمنح مظهراً هادئاً وطبيعياً مناسباً للجدران والأرضيات والكسوة الخارجية."
-      },
-      {
-        "id": "granite-black",
-        "name": "جرانيت أسود",
-        "category": "جرانيت",
-        "subcategory": "جرانيت أسود",
-        "image": "/images/products/granite-grey.jpg",
-        "shortDesc": "سطح قوي ومتين للمطابخ والمساحات الخارجية.",
-        "description": "الجرانيت الأسود يتميز بالقوة ومقاومة الحرارة والخدش، مثالي لأسطح المطابخ والاستخدامات الخارجية."
-      }
-    ]
-  }
-
-
-
-,
-
-  
-"contact": {
-  "hero": {
-    "kicker": "اتصل بنا",
-    "title": "لنتحدث عن",
-    "titleAccent": "مشروعك القادم",
-    "subtitle": "شاركنا متطلباتك وسيقوم فريقنا بالرد عليك سريعاً بأفضل الحلول المناسبة.",
-    "cardTitle": "استجابة سريعة",
-    "badge": "دعم على مدار الساعة",
-    "cardText": "نرد عادة خلال ساعات قليلة في أيام العمل. للحالات العاجلة، يرجى الاتصال أو التواصل عبر واتساب.",
-    "actions": [
-      {
-        "id": "a1",
-        "label": "اتصل الآن",
-        "href": "tel:+971000000000",
+        "id": "c1",
         "icon": "phone",
-        "variant": "primary"
+        "title": "الهاتف",
+        "text": "+971 00 000 0000",
+        "cta": "اتصل الآن",
+        "href": "tel:+971000000000"
       },
       {
-        "id": "a2",
-        "label": "راسلنا عبر البريد",
-        "href": "mailto:info@example.com",
+        "id": "c2",
         "icon": "email",
-        "variant": "outline"
+        "title": "البريد الإلكتروني",
+        "text": "info@example.com",
+        "cta": "إرسال بريد",
+        "href": "mailto:info@example.com"
       },
       {
-        "id": "a3",
-        "label": "احصل على الاتجاهات",
-        "href": "https://maps.google.com",
-        "icon": "map",
-        "variant": "outline",
-        "target": "_blank"
+        "id": "c3",
+        "icon": "location",
+        "title": "المكتب",
+        "text": "الإمارات – رأس الخيمة – القصيدات، شارع S.S.Q – بجانب دانوب",
+        "cta": "فتح الخريطة"
+      },
+      {
+        "id": "c4",
+        "icon": "hours",
+        "title": "ساعات العمل",
+        "text": "الإثنين – السبت: 9:00 صباحًا – 6:00 مساءً",
+        "cta": "متاح اليوم"
       }
-    ]
-  },
-
-  "cards": [
-    {
-      "id": "c1",
-      "icon": "phone",
-      "title": "الهاتف",
-      "text": "+971 00 000 0000",
-      "cta": "اتصل الآن",
-      "href": "tel:+971000000000"
+    ],
+    "products": {
+      "badge": "المنتجات",
+      "title": "جميع المنتجات",
+      "sidebarTitle": "فئات المنتجات",
+      "sidebarHint": "اختر فئة للتصفية.",
+      "all": "جميع المنتجات",
+      "search": "ابحث عن منتجات...",
+      "showing": "عرض",
+      "results": "نتائج",
+      "empty": "لا توجد منتجات مطابقة لهذا الفلتر.",
+      "sort": {
+        "default": "الترتيب الافتراضي",
+        "az": "الاسم: من أ إلى ي",
+        "za": "الاسم: من ي إلى أ"
+      },
+      "sidebarCategories": [
+        {
+          "id": "all-product",
+          "name": "جميع المنتجات",
+          "count": 128
+        },
+        {
+          "id": "marble",
+          "name": "الرخام",
+          "count": 66,
+          "children": [
+            {
+              "id": "marble-beige",
+              "name": "رخام بيج",
+              "count": 3
+            },
+            {
+              "id": "marble-black",
+              "name": "رخام أسود",
+              "count": 10
+            },
+            {
+              "id": "marble-blue",
+              "name": "رخام أزرق",
+              "count": 5
+            },
+            {
+              "id": "marble-brown",
+              "name": "رخام بني",
+              "count": 3
+            },
+            {
+              "id": "marble-cream-collection",
+              "name": "مجموعة الرخام الكريمي",
+              "count": 9
+            },
+            {
+              "id": "marble-green",
+              "name": "رخام أخضر",
+              "count": 2
+            },
+            {
+              "id": "marble-grey",
+              "name": "رخام رمادي",
+              "count": 11
+            },
+            {
+              "id": "marble-orange",
+              "name": "رخام برتقالي",
+              "count": 1
+            },
+            {
+              "id": "marble-pink",
+              "name": "رخام وردي",
+              "count": 1
+            },
+            {
+              "id": "marble-red",
+              "name": "رخام أحمر",
+              "count": 4
+            },
+            {
+              "id": "marble-white",
+              "name": "رخام أبيض",
+              "count": 16
+            },
+            {
+              "id": "marble-yellow",
+              "name": "رخام أصفر",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "travertine",
+          "name": "الترافرتين",
+          "count": 19,
+          "children": [
+            {
+              "id": "travertine-beige",
+              "name": "ترافرتين بيج",
+              "count": 2
+            },
+            {
+              "id": "travertine-brown",
+              "name": "ترافرتين بني",
+              "count": 4
+            },
+            {
+              "id": "travertine-cream",
+              "name": "ترافرتين كريمي",
+              "count": 2
+            },
+            {
+              "id": "travertine-red",
+              "name": "ترافرتين أحمر",
+              "count": 2
+            },
+            {
+              "id": "travertine-silver",
+              "name": "ترافرتين فضي",
+              "count": 6
+            },
+            {
+              "id": "travertine-white",
+              "name": "ترافرتين أبيض",
+              "count": 2
+            },
+            {
+              "id": "travertine-yellow",
+              "name": "ترافرتين أصفر",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "onyx",
+          "name": "الأونيكس",
+          "count": 24,
+          "children": [
+            {
+              "id": "onyx-blue",
+              "name": "أونيكس أزرق",
+              "count": 0
+            },
+            {
+              "id": "onyx-brown",
+              "name": "أونيكس بني",
+              "count": 0
+            },
+            {
+              "id": "onyx-green",
+              "name": "أونيكس أخضر",
+              "count": 0
+            },
+            {
+              "id": "onyx-gray",
+              "name": "أونيكس رمادي",
+              "count": 0
+            },
+            {
+              "id": "onyx-honey",
+              "name": "أونيكس عسلي",
+              "count": 0
+            },
+            {
+              "id": "onyx-multicolor",
+              "name": "أونيكس متعدد الألوان",
+              "count": 0
+            },
+            {
+              "id": "onyx-orange",
+              "name": "أونيكس برتقالي",
+              "count": 0
+            },
+            {
+              "id": "onyx-pink",
+              "name": "أونيكس وردي",
+              "count": 0
+            },
+            {
+              "id": "onyx-red",
+              "name": "أونيكس أحمر",
+              "count": 0
+            },
+            {
+              "id": "onyx-white",
+              "name": "أونيكس أبيض",
+              "count": 0
+            }
+          ]
+        },
+        {
+          "id": "limestone",
+          "name": "الحجر الجيري",
+          "count": 3,
+          "children": [
+            {
+              "id": "limestone-cream",
+              "name": "حجر جيري كريمي",
+              "count": 1
+            },
+            {
+              "id": "limestone-white",
+              "name": "حجر جيري أبيض",
+              "count": 1
+            },
+            {
+              "id": "limestone-grey",
+              "name": "حجر جيري رمادي",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "id": "granite",
+          "name": "الجرانيت",
+          "count": 12,
+          "children": [
+            {
+              "id": "granite-black",
+              "name": "جرانيت أسود",
+              "count": 0
+            },
+            {
+              "id": "granite-blue",
+              "name": "جرانيت أزرق",
+              "count": 0
+            },
+            {
+              "id": "granite-chocolate",
+              "name": "جرانيت شوكولاتة",
+              "count": 0
+            },
+            {
+              "id": "granite-green",
+              "name": "جرانيت أخضر",
+              "count": 0
+            },
+            {
+              "id": "granite-grey",
+              "name": "جرانيت رمادي",
+              "count": 0
+            },
+            {
+              "id": "granite-orange",
+              "name": "جرانيت برتقالي",
+              "count": 0
+            },
+            {
+              "id": "granite-red",
+              "name": "جرانيت أحمر",
+              "count": 0
+            },
+            {
+              "id": "granite-white",
+              "name": "جرانيت أبيض",
+              "count": 0
+            }
+          ]
+        },
+        {
+          "id": "additional-products",
+          "name": "منتجات إضافية",
+          "count": 29,
+          "children": []
+        }
+      ],
+      "items": [
+        {
+          "id": "pietra-grey-marble",
+          "name": "رخام بيترا غراي",
+          "category": "الرخام",
+          "subcategory": "رخام رمادي",
+          "image": "/products/pietra-grey-marble.webp",
+          "images": [
+            "/products/pietra-grey-marble1.webp",
+            "/products/pietra-grey-marble2.webp",
+            "/products/pietra-grey-marble3.webp",
+            "/products/pietra-grey-marble4.webp"
+          ],
+          "shortDesc": "درجة رمادي داكن مع عروق واضحة.",
+          "description": "رخام بيترا غراي، رخام إيراني مميز ولافت، يتميز بخلفية رمادية مائلة للسواد مع عروق بيضاء سميكة ورفيعة تمنحه مظهرًا أنيقًا وهادئًا. يُعد من أقدم أحجار البناء في إيران، وقد اكتُشف محجره قبل نحو 50 عامًا في منطقة لاشاتور بمحافظة أصفهان. ويحمل اسمه العالمي \"Pietra Grey\" أصلًا إيطاليًا مستوحى من حجر Pietra الشهير في إيطاليا.",
+          "categoryId": "marble",
+          "subcategoryId": "marble-grey"
+        },
+        {
+          "id": "royal-black-marble",
+          "name": "رخام رويال بلاك",
+          "category": "الرخام",
+          "subcategory": "رخام أسود",
+          "image": "/products/royal-black-marble.webp",
+          "images": [
+            "/products/royal-black-marble1.webp",
+            "/products/royal-black-marble2.webp",
+            "/products/royal-black-marble3.webp",
+            "/products/royal-black-marble4.webp"
+          ],
+          "shortDesc": "حجر أسود جريء بتباين قوي.",
+          "description": "رخام رويال بلاك، المُستخرج حصريًا من محجر شركة MGT في إيران، يتميز بخلفية سوداء شديدة العمق مع عروق ونقاط بيضاء غير منتظمة تشبه النجوم المتناثرة. هذا التأثير البصري الفريد يمنح إحساسًا بسماء ليلية مرصعة، ويذكّرنا بأن النجوم تلمع أكثر في أعماق السماء السوداء!",
+          "categoryId": "marble",
+          "subcategoryId": "marble-black"
+        },
+        {
+          "id": "cloud-pure-white-marble",
+          "name": "رخام كلود بيور وايت",
+          "category": "الرخام",
+          "subcategory": "رخام أبيض",
+          "image": "/products/cloud-white-marble.webp",
+          "images": [
+            "/products/cloud-white-marble1.jpg",
+            "/products/cloud-white-marble2.jpg",
+            "/products/cloud-white-marble3.jpg",
+            "/products/cloud-white-marble4.webp"
+          ],
+          "shortDesc": "مظهر أبيض ناعم لمساحات خالدة.",
+          "description": "حيث تلتقي النقاء مع الكمال: رخام كلود بيور وايت يُعد من أفخم أنواع الرخام الخالي من العروق تقريبًا، ويتميز بلونه الأبيض الصافي وظلال رمادية ناعمة تشبه الغيوم. يتم استخراجه حصريًا من محجر شركة MGT في إيران، ليمنح أناقة خالدة وتنوعًا كبيرًا لأي مشروع معماري أو تصميم داخلي.",
+          "categoryId": "marble",
+          "subcategoryId": "marble-white"
+        },
+        {
+          "id": "venus-white-marble",
+          "name": "رخام فينوس وايت",
+          "category": "الرخام",
+          "subcategory": "رخام أبيض",
+          "image": "/products/venus-white-marble.webp",
+          "images": [
+            "/products/venus-white-marble1.webp",
+            "/products/venus-white-marble2.webp",
+            "/products/venus-white-marble3.webp",
+            "/products/venus-white-marble4.webp"
+          ],
+          "shortDesc": "سطح أبيض لامع بملمس لطيف.",
+          "description": "رخام Thassos White وMugla White وVietnam White هي أسماء شهيرة ضمن فئة الرخام الأبيض الصافي. وبجانب رخامنا الأبيض المميز مثل Cloud White وPersian Carrara وIce White، نقدم لكم لأول مرة رخامًا فارسيًا أبيض صافيًا باسم Venus White Marble.",
+          "categoryId": "marble",
+          "subcategoryId": "marble-white"
+        },
+        {
+          "id": "glory-white-marble",
+          "name": "رخام غلوري وايت",
+          "category": "الرخام",
+          "subcategory": "رخام أبيض",
+          "image": "/products/glory-white-marble.webp",
+          "images": [
+            "/products/glory-white-marble1.webp",
+            "/products/glory-white-marble2.webp",
+            "/products/glory-white-marble3.webp",
+            "/products/glory-white-marble4.webp"
+          ],
+          "shortDesc": "أبيض نقي مع عروق خطية لافتة.",
+          "description": "رخام غلوري وايت يتميز بخلفية بيضاء ناصعة مع عروق داكنة قوية، ويمنح شفافية تشبه الأونيكس الأبيض. يُستخرج من محاجر إيران الغنية في فارس، وهو مناسب لصناعة مساحات أنيقة وهادئة داخليًا وخارجيًا.",
+          "categoryId": "marble",
+          "subcategoryId": "marble-white"
+        },
+        {
+          "id": "marjan-silver-travertine",
+          "name": "ترافرتين مارجان الفضي",
+          "category": "ترافرتين",
+          "subcategory": "ترافرتين فضي",
+          "image": "/products/marjan-silver-travertine.webp",
+          "images": [
+            "/products/marjan-silver-travertine1.webp",
+            "/products/marjan-silver-travertine2.webp",
+            "/products/marjan-silver-travertine3.webp",
+            "/products/marjan-silver-travertine4.webp"
+          ],
+          "shortDesc": "طبقات فضية رمادية بعمق طبيعي.",
+          "description": "يستمر الطراز المعماري الحديث في اعتماد درجات الرمادي والفضي كعنصر أساسي في التصميم المعاصر. يُعد الترافرتين الفضي من أكثر أنواع الأحجار الطبيعية الإيرانية تصديراً، مما يعكس الطلب العالمي الكبير عليه. نركز هنا على ترافرتين مارجان الفضي — حجر رمادي فاتح فاخر يُعتبر الخيار الرائد في فئته حول العالم.",
+          "categoryId": "travertine",
+          "subcategoryId": "travertine-silver"
+        },
+        {
+          "id": "hesar-titanium-travertine",
+          "name": "ترافرتين هسار تيتانيوم",
+          "category": "ترافرتين",
+          "subcategory": "ترافرتين فضي",
+          "image": "/products/hesar-titanium-travertine.webp",
+          "images": [
+            "/products/hesar-titanium-travertine1.webp",
+            "/products/hesar-titanium-travertine2.webp",
+            "/products/hesar-titanium-travertine3.webp",
+            "/products/hesar-titanium-travertine4.webp"
+          ],
+          "shortDesc": "لون تيتانيوم عميق مع تموجات قوية.",
+          "description": "تُعرف إيران بأنها أغنى مصدر للترافرتين في العالم. ويُعد ترافرتين هسار تيتانيوم، المستخرج حصرياً من هذه المنطقة، من أكثر الأنواع تميزاً ضمن فئة الترافرتين الفضي الفارسي.",
+          "categoryId": "travertine",
+          "subcategoryId": "travertine-silver"
+        },
+        {
+          "id": "hesar-black-travertine",
+          "name": "ترافرتين هسار الأسود",
+          "category": "ترافرتين",
+          "subcategory": "ترافرتين فضي",
+          "tags": [
+            "ترافرتين",
+            "ترافرتين فضي",
+            "جميع المنتجات"
+          ],
+          "badge": "hot",
+          "image": "/products/hesar-black-travertine.webp",
+          "images": [
+            "/products/hesar-black-travertine1.webp",
+            "/products/hesar-black-travertine2.webp",
+            "/products/hesar-black-travertine3.webp",
+            "/products/hesar-black-travertine4.webp"
+          ],
+          "shortDesc": "طبقات داكنة عميقة بدرجات فضي-أسود فاخرة.",
+          "description": "يُعد الترافرتين الأسود من أكثر أنواع الترافرتين الإيراني طلباً، ويُستخدم بكثرة في المشاريع الزخرفية والمعمارية. واستجابةً لطلب العملاء، افتتحت شركة مارجان ستون محجرها الحصري للترافرتين الأسود في مدينة تكاب عام 2020، مما أتاح إنتاج هذا الحجر المميز بكميات كبيرة.",
+          "categoryId": "travertine",
+          "subcategoryId": "travertine-silver"
+        },
+        {
+          "id": "dark-silver-travertine",
+          "name": "ترافرتين فضي داكن",
+          "category": "ترافرتين",
+          "subcategory": "ترافرتين فضي",
+          "tags": [
+            "ترافرتين",
+            "ترافرتين فضي",
+            "جميع المنتجات"
+          ],
+          "image": "/products/dark-silver-travertine.webp",
+          "images": [
+            "/products/dark-silver-travertine1.webp",
+            "/products/dark-silver-travertine2.webp",
+            "/products/dark-silver-travertine3.webp",
+            "/products/dark-silver-travertine4.webp"
+          ],
+          "shortDesc": "طبقات فضية داكنة بحركة أفقية طبيعية.",
+          "description": "يتميز الترافرتين الفضي الداكن بملمس مسامي أنيق، ويُستخدم على نطاق واسع في البناء للمنازل والمكاتب والمستشفيات والمعابد والمسابح والمجمعات السكنية. يُستخدم غالباً في التطبيقات الداخلية مثل تغطية الجدران، أسطح المطابخ، الأرضيات، كما أنه مناسب للاستخدام الخارجي بفضل متانته في الظروف الجوية القاسية.",
+          "categoryId": "travertine",
+          "subcategoryId": "travertine-silver"
+        },
+        {
+          "id": "marjan-silver-travertine",
+          "name": "ترافرتين مارجان الفضي",
+          "category": "ترافرتين",
+          "subcategory": "ترافرتين فضي",
+          "image": "/products/marjan-silver-travertine.webp",
+          "images": [
+            "/products/marjan-silver-travertine1.webp",
+            "/products/marjan-silver-travertine2.webp",
+            "/products/marjan-silver-travertine3.webp",
+            "/products/marjan-silver-travertine4.webp"
+          ],
+          "shortDesc": "طبقات فضية رمادية بعمق طبيعي.",
+          "description": "يستمر الطراز المعماري الحديث في اعتماد درجات الرمادي والفضي كعنصر أساسي في التصميم المعاصر. ويُعد الترافرتين الفضي من أكثر أنواع الأحجار الطبيعية الإيرانية تصديراً، ما يعكس الطلب العالمي الكبير عليه. نركز هنا على ترافرتين مارجان الفضي — حجر رمادي فاتح فاخر يُعرف عالمياً كخيار رائد ضمن فئته.",
+          "categoryId": "travertine",
+          "subcategoryId": "travertine-silver"
+        },
+        {
+          "id": "hesar-titanium-travertine",
+          "name": "ترافرتين هسار تيتانيوم",
+          "category": "ترافرتين",
+          "subcategory": "ترافرتين فضي",
+          "image": "/products/hesar-titanium-travertine.webp",
+          "images": [
+            "/products/hesar-titanium-travertine1.webp",
+            "/products/hesar-titanium-travertine2.webp",
+            "/products/hesar-titanium-travertine3.webp",
+            "/products/hesar-titanium-travertine4.webp"
+          ],
+          "shortDesc": "تيتانيوم داكن مائل للبني مع تموجات قوية.",
+          "description": "تُعرف إيران بأنها من أغنى مناطق العالم بالترافرتين. ويُعد ترافرتين هسار تيتانيوم، المستخرج حصرياً من هذه المنطقة، واحداً من أكثر أنواع الترافرتين الفضي الفارسي تميزاً وفخامة.",
+          "categoryId": "travertine",
+          "subcategoryId": "travertine-silver"
+        },
+        {
+          "id": "hesar-black-travertine",
+          "name": "ترافرتين هسار الأسود",
+          "category": "ترافرتين",
+          "subcategory": "ترافرتين فضي",
+          "tags": [
+            "ترافرتين",
+            "ترافرتين فضي",
+            "جميع المنتجات"
+          ],
+          "badge": "hot",
+          "image": "/products/hesar-black-travertine.webp",
+          "images": [
+            "/products/hesar-black-travertine1.webp",
+            "/products/hesar-black-travertine2.webp",
+            "/products/hesar-black-travertine3.webp",
+            "/products/hesar-black-travertine4.webp"
+          ],
+          "shortDesc": "تموجات داكنة عميقة بدرجات فضي-أسود فاخرة.",
+          "description": "يُعد الترافرتين الأسود من أكثر أنواع الترافرتين الإيراني طلباً، ويُفضّل لاستخدامه في المشاريع الزخرفية والمعمارية. واستجابةً لاحتياج السوق، افتتحت شركة مارجان ستون محجرها الحصري للترافرتين الأسود في مدينة تكاب عام 2020، مما جعل الإنتاج الكمي لهذا الحجر المميز أمراً ممكناً بالكامل.",
+          "categoryId": "travertine",
+          "subcategoryId": "travertine-silver"
+        },
+        {
+          "id": "dark-silver-travertine",
+          "name": "ترافرتين فضي داكن",
+          "category": "ترافرتين",
+          "subcategory": "ترافرتين فضي",
+          "tags": [
+            "ترافرتين",
+            "ترافرتين فضي",
+            "جميع المنتجات"
+          ],
+          "image": "/products/dark-silver-travertine.webp",
+          "images": [
+            "/products/dark-silver-travertine1.webp",
+            "/products/dark-silver-travertine2.webp",
+            "/products/dark-silver-travertine3.webp",
+            "/products/dark-silver-travertine4.webp"
+          ],
+          "shortDesc": "طبقات فضية داكنة بحركة أفقية طبيعية.",
+          "description": "الترافرتين الفضي الداكن بدرجته الأنيقة يتميز بملمس مسامي، ويُستخدم على نطاق واسع في البناء للمنازل والمكاتب والمستشفيات والمعابد والمسابح والمرافق المختلفة. يُستخدم غالباً داخلياً لتكسية الجدران، أسطح المطابخ، الأرضيات والبلاطات، كما يناسب الاستخدام الخارجي بفضل متانته الممتازة في الظروف الجوية القاسية.",
+          "categoryId": "travertine",
+          "subcategoryId": "travertine-silver"
+        },
+        {
+          "id": "grey-travertine",
+          "name": "ترافرتين رمادي",
+          "category": "ترافرتين",
+          "subcategory": "ترافرتين فضي",
+          "tags": [
+            "ترافرتين",
+            "ترافرتين فضي",
+            "جميع المنتجات"
+          ],
+          "image": "/products/grey-travertine.webp",
+          "images": [
+            "/products/grey-travertine1.webp",
+            "/products/grey-travertine2.webp",
+            "/products/grey-travertine3.webp",
+            "/products/grey-travertine4.webp"
+          ],
+          "shortDesc": "درجة رمادية أنيقة مع طبقات ناعمة.",
+          "description": "يشتهر الترافرتين الرمادي بمزيجه الفريد من درجات الفضي والرمادي والأبيض التي تضيف فخامة وأناقة للمساحات. يُستخرج من محاجر كاشان الشهيرة في وسط إيران، ويتميز بمظهر نظيف وخالٍ من العروق الذهبية أو البنية، مما يجعله خياراً مفضلاً للتصاميم الحديثة. يتوفر بتشطيبات متعددة مثل المصقول والمطفأ والمفروش والمعتق، وهو مناسب للألواح والبلاط والإنترلوك.",
+          "categoryId": "travertine",
+          "subcategoryId": "travertine-silver"
+        },
+        {
+          "id": "silver-gold-travertine",
+          "name": "ترافرتين فضي ذهبي",
+          "category": "ترافرتين",
+          "subcategory": "ترافرتين فضي",
+          "tags": [
+            "ترافرتين",
+            "ترافرتين فضي",
+            "جميع المنتجات"
+          ],
+          "image": "/products/silver-gold-travertine.webp",
+          "images": [
+            "/products/silver-gold-travertine1.webp",
+            "/products/silver-gold-travertine2.webp",
+            "/products/silver-gold-travertine3.webp",
+            "/products/silver-gold-travertine4.webp"
+          ],
+          "shortDesc": "قاعدة فضية مع تموجات دافئة ذهبية-بنية.",
+          "description": "ترافرتين فضي ذهبي هو حجر طبيعي مميز يجمع بين درجات الفضي والذهبي ليمنح مظهراً ملفتاً. يُستخرج من إيران ويُعرف أيضاً باسم ترافرتين آذرشهر الفضي، ويأتي بتدرجات فضية ضمن أنماط متموجة تناسب مختلف أنماط التصميم داخلياً وخارجياً.",
+          "categoryId": "travertine",
+          "subcategoryId": "travertine-silver"
+        },
+        {
+          "id": "maran-white-travertine",
+          "name": "ترافرتين ماران الأبيض",
+          "category": "ترافرتين",
+          "subcategory": "ترافرتين أبيض",
+          "image": "/products/maran-white-travertine.webp",
+          "images": [
+            "/products/maran-white-travertine1.webp",
+            "/products/maran-white-travertine2.webp",
+            "/products/maran-white-travertine3.webp",
+            "/products/maran-white-travertine4.webp"
+          ],
+          "shortDesc": "لون أبيض ناعم بملمس نظيف ومتماسك.",
+          "description": "يتميز ترافرتين ماران الأبيض بلونه الأبيض الصافي وبنيته المتماسكة مع قلة الفجوات السطحية، مما يعزز من متانته. هذا الحجر الطبيعي الفاخر مثالي للاستخدام الداخلي والخارجي، ومناسب لمختلف الظروف المناخية، ويُعد خياراً ممتازاً للمشاريع المعمارية الراقية.",
+          "categoryId": "travertine",
+          "subcategoryId": "travertine-white"
+        },
+        {
+          "id": "gold-travertine",
+          "name": "ترافرتين ذهبي",
+          "category": "ترافرتين",
+          "subcategory": "ترافرتين أصفر",
+          "tags": [
+            "ترافرتين",
+            "ترافرتين أصفر",
+            "جميع المنتجات"
+          ],
+          "image": "/products/gold-travertine.webp",
+          "images": [
+            "/products/gold-travertine1.webp",
+            "/products/gold-travertine2.webp",
+            "/products/gold-travertine3.webp",
+            "/products/gold-travertine4.webp"
+          ],
+          "shortDesc": "درجة صفراء ذهبية بطبقات طبيعية ناعمة.",
+          "description": "يُستخدم بلاط الترافرتين الأصفر غالباً للواجهات والممرات ومداخل السيارات ودرجات المسابح والسلالم الخارجية وأرضيات المسابح والحمامات. ويُعد ترافرتين جيالو من الأنواع المحبوبة جداً للمسابح والممرات والجامعات والمباني الكبيرة بفضل لونه الأصفر الناري الذي يمنح المكان طاقة وحيوية.",
+          "categoryId": "travertine",
+          "subcategoryId": "travertine-yellow"
+        },
+        {
+          "id": "light-beige-travertine",
+          "name": "ترافرتين بيج فاتح",
+          "category": "ترافرتين",
+          "subcategory": "ترافرتين بيج",
+          "image": "/products/light-beige-travertine.webp",
+          "images": [
+            "/products/light-beige-travertine1.webp",
+            "/products/light-beige-travertine2.webp",
+            "/products/light-beige-travertine3.webp",
+            "/products/light-beige-travertine4.webp"
+          ],
+          "shortDesc": "تموجات بيج دافئة لمظهر كلاسيكي دائم.",
+          "description": "يُعد الترافرتين البيج من أكثر الألوان استخداماً في المشاريع حول العالم. وقد تتفاجأ، لكن استخدامه يتجاوز الترندات — فهو خيار ثابت ومحبوب منذ سنوات طويلة للتصاميم الكلاسيكية والحديثة على حد سواء.",
+          "categoryId": "travertine",
+          "subcategoryId": "travertine-beige"
+        },
+        {
+          "id": "noce-travertine",
+          "name": "ترافرتين نوتشي",
+          "category": "ترافرتين",
+          "subcategory": "ترافرتين بيج",
+          "image": "/products/noce-travertine.webp",
+          "images": [
+            "/products/noce-travertine1.webp",
+            "/products/noce-travertine2.webp",
+            "/products/noce-travertine3.webp",
+            "/products/noce-travertine4.webp"
+          ],
+          "shortDesc": "لون جوزي متوسط إلى داكن ينسجم مع ألوان الطبيعة والألوان الدافئة.",
+          "description": "ترافرتين نوتشي بلونه الشوكولاتي المتوسط إلى الداكن ينسجم بشكل رائع مع ألوان الطبيعة ومع درجات أكثر حيوية مثل البيج. كلمة Noce بالإيطالية تعني (الجوز). ترافرتين نوتشي التركي مشهور عالمياً، لكن إيران أيضاً تمتلك العديد من محاجر الترافرتين الكريمي والبيج والشوكولاتي والنوتشي.",
+          "categoryId": "travertine",
+          "subcategoryId": "travertine-beige"
+        },
+        {
+          "id": "chocolate-travertine-cc",
+          "name": "ترافرتين شوكولاتة (CC)",
+          "category": "ترافرتين",
+          "subcategory": "ترافرتين بني",
+          "tags": [
+            "ترافرتين",
+            "ترافرتين بني",
+            "جميع المنتجات"
+          ],
+          "image": "/products/chocolate-travertine-cc.webp",
+          "images": [
+            "/products/chocolate-travertine-cc1.webp",
+            "/products/chocolate-travertine-cc2.webp",
+            "/products/chocolate-travertine-cc1.webp",
+            "/products/chocolate-travertine-cc4.webp"
+          ],
+          "shortDesc": "درجة بنية نقية بملمس متناسق.",
+          "description": "يتميز ترافرتين الشوكولاتة بلونه البني الجميل دون بقع أو تغيّر واضح في اللون. كما أنه يقدم جودة أعلى وسعراً أفضل مقارنةً بترافرتين تان التركي. يتم إنتاج هذا النوع عادةً بقصّ عرضي (Crosscut)، ويُعد من أفضل أنواع الترافرتين التجارية التي يتم تصنيعها في مصنع MGT بسعر مناسب.",
+          "categoryId": "travertine",
+          "subcategoryId": "travertine-brown"
+        },
+        {
+          "id": "wood-travertine",
+          "name": "ترافرتين خشبي",
+          "category": "ترافرتين",
+          "subcategory": "ترافرتين بني",
+          "tags": [
+            "ترافرتين",
+            "ترافرتين بني",
+            "جميع المنتجات"
+          ],
+          "image": "/products/wood-travertine.webp",
+          "images": [
+            "/products/wood-travertine1.webp",
+            "/products/wood-travertine2.webp",
+            "/products/wood-travertine3.webp",
+            "/products/wood-travertine4.webp"
+          ],
+          "shortDesc": "نقشة خشبية بطبقات طبيعية مع متانة الحجر.",
+          "description": "يُعد الترافرتين الخشبي القديم مادة ديكورية خالصة، لذلك يستخدمه المصممون كثيراً في غرف المعيشة وجدران التلفاز وأحياناً حتى في الخارج. يمنح هذا الترافرتين مظهراً بنياً داكناً مثالياً ومناسباً للأماكن التي تبحث فيها عن الهدوء والسكينة.",
+          "categoryId": "travertine",
+          "subcategoryId": "travertine-brown"
+        },
+        {
+          "id": "ivory-travertine",
+          "name": "ترافرتين عاجي",
+          "category": "ترافرتين",
+          "subcategory": "ترافرتين كريمي",
+          "tags": [
+            "ترافرتين",
+            "ترافرتين كريمي",
+            "جميع المنتجات"
+          ],
+          "image": "/products/ivory-travertine.webp",
+          "images": [
+            "/products/ivory-travertine1.webp",
+            "/products/ivory-travertine2.webp",
+            "/products/ivory-travertine3.webp",
+            "/products/ivory-travertine4.webp"
+          ],
+          "shortDesc": "درجة كريمية راقية بحركة طبيعية ناعمة.",
+          "description": "اكتشف ترافرتين العاج — حجر طبيعي كريمي راقٍ من إيران. ينتمي لعائلة الترافرتين الكريمي ويمنح إحساساً دافئاً ومشرقاً للمشاريع الداخلية والخارجية. غالباً ما يُقدم بقصّ عروقي (Vein Cut) ليناسب الطابع الحديث والكلاسيكي. يتوفر كبلاط وألواح وبلوكات، ومناسب للأرضيات والجدران والأسطح ولمسات الديكور المعمارية. هل تريد الأسعار أو التشطيبات أو عينة؟ تواصل معنا الآن.",
+          "categoryId": "travertine",
+          "subcategoryId": "travertine-cream"
+        },
+        {
+          "id": "rosso-travertine-cc",
+          "name": "ترافرتين روسو (CC)",
+          "category": "ترافرتين",
+          "subcategory": "ترافرتين أحمر",
+          "tags": [
+            "ترافرتين",
+            "ترافرتين أحمر",
+            "جميع المنتجات"
+          ],
+          "image": "/products/rosso-travertine-cc.webp",
+          "images": [
+            "/products/rosso-travertine-cc1.webp",
+            "/products/rosso-travertine-cc2.webp",
+            "/products/rosso-travertine-cc3.webp",
+            "/products/rosso-travertine-cc4.webp"
+          ],
+          "shortDesc": "درجة حمراء غنية بطابع طبيعي مميز.",
+          "description": "توفر شركة MGT Stone ألواح ترافرتين روسو المستخرجة من محاجر إيرانية، مع خصائص بنيوية مميزة. عادةً ما تحتوي هذه البلوكات على أنماط خطية أقل، وتناسب الألواح ذات القصّ العرضي (Cross-cut) الذي يُبرز التكوينات الطبيعية والملمس السحابي للحجر.",
+          "categoryId": "travertine",
+          "subcategoryId": "travertine-red"
+        },
+        {
+          "id": "classic-cream-travertine",
+          "name": "ترافرتين كريمي كلاسيكي",
+          "category": "ترافرتين",
+          "subcategory": "ترافرتين كريمي",
+          "image": "/products/classic-cream-travertine.webp",
+          "images": [
+            "/products/classic-cream-travertine1.webp",
+            "/products/classic-cream-travertine2.webp",
+            "/products/classic-cream-travertine3.webp",
+            "/products/classic-cream-travertine4.webp"
+          ],
+          "shortDesc": "لون كريمي كلاسيكي مع حركة طبيعية هادئة.",
+          "description": "يمتزج هذا الترافرتين الجميل بتدرجات التان والكريمي ليكون مثالياً للأرضيات والجدران والأسطح. يمنحك مظهراً طبيعياً راقياً بتكلفة مناسبة رغم وجود درجات فاتحة وعروق منتظمة وناعمة تجعل الحجر خياراً قيّماً لمختلف الاستخدامات.",
+          "categoryId": "travertine",
+          "subcategoryId": "travertine-cream"
+        },
+        {
+          "id": "dark-brown-travertine",
+          "name": "ترافرتين بني داكن",
+          "category": "ترافرتين",
+          "subcategory": "ترافرتين بني",
+          "image": "/products/dark-brown-travertine.webp",
+          "images": [
+            "/products/dark-brown-travertine1.webp",
+            "/products/dark-brown-travertine2.webp",
+            "/products/dark-brown-travertine3.webp",
+            "/products/dark-brown-travertine4.webp"
+          ],
+          "shortDesc": "درجة بنية غنية بطبقات طبيعية.",
+          "description": "يشتهر الترافرتين البني بخصائصه الطبيعية المميزة وطابعه الدافئ. تُعد إيران من أكبر مصدري الأحجار الطبيعية، وتتوفر فيها أنواع متعددة من الترافرتين البيج والكريمي والشوكولاتي والبني. لذلك ستجد هذا النوع بتنوع كبير وجودة ممتازة لدى MGT Stone Company.",
+          "categoryId": "travertine",
+          "subcategoryId": "travertine-brown"
+        },
+        {
+          "id": "dark-red-travertine",
+          "name": "ترافرتين أحمر داكن",
+          "category": "ترافرتين",
+          "subcategory": "ترافرتين أحمر",
+          "image": "/products/dark-red-travertine.webp",
+          "images": [
+            "/products/dark-red-travertine1.webp",
+            "/products/dark-red-travertine2.webp",
+            "/products/dark-red-travertine3.webp",
+            "/products/dark-red-travertine4.webp"
+          ],
+          "shortDesc": "ملمس أحمر قوي لتصاميم لافتة.",
+          "description": "يُعد الترافرتين الأحمر الداكن حجراً فارسياً مميزاً بدرجاته الحمراء العميقة وعروقه الطبيعية وشخصيته القوية. يُستخرج من إيران ويجمع بين جمالية اللون وأداء موثوق للاستخدامات المعمارية والداخلية المتنوعة. يتوفر كبلوكات وألواح وبلاط، وبعدة تشطيبات وملمس، مع جاهزية للتوريد والتصدير بجودة احترافية.",
+          "categoryId": "travertine",
+          "subcategoryId": "travertine-red"
+        },
+        {
+          "id": "super-white-travertine",
+          "name": "ترافرتين أبيض فائق",
+          "category": "ترافرتين",
+          "subcategory": "ترافرتين أبيض",
+          "image": "/products/super-white-travertine.webp",
+          "images": [
+            "/products/super-white-travertine1.webp",
+            "/products/super-white-travertine2.webp",
+            "/products/super-white-travertine3.webp",
+            "/products/super-white-travertine4.webp"
+          ],
+          "shortDesc": "ترافرتين أبيض لامع بمظهر نظيف وخطوط ناعمة.",
+          "description": "يُستخرج ترافرتين الأبيض الفائق من منطقة محلات في إيران، ويُعرف بلونه الأبيض الساطع وانخفاض المسامية وكثافته العالية. يتوفر بقصّ عروقي أو عرضي، مع عروق رفيعة ومظهر شديد النقاء، مما يجعله خياراً مثالياً للواجهات والأرضيات والمساحات الداخلية الراقية.",
+          "categoryId": "travertine",
+          "subcategoryId": "travertine-white"
+        },
+        {
+          "id": "walnut-travertine",
+          "name": "ترافرتين جوزي (والنَت)",
+          "category": "ترافرتين",
+          "subcategory": "ترافرتين بني",
+          "image": "/products/walnut-travertine.webp",
+          "images": [
+            "/products/walnut-travertine1.webp",
+            "/products/walnut-travertine2.webp",
+            "/products/walnut-travertine3.webp",
+            "/products/walnut-travertine4.webp"
+          ],
+          "shortDesc": "درجات بنية جوزية بحركة طبيعية واضحة.",
+          "description": "ترافرتين والنَت حجر هادئ وطبيعي بألوان ترابية غنية تجمع بين الذهبي والموكا الداكن وعروق عاجية كريمية. تتداخل هذه الدرجات لتمنح الحجر مظهراً فنياً جذاباً. تقع محاجر ترافرتين والنَت وترافرتين الخشب بالقرب من بعضها، مما يجعل زيارة المحجرين ضمن نفس الجولة أمراً سهلاً.",
+          "categoryId": "travertine",
+          "subcategoryId": "travertine-brown"
+        },
+        {
+          "id": "blue-marsh-onyx",
+          "name": "أونيكس بلو مارش",
+          "category": "أونيكس",
+          "subcategory": "أونيكس أزرق",
+          "tags": [
+            "أونيكس",
+            "أونيكس أزرق",
+            "جميع المنتجات"
+          ],
+          "image": "/products/blue-marsh-onyx.webp",
+          "images": [
+            "/products/blue-marsh-onyx1.webp",
+            "/products/blue-marsh-onyx2.webp",
+            "/products/blue-marsh-onyx3.webp",
+            "/products/blue-marsh-onyx4.webp"
+          ],
+          "shortDesc": "طبقات أزرق-أخضر مع لمسات كهرمانية دافئة.",
+          "description": "يُعد أونيكس بلو مارش من أكثر أنواع الأونيكس تميّزًا بتدرجاته المتعددة التي تجمع بين الأزرق والأخضر والذهبي والأصفر. ويُعرف هذا النوع في إيران باسم «قوس قزح الأزرق». وبفضل هذا التناغم اللوني الجميل، يمكن قصّه بنمط الكروس كت أو الفين كت، وكلاهما مناسب ويُظهر جمال الحجر بشكل رائع.",
+          "categoryId": "onyx",
+          "subcategoryId": "onyx-blue"
+        },
+        {
+          "id": "blue-onyx",
+          "name": "أونيكس أزرق",
+          "category": "أونيكس",
+          "subcategory": "أونيكس أزرق",
+          "tags": [
+            "أونيكس",
+            "أونيكس أزرق",
+            "جميع المنتجات"
+          ],
+          "image": "/products/blue-onyx.webp",
+          "images": [
+            "/products/blue-onyx1.webp",
+            "/products/blue-onyx2.webp",
+            "/products/blue-onyx3.webp",
+            "/products/blue-onyx2.webp"
+          ],
+          "shortDesc": "أزرق دخاني بحركة طبيعية قوية ومميّزة.",
+          "description": "تبدو البقع الذهبية في الأونيكس الأزرق كجزرٍ وسط محيطٍ واسع. وكأن الجزيرة مغطاة بأزهار ذهبية جميلة بينما تتلألأ أمواج المحيط المتموجة تحت سماء غائمة. منظر طبيعي مذهل مطبوع في حجر الأونيكس الأزرق! وتزداد روعة ألوانه الغنية في الألواح عندما يمر الضوء من خلالها، فتبدو النتيجة استثنائية بكل معنى الكلمة.",
+          "categoryId": "onyx",
+          "subcategoryId": "onyx-blue"
+        },
+        {
+          "id": "golden-blue-onyx",
+          "name": "أونيكس أزرق ذهبي",
+          "category": "أونيكس",
+          "subcategory": "أونيكس أزرق",
+          "tags": [
+            "أونيكس",
+            "أونيكس أزرق",
+            "جميع المنتجات"
+          ],
+          "image": "/products/golden-blue-onyx.webp",
+          "images": [
+            "/products/golden-blue-onyx1.webp",
+            "/products/golden-blue-onyx2.webp",
+            "/products/golden-blue-onyx3.webp",
+            "/products/golden-blue-onyx1.webp"
+          ],
+          "shortDesc": "قاعدة أزرق-رمادي مع عروق ذهبية غنية.",
+          "description": "الأونيكس الأزرق الذهبي (ويُعرف أيضًا باسم الأونيكس الأزرق المائي) يجمع بين لونين مميزين هما الذهبي والأزرق، ويتميز بمحاجر عالية الجودة. كما أن بلوكاته كبيرة ومناسبة لإنتاج ألواح كبيرة بمظهر فاخر.",
+          "categoryId": "onyx",
+          "subcategoryId": "onyx-blue"
+        },
+        {
+          "id": "karmania-traonyx",
+          "name": "كارمانيا ترا أونيكس",
+          "category": "أونيكس",
+          "subcategory": "أونيكس بني",
+          "tags": [
+            "أونيكس",
+            "أونيكس بني",
+            "جميع المنتجات"
+          ],
+          "image": "/products/karmania-traonyx.webp",
+          "images": [
+            "/products/karmania-traonyx1.webp",
+            "/products/karmania-traonyx2.webp",
+            "/products/karmania-traonyx3.webp",
+            "/products/karmania-traonyx4.webp"
+          ],
+          "shortDesc": "طبقات بنية جريئة بتباين عالٍ وخطوط واضحة.",
+          "description": "الترا أونيكس هو نوع من الأونيكس الطبيعي يجمع بين الترافرتين والأونيكس في حجر واحد، ولذلك يتمتع بخصائص مميزة من كلا النوعين. يمر الضوء عبر أجزاء الأونيكس الشفافة، بينما تبقى أجزاء أخرى غير شفافة لتُظهر طبيعة الترافرتين، مما يمنح الحجر تأثيرًا بصريًا فريدًا.",
+          "categoryId": "onyx",
+          "subcategoryId": "onyx-brown"
+        },
+        {
+          "id": "pure-brown-onyx",
+          "name": "أونيكس بني نقي",
+          "category": "أونيكس",
+          "subcategory": "أونيكس بني",
+          "tags": [
+            "أونيكس",
+            "أونيكس بني",
+            "جميع المنتجات"
+          ],
+          "image": "/products/pure-brown-onyx.webp",
+          "images": [
+            "/products/pure-brown-onyx1.webp",
+            "/products/pure-brown-onyx2.webp",
+            "/products/pure-brown-onyx3.webp",
+            "/products/pure-brown-onyx4.webp"
+          ],
+          "shortDesc": "تموجات بنية كراميلية دافئة بعمق ناعم.",
+          "description": "الأونيكس حجر غني بالتفاصيل وله تاريخ مميز، ويُعد من الأحجار المعقدة بصريًا بشكل جذاب. توفر شركة MGT Stone هذا النوع من الأونيكس البني على شكل بلوكات وألواح. ويتوفر الأونيكس بألوان وأحجام متعددة، بينما يُعد الأونيكس البني من الأنواع النادرة عالميًا. وقد قسّمت MGT هذا الأونيكس إلى نوعين: بني داكن وبني فاتح.",
+          "categoryId": "onyx",
+          "subcategoryId": "onyx-brown"
+        },
+        {
+          "id": "esmeralda-onyx",
+          "name": "أونيكس إزميرالدا",
+          "category": "أونيكس",
+          "subcategory": "أونيكس أخضر",
+          "tags": [
+            "أونيكس",
+            "أونيكس أخضر",
+            "جميع المنتجات"
+          ],
+          "image": "/products/esmeralda-onyx.webp",
+          "images": [
+            "/products/esmeralda-onyx1.webp",
+            "/products/esmeralda-onyx2.webp",
+            "/products/esmeralda-onyx3.webp",
+            "/products/esmeralda-onyx4.webp"
+          ],
+          "shortDesc": "أخضر زمردي مع خطوط دافئة تشبه النحاس.",
+          "description": "يتميز أونيكس إزميرالدا بلون أخضر داكن ومشرق مع خط بني يمنح الحجر تباينًا فريدًا. يُعد هذا الأونيكس حجرًا طبيعيًا شبه كريم يجمع بين درجات الأخضر العميق وحبيبات بيج دافئة. وهو أونيكس مقصوص بنمط الفين كت، ويتميز بشفافية جزئية تسمح بمرور الضوء في نقاط محددة.",
+          "categoryId": "onyx",
+          "subcategoryId": "onyx-green"
+        },
+        {
+          "id": "light-jade-onyx",
+          "name": "أونيكس يشم فاتح",
+          "category": "أونيكس",
+          "subcategory": "أونيكس أخضر",
+          "tags": [
+            "أونيكس",
+            "أونيكس أخضر",
+            "جميع المنتجات"
+          ],
+          "image": "/products/light-jade-onyx.webp",
+          "images": [
+            "/products/light-jade-onyx1.webp",
+            "/products/light-jade-onyx2.webp",
+            "/products/light-jade-onyx3.webp",
+            "/products/light-jade-onyx2.webp"
+          ],
+          "shortDesc": "درجة يشم ناعمة بملمس هادئ ونظيف.",
+          "description": "يُقدَّر أونيكس اليشم الأخضر لجماله الغريب وشفافيته الطبيعية، فهو حجر فاخر يضيف لمسة من الأناقة والرقي لأي مشروع بفضل درجاته الخضراء الغنية. تقع معظم محاجر الأونيكس الأخضر في شرق إيران، وقد قامت شركة MGT بتقسيمه إلى فئتين: فاتح وداكن.",
+          "categoryId": "onyx",
+          "subcategoryId": "onyx-green"
+        },
+        {
+          "id": "pure-dark-green-onyx",
+          "name": "أونيكس أخضر داكن نقي",
+          "category": "أونيكس",
+          "subcategory": "أونيكس أخضر",
+          "tags": [
+            "أونيكس",
+            "أونيكس أخضر",
+            "جميع المنتجات"
+          ],
+          "image": "/products/pure-dark-green-onyx.webp",
+          "images": [
+            "/products/pure-dark-green-onyx1.webp",
+            "/products/pure-dark-green-onyx2.webp",
+            "/products/pure-dark-green-onyx3.webp",
+            "/products/pure-dark-green-onyx4.webp"
+          ],
+          "shortDesc": "أخضر عميق بطبقات طبيعية سلسة.",
+          "description": "يمكن أن تختلف ألواح الأونيكس الأخضر بشكل كبير في اللون والعروق، ما يجعل كل لوح قطعة فنية فريدة—وهو سبب ندرته وارتفاع قيمته. يُستخرج الأونيكس الأخضر من منطقة دامغان في إيران، ويتم تصدير خاماته إلى مختلف أنحاء العالم.",
+          "categoryId": "onyx",
+          "subcategoryId": "onyx-green"
+        },
+        {
+          "id": "verde-giada-onice",
+          "name": "أونيكس فيردي جيادا",
+          "category": "أونيكس",
+          "subcategory": "أونيكس أخضر",
+          "tags": [
+            "أونيكس",
+            "أونيكس أخضر",
+            "جميع المنتجات"
+          ],
+          "image": "/products/verde-giada-onice.webp",
+          "images": [
+            "/products/verde-giada-onice1.webp",
+            "/products/verde-giada-onice2.webp",
+            "/products/verde-giada-onice3.webp",
+            "/products/verde-giada-onice2.webp"
+          ],
+          "shortDesc": "إحساس كريستالي أخضر مع عمق غني.",
+          "description": "يتوفر أونيكس فيردي جيادا على هيئة ألواح وبلوكات، ويُستخدم على نطاق واسع في الواجهات والجدران والأرضيات والأسطح والدرج والمداخل وحواف النوافذ وإطارات الأبواب والخزائن والحمامات والأعمدة. وهو أونيكس أخضر كثيف ونفيس يُستخرج في بلاد فارس (إيران). ويمنح تدرجات وأنماطًا ساحرة خاصة عند تلميعه بطريقة البوك ماتش، مثل أونيكس العسل والأونيكس البرتقالي.",
+          "categoryId": "onyx",
+          "subcategoryId": "onyx-green"
+        },
+        {
+          "id": "diana-smoky-onyx",
+          "name": "أونيكس ديانا سموكي",
+          "category": "أونيكس",
+          "subcategory": "أونيكس رمادي",
+          "tags": [
+            "أونيكس",
+            "أونيكس رمادي",
+            "جميع المنتجات"
+          ],
+          "image": "/products/diana-smoky-onyx.webp",
+          "images": [
+            "/products/diana-smoky-onyx1.webp",
+            "/products/diana-smoky-onyx2.webp",
+            "/products/diana-smoky-onyx3.webp",
+            "/products/diana-smoky-onyx4.webp"
+          ],
+          "shortDesc": "طبقات رمادي-أبيض بخطوط دخانية متباينة.",
+          "description": "أونيكس ديانا سموكي مزيج جميل من الأبيض والرمادي والأسود، وقد تظهر الألوان كأنها موجات على سطح الحجر. وفي ألواح الكروس كت تظهر هذه الألوان على شكل دوائر—مشهد مثالي فعلًا! وبفضل شفافيته مثل باقي أحجار الأونيكس، يتألق هذا الحجر بشكل مذهل عند استخدام الإضاءة الخلفية. إنه خيار محبي الفخامة بلا شك.",
+          "categoryId": "onyx",
+          "subcategoryId": "onyx-gray"
+        },
+        {
+          "id": "caramel-onyx",
+          "name": "أونيكس كراميل",
+          "category": "أونيكس",
+          "subcategory": "أونيكس عسلي",
+          "tags": [
+            "أونيكس",
+            "أونيكس عسلي",
+            "جميع المنتجات"
+          ],
+          "image": "/products/caramel-onyx.webp",
+          "images": [
+            "/products/caramel-onyx1.webp",
+            "/products/caramel-onyx2.webp",
+            "/products/caramel-onyx3.webp",
+            "/products/caramel-onyx2.webp"
+          ],
+          "shortDesc": "تموجات كراميلية دافئة مع لمسات كريمية.",
+          "description": "أسعار ألواح الأونيكس العسلي لا تعكس دائمًا جمال هذا الحجر الطبيعي. وبفضل امتلاك شركة MGT Stone Co لأحد أكبر مصانع الحجر في إيران للإنتاج بكميات كبيرة، تكون الأسعار منافسة جدًا. وقد تختلف الأسعار حسب جودة الحجر ونقائه. نرجو التواصل معنا إذا كانت لديك أي استفسارات حول الأونيكس العسلي.",
+          "categoryId": "onyx",
+          "subcategoryId": "onyx-honey"
+        },
+        {
+          "id": "honey-traonyx",
+          "name": "ترا أونيكس عسلي",
+          "category": "أونيكس",
+          "subcategory": "أونيكس عسلي",
+          "tags": [
+            "أونيكس",
+            "أونيكس عسلي",
+            "جميع المنتجات"
+          ],
+          "image": "/products/honey-traonyx.webp",
+          "images": [
+            "/products/honey-traonyx1.webp",
+            "/products/honey-traonyx2.webp",
+            "/products/honey-traonyx3.webp",
+            "/products/honey-traonyx4.webp"
+          ],
+          "shortDesc": "درجات عسلية ناعمة مع ملمس يشبه الغيوم.",
+          "description": "ترا أونيكس عسلي حجر ذو قاعدة برتقالية-بنية مع عروق داكنة بالرمادي والبني والذهبي، ويُستخرج في إيران. يُعد ممتازًا لتطبيقات الجدران والأرضيات والأسطح والنافورات والدرج وحواف النوافذ وغيرها. يتميز هذا الحجر بشفافية في أجزاء الأونيكس، ويبدو رائعًا عند استخدامه مع الإضاءة الخلفية.",
+          "categoryId": "onyx",
+          "subcategoryId": "onyx-honey"
+        },
+        {
+          "id": "fantastico-onyx",
+          "name": "أونيكس فانتاستيكو",
+          "category": "أونيكس",
+          "subcategory": "أونيكس متعدد الألوان",
+          "tags": [
+            "أونيكس",
+            "أونيكس متعدد الألوان",
+            "جميع المنتجات"
+          ],
+          "image": "/products/fantastico-onyx.webp",
+          "images": [
+            "/products/fantastico-onyx1.webp",
+            "/products/fantastico-onyx2.webp",
+            "/products/fantastico-onyx3.webp",
+            "/products/fantastico-onyx2.webp"
+          ],
+          "shortDesc": "طبقات متعددة الألوان بطابع طبيعي قوي.",
+          "description": "الأونيكس متعدد الألوان هو مادة طبيعية تتداخل فيها عدة ألوان بطريقة منتظمة أو متفرقة. وتسبب معادن مثل الحديد والألومنيوم والمغنيسيوم وغيرها هذا التنوع اللوني. ويخلق مزيج الأحمر والبني والأزرق والأخضر والرمادي مشهدًا استثنائيًا عند مرور الضوء عبر أونيكس فانتاستيكو.",
+          "categoryId": "onyx",
+          "subcategoryId": "onyx-multicolor"
+        },
+        {
+          "id": "amber-onyx",
+          "name": "أونيكس كهرمان",
+          "category": "أونيكس",
+          "subcategory": "أونيكس برتقالي",
+          "tags": [
+            "أونيكس",
+            "أونيكس برتقالي",
+            "جميع المنتجات"
+          ],
+          "image": "/products/amber-onyx.webp",
+          "images": [
+            "/products/amber-onyx1.webp",
+            "/products/amber-onyx2.webp",
+            "/products/amber-onyx3.webp",
+            "/products/amber-onyx2.webp"
+          ],
+          "shortDesc": "برتقالي كهرماني مع عروق طبيعية جميلة.",
+          "description": "أونيكس الكهرمان حجر طبيعي يتميز بدرجات كهرمانية دافئة مع فقاعات شامبانيا بيضاء. وهو أونيكس طبيعي يتمتع بقدرة على النفاذية والشفافية. يتوفر هذا الحجر في الولايات المتحدة وإيران، وهو مرغوب جدًا بسبب جماله الفريد والطابع الراقي الذي يضيفه للمنازل والمشاريع.",
+          "categoryId": "onyx",
+          "subcategoryId": "onyx-orange"
+        },
+        {
+          "id": "cream-orange-onyx",
+          "name": "أونيكس برتقالي كريمي",
+          "category": "أونيكس",
+          "subcategory": "أونيكس برتقالي",
+          "tags": [
+            "أونيكس",
+            "أونيكس برتقالي",
+            "جميع المنتجات"
+          ],
+          "image": "/products/cream-orange-onyx.webp",
+          "images": [
+            "/products/cream-orange-onyx1.webp",
+            "/products/cream-orange-onyx2.webp",
+            "/products/cream-orange-onyx3.webp",
+            "/products/cream-orange-onyx2.webp"
+          ],
+          "shortDesc": "دوائر برتقالية كريمية بنقشة لافتة.",
+          "description": "يعرف البعض الأونيكس البرتقالي باسم آخر وهو الأونيكس العسلي، لكن الأونيكس العسلي والبرتقالي ليسا بنفس الجودة أو النمط أو اللون. لذلك قامت شركة MGT بتقسيم الأونيكس البرتقالي والأونيكس العسلي إلى فئات مختلفة.",
+          "categoryId": "onyx",
+          "subcategoryId": "onyx-orange"
+        },
+        {
+          "id": "mango-onyx",
+          "name": "أونيكس مانجو",
+          "category": "أونيكس",
+          "subcategory": "أونيكس برتقالي",
+          "tags": [
+            "أونيكس",
+            "أونيكس برتقالي",
+            "جميع المنتجات"
+          ],
+          "image": "/products/mango-onyx.webp",
+          "images": [
+            "/products/mango-onyx1.webp",
+            "/products/mango-onyx2.webp",
+            "/products/mango-onyx3.webp",
+            "/products/mango-onyx4.webp"
+          ],
+          "shortDesc": "طبقات برتقالية-مانجو مع تموجات ناعمة.",
+          "description": "أونيكس المانجو حجر طبيعي فاخر يتميز بدرجات ذهبية-صفراء غنية، مما يجعله خيارًا مثاليًا للتطبيقات الراقية. نوفر بلوكات أونيكس مانجو للمصانع، كما نقدم ألواحًا وبلاطًا فاخرًا لأصحاب المشاريع والمقاولين والمستخدمين النهائيين للمشاريع السكنية والتجارية المميزة. وهو مناسب لأسطح العمل والأرضيات وتكسية الجدران، ويمنح أي مساحة لمسة فريدة وراقية.",
+          "categoryId": "onyx",
+          "subcategoryId": "onyx-orange"
+        },
+        {
+          "id": "pure-pink-onyx",
+          "name": "أونيكس وردي نقي",
+          "category": "أونيكس",
+          "subcategory": "أونيكس وردي",
+          "tags": [
+            "أونيكس",
+            "أونيكس وردي",
+            "جميع المنتجات"
+          ],
+          "image": "/products/pure-pink-onyx.webp",
+          "images": [
+            "/products/pure-pink-onyx1.webp",
+            "/products/pure-pink-onyx2.webp",
+            "/products/pure-pink-onyx3.webp",
+            "/products/pure-pink-onyx4.webp"
+          ],
+          "shortDesc": "وردي ناعم بشفافية لطيفة وتدرجات رقيقة.",
+          "description": "تُنتَج ألواح الأونيكس الوردي في مصانع إيران نظرًا لجمالها وشعبيتها. تُعد إيران وباكستان من أكبر مصادر الأونيكس الوردي. وتعلن شركة MGT STONE CO بكل فخر عن قدرتها الكاملة على إنتاج ألواح الأونيكس الوردي بأعلى جودة ممكنة باستخدام أحدث التقنيات وأفضل المعدات. ويُفضله المصممون كثيرًا عند دمجه مع الأونيكس الأبيض النقي وبيانكو أونيكس.",
+          "categoryId": "onyx",
+          "subcategoryId": "onyx-pink"
+        },
+        {
+          "id": "rainbow-onyx",
+          "name": "أونيكس قوس قزح",
+          "category": "أونيكس",
+          "subcategory": "أونيكس أحمر",
+          "tags": [
+            "أونيكس",
+            "أونيكس أحمر",
+            "جميع المنتجات"
+          ],
+          "image": "/products/rainbow-onyx.webp",
+          "images": [
+            "/products/rainbow-onyx1.webp",
+            "/products/rainbow-onyx2.webp",
+            "/products/rainbow-onyx3.webp",
+            "/products/rainbow-onyx4.webp"
+          ],
+          "shortDesc": "طبقات حمراء-برتقالية مع تباين طبقي لامع.",
+          "description": "أونيكس قوس قزح هو أونيكس أحمر فريد يتكون من طبقات مع عروق ذهبية وبيضاء وبنية. بعض أجزاء هذا الحجر شبه شفافة ويمكن إضاءتها من الخلف لإظهار جمال بصري رائع. تقترح MGT استخدام هذا الأونيكس في مغاسل الحمامات الرئيسية، وحواف الجاكوزي، وواجهات المواقد، كما يمكن استخدامه كقطعة فنية مستقلة مع إضاءة خلفية.",
+          "categoryId": "onyx",
+          "subcategoryId": "onyx-red"
+        },
+        {
+          "id": "volcano-red-onyx",
+          "name": "أونيكس أحمر بركاني",
+          "category": "أونيكس",
+          "subcategory": "أونيكس أحمر",
+          "tags": [
+            "أونيكس",
+            "أونيكس أحمر",
+            "جميع المنتجات"
+          ],
+          "image": "/products/volcano-red-onyx.webp",
+          "images": [
+            "/products/volcano-red-onyx1.webp",
+            "/products/volcano-red-onyx2.webp",
+            "/products/volcano-red-onyx3.webp",
+            "/products/volcano-red-onyx4.webp"
+          ],
+          "shortDesc": "أحمر بركاني عميق بطابع قوي وملفت.",
+          "description": "أونيكس أحمر بركاني حجر طبيعي جذاب بدرجات حمراء وذهبية غنية مع لمسات بيضاء دقيقة. يتم استخراج هذا الحجر من محاجر مميزة، وتقوم شركة MGT Stone Co بمعالجته وتصدير ألواحه حول العالم باحترافية. وتُقص هذه الألواح من بلوكات أونيكس كبيرة، وتُعرف بنقوشها الفريدة وجاذبيتها القوية، مما يجعلها خيارًا مطلوبًا في مشاريع التصميم الفاخر.",
+          "categoryId": "onyx",
+          "subcategoryId": "onyx-red"
+        },
+        {
+          "id": "bianco-onyx",
+          "name": "بيانكو أونيكس",
+          "category": "أونيكس",
+          "subcategory": "أونيكس أبيض",
+          "tags": [
+            "أونيكس",
+            "أونيكس أبيض",
+            "جميع المنتجات"
+          ],
+          "image": "/products/bianco-onyx.webp",
+          "images": [
+            "/products/bianco-onyx1.webp",
+            "/products/bianco-onyx2.webp",
+            "/products/bianco-onyx3.webp",
+            "/products/bianco-onyx4.webp"
+          ],
+          "shortDesc": "قاعدة بيضاء مع عروق ذهبية تشبه البلور.",
+          "description": "بيانكو أونيكس حجر نادر ونفيس، ويُعد رمزًا للفخامة منذ العصور القديمة. وهو قادم من بلاد فارس القديمة (إيران اليوم)، ويُعد من الأحجار الطبيعية الثمينة جدًا التي استُخدمت عبر القرون لصناعة أعمال أونيكس فاخرة. كما تُعرف طاقته الهادئة بتأثيرها المريح والمتوازن.",
+          "categoryId": "onyx",
+          "subcategoryId": "onyx-white"
+        },
+        {
+          "id": "marigold-onyx",
+          "name": "أونيكس ماريجولد",
+          "category": "أونيكس",
+          "subcategory": "أونيكس أبيض",
+          "tags": [
+            "أونيكس",
+            "أونيكس أبيض",
+            "جميع المنتجات"
+          ],
+          "image": "/products/marigold-onyx.webp",
+          "images": [
+            "/products/marigold-onyx1.webp",
+            "/products/marigold-onyx2.webp",
+            "/products/marigold-onyx3.webp",
+            "/products/marigold-onyx4.webp"
+          ],
+          "shortDesc": "أبيض حليبي مع عروق ذهبية دافئة.",
+          "description": "أونيكس ماريجولد حجر طبيعي مميز بخلفية بيضاء مضيئة مع عروق ذهبية غنية تعكس روح زهرة الماريجولد. يتم استخراجه حصريًا من محجر شركة MGT Stone Co في شمال غرب إيران، وهو مناسب لتطبيقات التصميم الداخلي الفاخر. وتوفر الشركة ألواحًا وبلاطًا قابلاً للتخصيص بجودة عالية لضمان أن تعكس كل قطعة جمالًا ورقيًا استثنائيين.",
+          "categoryId": "onyx",
+          "subcategoryId": "onyx-white"
+        },
+        {
+          "id": "pure-white-onyx",
+          "name": "أونيكس أبيض نقي",
+          "category": "أونيكس",
+          "subcategory": "أونيكس أبيض",
+          "tags": [
+            "أونيكس",
+            "أونيكس أبيض",
+            "جميع المنتجات"
+          ],
+          "image": "/products/pure-white-onyx.webp",
+          "images": [
+            "/products/pure-white-onyx1.webp",
+            "/products/pure-white-onyx2.webp",
+            "/products/pure-white-onyx3.webp",
+            "/products/pure-white-onyx4.webp"
+          ],
+          "shortDesc": "بياض نقي بشفافية أنيقة لفخامة خالدة.",
+          "description": "تقوم شركة MGT Stone بتصدير الأونيكس الأبيض النقي إلى إيطاليا والصين بشكل منتظم. ويُعرف هذا الحجر أيضًا باسم «أونيكس سنو وايت»، وهو حجر طبيعي يتمتع بلمعان جميل ومظهر غني. يُوصى به للاستخدام الداخلي مثل أسطح العمل وواجهات الخلفية. ويختاره المعماريون ومصممو الديكور في مشاريع الفنادق الفاخرة والمساكن الراقية لاستخدامه في الحمامات والمطابخ والأسطح ودُش الاستحمام.",
+          "categoryId": "onyx",
+          "subcategoryId": "onyx-white"
+        },
+        {
+          "id": "tiffany-white-onyx",
+          "name": "أونيكس تيفاني الأبيض",
+          "category": "أونيكس",
+          "subcategory": "أونيكس أبيض",
+          "tags": [
+            "أونيكس",
+            "أونيكس أبيض",
+            "جميع المنتجات"
+          ],
+          "image": "/products/tiffany-white-onyx.webp",
+          "images": [
+            "/products/tiffany-white-onyx1.webp",
+            "/products/tiffany-white-onyx2.webp",
+            "/products/tiffany-white-onyx3.webp",
+            "/products/tiffany-white-onyx4.webp"
+          ],
+          "shortDesc": "سُحُب بيضاء ناعمة بحركة طبيعية لطيفة.",
+          "description": "أونيكس تيفاني الأبيض حجر طبيعي فاخر يُعرف بجماله اللافت وجودته العالية. يتم استخراجه حصريًا من محجر شركة MGT Stone Co في إيران، ويتميز بخلفية بيضاء مشرقة مع عروق شفافة دقيقة. وعند إضاءته من الخلف، يظهر تأثير بصري مذهل يبرز أنماطًا دقيقة تضيف فخامة وأناقة لأي مساحة. يتوفر على هيئة بلوكات وألواح وبلاط للتصدير، وهو مناسب لجدران المزايا والأسطح والتطبيقات الفنية الراقية.",
+          "categoryId": "onyx",
+          "subcategoryId": "onyx-white"
+        },
+        {
+          "id": "white-karmania-traonyx",
+          "name": "كارمانيا ترا أونيكس أبيض",
+          "category": "أونيكس",
+          "subcategory": "أونيكس أبيض",
+          "tags": [
+            "أونيكس",
+            "أونيكس أبيض",
+            "جميع المنتجات"
+          ],
+          "image": "/products/white-karmania-traonyx.webp",
+          "images": [
+            "/products/white-karmania-traonyx1.webp",
+            "/products/white-karmania-traonyx2.webp",
+            "/products/white-karmania-traonyx3.webp",
+            "/products/white-karmania-traonyx4.webp"
+          ],
+          "shortDesc": "قاعدة كريمية فاتحة مع عروق داكنة خطية أنيقة.",
+          "description": "يُعد كارمانيا ترا أونيكس الأبيض من أكثر أحجار الترا أونيكس شهرةً وطلبًا. وبالمقارنة مع الأحجار المشابهة، فإن نسبة الأونيكس فيه أعلى، وهو ما يفسر قدرته المذهلة على تمرير الضوء. خلفيته الشفافة بلون كريمي فاتح جدًا، ومع عروق الأونيكس تتشكل أنماط غير منتظمة مذهلة بدرجات البني والأسود.",
+          "categoryId": "onyx",
+          "subcategoryId": "onyx-white"
+        },
+        {
+          "id": "gohare-limestone",
+          "name": "حجر جوهرة الجيري",
+          "category": "حجر جيري",
+          "subcategory": "حجر جيري رمادي",
+          "tags": [
+            "Limestone",
+            "Grey Limestone",
+            "All Product"
+          ],
+          "image": "/products/gohare-limestone.webp",
+          "images": [
+            "/products/gohare-limestone1.webp",
+            "/products/gohare-limestone2.webp",
+            "/products/gohare-limestone3.webp",
+            "/products/gohare-limestone4.webp"
+          ],
+          "shortDesc": "حجر جيري رمادي ناعم بمظهر متجانس ونظيف.",
+          "description": "تُعد إيران من أهم مصادر الحجر الجيري في العالم، ويُعتبر حجر جوهرة الجيري من أشهر وأبرز أنواع الحجر الجيري الفارسي. تستطيع شركة MGT Stone توريد حجر جوهرة الجيري بجميع المقاسات، سواء على شكل بلاط أو ألواح أو أطوال حرة. يتميز هذا الحجر بتعدد استخداماته إلى جانب مظهره الجميل والأنيق.",
+          "categoryId": "limestone",
+          "subcategoryId": "limestone-grey"
+        },
+        {
+          "id": "moca-cream-limestone",
+          "name": "حجر موكا كريم الجيري",
+          "category": "حجر جيري",
+          "subcategory": "حجر جيري كريمي",
+          "tags": [
+            "Limestone",
+            "Cream Limestone",
+            "All Product"
+          ],
+          "image": "/products/moca-cream-limestone.webp",
+          "images": [
+            "/products/moca-cream-limestone1.webp",
+            "/products/moca-cream-limestone2.webp",
+            "/products/moca-cream-limestone3.webp",
+            "/products/moca-cream-limestone4.webp"
+          ],
+          "shortDesc": "لون كريمي دافئ بلمسة ناعمة وأنيقة.",
+          "description": "يُعد الحجر الجيري الكريمي من المنتجات المطلوبة عالميًا. توفر شركة MGT Stone Co الحجر الجيري الكريمي عالي الجودة على شكل بلوكات وألواح وبلاط. وهو مناسب للاستخدامات الداخلية والخارجية.",
+          "categoryId": "limestone",
+          "subcategoryId": "limestone-cream"
+        },
+        {
+          "id": "pearl-white-limestone",
+          "name": "حجر بيرل وايت الجيري",
+          "category": "حجر جيري",
+          "subcategory": "حجر جيري أبيض",
+          "tags": [
+            "Limestone",
+            "White Limestone",
+            "All Product"
+          ],
+          "image": "/products/pearl-white-limestone.webp",
+          "images": [
+            "/products/pearl-white-limestone1.webp",
+            "/products/pearl-white-limestone2.webp",
+            "/products/pearl-white-limestone3.webp",
+            "/products/pearl-white-limestone4.webp"
+          ],
+          "shortDesc": "حجر جيري أبيض نقي بلمسة لؤلؤية ناعمة.",
+          "description": "يُعتبر الحجر الجيري الأبيض من أفضل أنواع الحجر الجيري من حيث اللون مقارنة بالأنواع الأخرى. يتميز بقوته ومتانته، ويُستخدم بكثرة في المناطق الباردة. ويُعرف أيضًا بأسماء مثل بيانكو لايمستون، سييرا وايت لايمستون، مون لايمستون، وبيرل لايمستون. تقع معظم محاجره في غرب إيران بالقرب من مصنع شركة MGT للحجر.",
+          "categoryId": "limestone",
+          "subcategoryId": "limestone-white"
+        }
+      ],
+      "otherCategoryItems": {
+        "travertine": [],
+        "onyx": [],
+        "limestone": [],
+        "granite": [],
+        "additionalProducts": []
+      },
+      "filters": "الفلاتر",
+      "viewDetails": "عرض التفاصيل",
+      "category": "الفئة",
+      "subcategory": "الفئة الفرعية"
     },
-    {
-      "id": "c2",
-      "icon": "email",
-      "title": "البريد الإلكتروني",
-      "text": "info@example.com",
-      "cta": "إرسال بريد",
-      "href": "mailto:info@example.com"
+    "form": {
+      "kicker": "أرسل رسالة",
+      "title": "طلب عرض سعر",
+      "subtitle": "املأ النموذج وسنعاود التواصل معك بكافة التفاصيل.",
+      "note": "نصيحة: أضف موقع المشروع ونوع الحجر والكمية للحصول على رد أسرع.",
+      "fields": {
+        "name": "الاسم الكامل",
+        "email": "البريد الإلكتروني",
+        "company": "الشركة",
+        "region": "المنطقة",
+        "message": "الرسالة"
+      },
+      "placeholders": {
+        "name": "اسمك الكامل",
+        "email": "you@example.com",
+        "company": "اسم الشركة",
+        "region": "رأس الخيمة / دبي / أبوظبي...",
+        "message": "أخبرنا عن متطلبات مشروعك..."
+      },
+      "submit": "إرسال الرسالة",
+      "sending": "جارٍ الإرسال...",
+      "success": "تم إرسال الرسالة بنجاح!"
     },
-    {
-      "id": "c3",
-      "icon": "location",
-      "title": "المكتب",
-      "text": "الإمارات العربية المتحدة – رأس الخيمة – القصيدات، شارع S.S.Q، بجوار دانوب",
-      "cta": "فتح الخريطة"
-    },
-    {
-      "id": "c4",
-      "icon": "hours",
-      "title": "ساعات العمل",
-      "text": "من الإثنين إلى السبت: 9:00 صباحاً – 6:00 مساءً",
-      "cta": "متاح اليوم"
+    "map": {
+      "kicker": "الموقع",
+      "title": "اعثر علينا على الخريطة",
+      "address": "الإمارات – رأس الخيمة – القصيدات، شارع S.S.Q – بجانب دانوب",
+      "directions": "الحصول على الاتجاهات",
+      "embedUrl": "https://www.google.com/maps?q=Ras+Al+Khaimah+Al+Qasidaat&output=embed",
+      "directionsUrl": "https://www.google.com/maps?q=Ras+Al+Khaimah+Al+Qasidaat"
     }
-  ],
-
-  "form": {
-    "kicker": "إرسال رسالة",
-    "title": "طلب عرض سعر",
-    "subtitle": "املأ النموذج وسنعاود التواصل معك بكافة التفاصيل.",
-    "note": "نصيحة: أضف موقع المشروع، نوع الحجر، والكمية للحصول على عرض سعر أسرع.",
-    "fields": {
-      "name": "الاسم الكامل",
-      "email": "البريد الإلكتروني",
-      "company": "اسم الشركة",
-      "region": "المنطقة",
-      "message": "الرسالة"
-    },
-    "placeholders": {
-      "name": "اسمك الكامل",
-      "email": "you@example.com",
-      "company": "اسم الشركة",
-      "region": "رأس الخيمة / دبي / أبوظبي...",
-      "message": "اكتب تفاصيل طلبك هنا..."
-    },
-    "submit": "إرسال الرسالة",
-    "sending": "جارٍ الإرسال...",
-    "success": "تم إرسال الرسالة بنجاح!"
-  },
-
-  "map": {
-    "kicker": "الموقع",
-    "title": "اعثر علينا على الخريطة",
-    "address": "الإمارات العربية المتحدة – رأس الخيمة – القصيدات، شارع S.S.Q، بجوار دانوب",
-    "directions": "الحصول على الاتجاهات",
-    "embedUrl": "https://www.google.com/maps?q=Ras+Al+Khaimah+Al+Qasidaat&output=embed",
-    "directionsUrl": "https://www.google.com/maps?q=Ras+Al+Khaimah+Al+Qasidaat"
   }
-}
-
-
-
-  
 }
